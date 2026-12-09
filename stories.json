@@ -1,81 +1,73 @@
 {
   "clusters": [
     {
-      "category": "revenue",
+      "category": "media",
       "importance": 8,
-      "leadHeadline": "Manchester United Stock Jumps 14% on Reported $8B Saudi Bid",
-      "leadSource": "Sportico · just now",
-      "leadUrl": "https://www.sportico.com/leagues/soccer/2026/manchester-united-stock-saudi-arabia-bid-1234960399/",
-      "summary": "Manchester United shares surged as much as 22% Tuesday after Telegraph reported a Saudi Arabian consortium is exploring a $8–10 billion takeover, though no formal bid exists and the club declined to comment.",
-      "article": "Manchester United shares soared 14% on Tuesday after a report that a consortium from Saudi Arabia had preliminary discussions to buy the 20-time English champions in a deal that could reach $10 billion.\n\nTelegraph Sport says Saudi buyers have begun early talks that float an $8-10 billion price tag. Preliminary discussions have reportedly taken place between prospective buyers, who believe they have received sufficient encouragement to think a sale could eventually be possible. The investors have not been identified, though the size of the deal could require a consortium of several Saudi entities.\n\nThe club is 19th in the Premier League table after fan protests delayed a match against Coventry City in recent days. United is co-owned by the Glazers and British billionaire Jim Ratcliffe, who took on a 25 per cent stake in the club in 2024 and runs its football operations.\n\nSaudi Arabia's Public Investment Fund (PIF) previously explored buying Manchester United before acquiring Newcastle United in 2021. However, any involvement by PIF in a United takeover would require it to relinquish its interest in Newcastle to comply with Premier League rules prohibiting common ownership or control of multiple clubs. Manchester United declined to comment, and Reuters said it could not immediately verify the reports.",
-      "tweets": [
-        {
-          "url": "https://twitter.com/ReutersUK/status/2130342928878850529",
-          "html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\" data-theme=\"dark\"><p>Saudi consortium eyes potential $10 billion takeover of Manchester United, reports say https://t.co/r75QUWwMZZ https://t.co/YiYUu8vVNM</p>&mdash; Reuters UK (@ReutersUK) <a href=\"https://twitter.com/ReutersUK/status/2130342928878850529\">December 8, 2026</a></blockquote>",
-          "author_name": "Reuters UK",
-          "author_url": "https://twitter.com/ReutersUK",
-          "dateMs": 1796748308000
-        }
-      ]
+      "leadHeadline": "Tiger Woods's Return Boosted Viewership for Golf Channel and NBC",
+      "leadSource": "Front Office Sports · 2h ago",
+      "leadUrl": "https://frontofficesports.com/article/tiger-woods-return-boosted-viewership-golf-channel-nbc/",
+      "summary": "Tiger Woods's return to competitive golf after 867 days drew 387,000 viewers for Golf Channel's Thursday broadcast, up 124% year-over-year, as NBC averaged 1 million for weekend coverage.",
+      "article": "Tiger Woods played his first golf tournament since July 2024, and the ratings spike confirmed what broadcasters suspected: he still moves the needle. Round 1's Thursday audience of 387,000 viewers was up 124% year over year. NBC averaged one million viewers for its third- and final-round coverage on the weekend, up 14% over last year and its most-watched Hero since 2017.\n\nIt was a stark contrast to Woods's on-course performance. He finished last with a 12 over score. \"The good news is I still have a fastball,\" Woods said after closing with a 3-over 75. Woods led the field in driving distance but ranked last in putting and around-the-green play.\n\nThe limited-field PGA Tour event in the Bahamas featured Scottie Scheffler, Justin Thomas, Xander Schauffele and Rickie Fowler. It was the network's third-best Hero World Challenge in 10 years, behind the 2017 and 2023 editions. For broadcasters facing a ratings slump in fall golf, Woods's availability remained a rare asset.",
+      "tweets": []
     },
     {
       "category": "revenue",
       "importance": 7,
+      "leadHeadline": "Manchester United Stock Jumps 14% on Reported $8B Saudi Bid",
+      "leadSource": "Sportico · 3h ago",
+      "leadUrl": "https://www.sportico.com/leagues/soccer/2026/manchester-united-stock-saudi-arabia-bid-1234960399/",
+      "summary": "Manchester United shares soared 14% after a Telegraph report that a Saudi Arabian consortium is in preliminary discussions to acquire the club for at least $8 billion. The valuation could surpass that figure depending on deal structure.",
+      "article": "Manchester United's stock price jumped 14 percent on Tuesday after the Telegraph reported that a Saudi Arabian consortium had begun preliminary discussions to purchase the 20-time English Premier League champions in a deal valued at no less than $8 billion. The scale of such an acquisition would likely require multiple Saudi entities to participate, sources said, and the final valuation could exceed the reported floor.\n\nThe bid, if formalized, would represent one of the largest sports acquisitions ever completed. Manchester United has been owned by the Glazer family since 2005, when they acquired the club for approximately $1.5 billion. A sale at $8 billion or beyond would represent more than a five-fold return on that investment and would rank among the most significant capital deployments in professional sports.\n\nThe preliminary nature of discussions suggests no binding agreement exists. Saudi Arabia has been an aggressive buyer of sports assets in recent years, including stakes in golf through the LIV Golf merger and investments in tennis. A Manchester United acquisition would represent the first Saudi bid for a top-tier European soccer club. The transaction would still require Premier League approval and regulatory clearance from UK authorities. No official statement from the club or interested parties has been released.",
+      "tweets": []
+    },
+    {
+      "category": "leagues",
+      "importance": 7,
+      "leadHeadline": "Raphinha sinks Manchester City after Haaland makes impression at Barcelona",
+      "leadSource": "The Guardian · 3h ago",
+      "leadUrl": "https://www.theguardian.com/football/2026/dec/08/barcelona-manchester-city-champions-league-match-report",
+      "summary": "Erling Haaland scored his 63rd Champions League goal in his Camp Nou debut, but Barcelona's Raphinha won the match with the decisive goal. Manchester City failed to claim their first victory against Barcelona.",
+      "article": "Barcelona defeated Manchester City in a Champions League encounter at Camp Nou, ending City's hopes for an unbeaten run against the Spanish club. Raphinha's goal secured the victory, while Erling Haaland netted for City with a header 18 minutes from full time, bringing his Champions League total to 63 goals in 63 matches.\n\nHaaland's Camp Nou debut marked another prolific outing for the Norwegian striker, who has become one of the competition's most efficient finishers. His scoring rate of one goal per match across Champions League appearances is virtually unmatched in modern competition. Yet even that efficiency proved insufficient against Barcelona, who controlled large stretches of the match.\n\nThe loss compounds recent questions about Manchester City's form in Europe. Manager Pep Guardiola's side has faced mounting pressure following a run of inconsistent results, and this defeat signals potential vulnerability in the competition's knockout phases. Barcelona's ability to neutralize City's attack despite Haaland's presence on the pitch raises questions about how European elite teams are adjusting to the Spanish club's current tactical approach.\n\nCity remain in contention for the knockout stages but no longer hold the advantageous position they began the campaign with.",
+      "tweets": []
+    },
+    {
+      "category": "leagues",
+      "importance": 6,
+      "leadHeadline": "Mason Mount shines as Manchester United hold on for Champions League draw vs. RB Leipzig",
+      "leadSource": "CBS Sports · 1h ago",
+      "leadUrl": "https://www.cbssports.com/soccer/news/mason-mount-shines-manchester-united-hold-on-champions-league-draw-vs-rb-leipzig/",
+      "summary": "Mason Mount scored Manchester United's lone goal as the club drew 1-1 with RB Leipzig at Old Trafford in a Champions League fixture. Mount proved effective in manager Mauricio Pochettino's starting lineup.",
+      "article": "Manchester United drew 1-1 with RB Leipzig at Old Trafford in a Champions League group-stage match, with Mason Mount scoring the club's only goal. Mount's performance in Mauricio Pochettino's starting lineup drew praise from observers and suggested the English midfielder could play a consistent role in the manager's tactical setup moving forward.\n\nThe draw leaves Manchester United's Champions League campaign in a precarious position. While a point at home prevents an outright loss, the inability to secure three points against Leipzig indicates the club may struggle to finish atop their group. Leipzig's away goal in the fixture gives them an advantage should the two teams meet again later in the group stage.\n\nMount's effectiveness in the match provided one bright spot for Pochettino. The midfielder, signed to address a midfield depth issue, demonstrated the kind of creative and defensive contributions that justify his place in the starting eleven. His goal showcased clinical finishing when United did manage to break through Leipzig's defensive structure.\n\nThe draw also passed without incident off the field, a notable backdrop given Manchester United's well-publicized security concerns at Old Trafford in recent seasons. The club's ability to stage matches without protest or disruption remains an ongoing management priority alongside on-pitch performance.",
+      "tweets": []
+    },
+    {
+      "category": "contracts",
+      "importance": 5,
       "leadHeadline": "Lakers Sale Is Nearing the Finish Line",
-      "leadSource": "Front Office Sports · 2h ago",
+      "leadSource": "Front Office Sports · 5h ago",
       "leadUrl": "https://frontofficesports.com/article/lakers-sale-is-nearing-the-finish-line/",
-      "summary": "Minority ownership groups in the Lakers sale are progressing through NBA financial vetting, signaling the transaction is moving toward close. The sale has been in process for months as prospective buyers clear league governance.",
-      "article": "The sale of the Los Angeles Lakers is advancing through the NBA's ownership vetting process, with minority stakeholders now undergoing the league's financial review, a signal that the transaction is narrowing toward completion. The sale process, which began earlier this year, has involved multiple interested buyers and their due diligence teams examining the franchise's finances, media rights, and operational structure. The NBA's financial review is a mandatory step before any change of control can be approved by the league's Board of Governors. It typically takes weeks to months depending on the complexity of the ownership group and the amount of leverage involved in the deal. The Lakers, valued at over $7 billion by recent estimates, represent one of the most valuable franchises in professional sports, with significant media rights tied to their Southern California market and the Crypto.com Arena partnership. No specific sale price or closing timeline has been announced. The process underscores the competitive nature of high-profile franchise acquisitions in the NBA, where buyer qualification has become increasingly stringent in recent years, particularly around source of funds documentation and anti-money-laundering compliance.",
+      "summary": "Minority owners of the Los Angeles Lakers are undergoing the NBA's financial vetting process as the team sale progresses. The process marks an advanced stage in the transaction.",
+      "article": "The sale of the Los Angeles Lakers is advancing through the NBA's approval pipeline, with minority stakeholders now entering the league's rigorous financial vetting process. This stage typically represents the penultimate phase before a transaction receives formal league clearance.\n\nThe Lakers sale has been one of the most watched franchise transactions in recent sports history. The team's value, estimated in the low-to-mid four-billion-dollar range, reflects both the franchise's storied history and Los Angeles's status as a top-tier media market. Any change in majority ownership triggers comprehensive financial due diligence from the league, particularly regarding capital sources and ownership group composition.\n\nMinority owners' movement through vetting suggests the prospective ownership group has begun satisfying NBA requirements around source-of-funds documentation and regulatory compliance. The timeline from vetting completion to formal league approval typically spans weeks to a few months, depending on complexity of the transaction structure.\n\nThe Lakers organization continues regular operations while the sale process unfolds. No disruption to team management or player personnel decisions has been publicly disclosed.",
       "tweets": []
     },
     {
       "category": "labor",
-      "importance": 6,
+      "importance": 5,
       "leadHeadline": "MLBPA $225K Lockout Stipends Could Shrink Significantly After Taxes",
-      "leadSource": "Sportico · 8h ago",
+      "leadSource": "Sportico · 11h ago",
       "leadUrl": "https://www.sportico.com/law/analysis/2026/mlb-players-225k-lockout-stipend-taxes-1234960303/",
-      "summary": "The MLB Players Association's lockout stipend program, capped at $225,000 gross per eligible player in 2027, will be subject to federal and state income taxes, reducing net payouts. The program was designed to offset financial hardship during labor disputes.",
-      "article": "The Major League Baseball Players Association's lockout stipend program, which offers up to $225,000 to eligible players during labor disruptions, will face significant reduction once federal and state income taxes are applied to the gross amount, the IRS has confirmed. The $225,000 figure represents the gross stipend, meaning the net payout to individual players will be substantially lower depending on their state of residence and applicable tax brackets. Players in high-tax states like California, New York, and Illinois will see larger deductions than those in no-income-tax jurisdictions. The MLBPA approved the stipend program to mitigate financial hardship during the 2027 lockout, providing a safety net for rank-and-file players who would otherwise face income interruption during a prolonged dispute. However, the tax treatment means the effective value of the program is lower than the headline figure suggests, a distinction that matters most for younger players and those in lower salary tiers who depend more heavily on the stipend to cover expenses. The IRS clarification adds nuance to the labor landscape ahead of the 2027 collective bargaining agreement negotiations, potentially reducing the stipend's leverage as a talking point for the union. Neither the MLBPA nor MLB has commented on alternative tax-advantaged structures or whether the union might negotiate a gross-up clause in future labor agreements.",
-      "tweets": []
-    },
-    {
-      "category": "media",
-      "importance": 5,
-      "leadHeadline": "NFL Driving Streaming Subscriptions Despite Subpar Thanksgiving Numbers",
-      "leadSource": "Front Office Sports · 2h ago",
-      "leadUrl": "https://frontofficesports.com/article/nfl-driving-streaming-subscriptions-despite-subpar-thanksgiving-numbers/",
-      "summary": "The NFL continues to show strength in driving streaming subscriptions despite softer-than-expected viewership on Thanksgiving. The league's media portfolio remains a major growth driver for digital platforms.",
-      "article": "The National Football League's media reach continues to expand across streaming platforms even as traditional TV viewership for some games, particularly holiday broadcasts, has plateaued or declined in recent seasons. Despite lower-than-projected Thanksgiving numbers, the league's overall impact on subscriber acquisition and engagement metrics for major streaming partners like Amazon Prime Video, Peacock, and Apple TV+ remains strong, executives across the industry have noted. The divergence between linear TV and streaming viewership reflects broader media consumption patterns, where younger audiences increasingly favor on-demand and digital-first platforms over traditional cable or broadcast windows. For the NFL, this shift has meant negotiating streaming rights packages worth billions, with Amazon's Thursday Night Football deal and Apple TV+'s expansion of MLS content anchoring their sports strategies. Thanksgiving games have historically been premium inventory, but their viewership has become more fragmented as streaming options proliferate and competitive entertainment choices expand. The league's challenge is maintaining premium pricing for traditional media rights while simultaneously building value propositions with streaming platforms that are still proving return on investment to shareholders. Media analysts point to the NFL's ability to consistently drive subscriptions, renewals, and engagement as evidence of the league's enduring appeal and negotiating leverage in future media deals, particularly as the 2026-2027 negotiation cycle approaches.",
-      "tweets": []
-    },
-    {
-      "category": "media",
-      "importance": 5,
-      "leadHeadline": "Timeline of Troy Aikman's broadcasting career",
-      "leadSource": "Sports Media Watch · 5h ago",
-      "leadUrl": "https://www.sportsmediawatch.com/2026/12/troy-aikman-broadcasting-timeline/",
-      "summary": "A detailed timeline of Troy Aikman's broadcasting career reveals recurring themes and hints at the recent drama that has overshadowed Monday Night Football this season. Aikman's tenure spans major shifts in ESPN's MNF strategy.",
-      "article": "Sports Media Watch has compiled a comprehensive timeline of Troy Aikman's broadcasting career, tracing his evolution from analyst to lead play-by-play figure on Monday Night Football and revealing patterns that may foreshadow the recent contract and institutional turmoil that has defined his tenure at ESPN. Aikman joined ESPN's MNF broadcast booth in 2022 after decades with Fox Sports, bringing his Hall of Fame pedigree and quarterback expertise to what the network positioned as a marquee prime-time slot. The timeline documents shifts in Aikman's on-air presence, his relationships with producers and network executives, and episodes of professional friction that emerged during his first full season. His broadcast career before ESPN included high-profile work on Dallas Cowboys telecasts and marquee playoff games, establishing him as one of the most recognizable voices in football media. The recent drama, which has overshadowed much of this Monday Night Football season, centers on contract negotiations, creative control disputes, and broader questions about ESPN's commitment to MNF as a broadcast vehicle amid declining viewership and viewer engagement metrics compared to competing networks. Aikman's timeline provides context for understanding how individual talent dynamics, network strategy, and media market pressures intersect at the highest levels of sports broadcasting. The document does not name specific controversies or alleged incidents but positions them within the broader arc of his career.",
+      "summary": "The MLBPA approved a $225,000 gross lockout stipend for eligible players in 2027, but the amount is subject to federal and state income taxes, potentially reducing net payments significantly. The stipend was designed to mitigate financial hardship during the lockout period.",
+      "article": "The Major League Baseball Players Association approved a lockout stipend program offering eligible players up to $225,000 in 2027 to offset lost earnings during the owner-imposed work stoppage. The figure, however, represents a gross amount and will be subject to federal income tax as well as applicable state taxes depending on each player's residency.\n\nThe net value of the stipend to individual players could be substantially lower than the headline figure. Federal tax brackets in 2027 would pull approximately 24 to 37 percent from the amount for most eligible players, depending on their overall income. Additional state taxes in high-income jurisdictions like California and New York would further reduce the take-home payment.\n\nThe MLBPA established the stipend program to address acute financial pressure on rank-and-file players who, unlike stars with existing endorsement revenue, depend heavily on salary during regular season play. A lockout that extends through spring training eliminates minor league development time and delays the regular season, compounding the financial impact on lower-tier roster players.\n\nThe taxability of the stipend highlights a persistent tension in labor negotiations: headline figures and actual player compensation often diverge. The union negotiated the amount with the league, but the tax implications remain a function of federal and state law beyond both parties' direct control.",
       "tweets": []
     },
     {
       "category": "media",
       "importance": 4,
-      "leadHeadline": "ACC's New Scripted Microdrama Serves As a Recruitment Poster",
-      "leadSource": "Front Office Sports · 1h ago",
-      "leadUrl": "https://frontofficesports.com/article/accs-new-scripted-microdrama-serves-as-a-recruitment-poster/",
-      "summary": "The Atlantic Coast Conference has entered the sports scripted content arms race, using short-form drama to target recruits and build brand engagement. The strategy follows similar moves by other conferences and collegiate bodies.",
-      "article": "The Atlantic Coast Conference has launched a scripted content initiative, joining the growing roster of sports leagues and collegiate bodies producing original dramatic programming aimed at recruitment, brand building, and digital engagement. The ACC's microdrama format targets potential student-athletes and their families, positioning conference membership and campus life as aspirational narratives beyond game footage and traditional recruiting materials. The move reflects a broader trend across college sports, where conference offices and individual schools have invested in documentary series, coaching profiles, and lifestyle content to compete for talent in an increasingly fragmented media landscape. The ACC's approach is particularly strategic given the conference's recent losses to the SEC and Big Ten, which have aggressively used media partnerships, broadcasting deals, and on-campus storytelling to reinforce their brand positioning. Scripted content offers a lower-cost alternative to traditional TV production while delivering high engagement rates on social platforms where recruits spend most of their time. Similar strategies have been deployed by the SEC and Big Ten, with mixed results in terms of measurable recruiting impact, though viewership and social share metrics have generally been positive. The ACC's entry into this space underscores how college sports media strategy has shifted from broadcast-centric models to multi-platform, narrative-driven approaches designed to influence not just fans but the pipeline of talent itself.",
-      "tweets": []
-    },
-    {
-      "category": "leagues",
-      "importance": 3,
-      "leadHeadline": "NHL's Top 12 UFAs of 2027: Latest rumours, reports",
-      "leadSource": "Sportsnet · 6h ago",
-      "leadUrl": "",
-      "summary": "Sportsnet has ranked the NHL's top 12 unrestricted free agents set to hit the market in 2027, including future Hall of Famers, Stanley Cup champions, and elite defensemen. The list previews a potentially transformative free agency period.",
-      "article": "Sportsnet's ranking of the NHL's top unrestricted free agents for the 2027 offseason highlights a potential blockbuster free agency class featuring multiple future Hall of Famers, Stanley Cup champions, and elite top-four defensemen. The list serves as an early snapshot of which teams will have cap flexibility and which rosters are facing significant turnover as contracts expire. The 2027 UFA class is shaping up to be deeper than recent years, with star power distributed across multiple positions and teams, suggesting a competitive summer market. Teams currently struggling with cap constraints will face difficult decisions about which pending UFAs to retain and which to allow to walk, potentially reshaping competitive balance across the league. The list includes players with significant media profiles and franchise importance, meaning negotiations will likely extend beyond traditional salary discussions to include term, state tax considerations, and organizational familiarity. Historical precedent suggests that years with deeper UFA classes produce longer negotiations, as teams without obvious targets pursue mid-tier talent and depth pieces alongside the marquee names. No trade activity tied to future UFA status has been reported yet, though teams often make moves ahead of a projected strong free agency to create cap space.",
+      "leadHeadline": "Dodgers broadcaster on call for 49ers-Rams NFC West showdown",
+      "leadSource": "NY Post Sports · just now",
+      "leadUrl": "https://nypost.com/2026/12/08/sports/dodgers-broadcaster-49ers-rams-nfc-west-showdown/",
+      "summary": "Joe Davis, the voice of the Los Angeles Dodgers on Spectrum SportsNet LA, will call the 49ers-Rams game alongside Greg Olsen. Davis will need to remain neutral despite his strong local profile.",
+      "article": "Joe Davis, the primary play-by-play announcer for the Los Angeles Dodgers, is scheduled to call the San Francisco 49ers versus Los Angeles Rams NFC West divisional matchup on Sunday, alongside analyst Greg Olsen. The game represents a high-profile NFL assignment for Davis, whose primary sports identity in the Los Angeles market is built on baseball commentary.\n\nDavis's appointment to an NFL game draws on his broader credibility as a broadcaster, though his long tenure with the Dodgers organization makes him a known and beloved figure in the local sports community. The challenge for Davis lies in maintaining broadcast neutrality during a divisional contest where either team could claim partial claim to Los Angeles fandom.\n\nFox's decision to assign Davis underscores how broadcasters with strong regional credentials can be tapped for high-stakes games across sports. His baseball experience, particularly calling close contests and high-pressure situations, translates to football play-by-play work. The Rams play their home games at SoFi Stadium in Inglewood, within the greater Los Angeles metropolitan footprint Davis has covered for years in baseball.",
       "tweets": []
     }
   ],
@@ -2399,144 +2391,96 @@
     ],
     "source": "espn"
   },
-  "deals": [
-    {
-      "type": "acquisition",
-      "parties": "Saudi Arabian Consortium ⇄ Manchester United",
-      "value_usd": 8000000000,
-      "term_years": null,
-      "league": "SOCCER",
-      "headline": "Saudi Consortium Reportedly Bids $8B for Manchester United",
-      "storyIndex": 1,
-      "blurb": "Telegraph reports Saudi Arabian entities held preliminary talks to acquire Manchester United for $8B or more, sending shares up 14%.",
-      "capturedAt": "2026-12-08T22:09:07.176Z"
-    }
-  ],
+  "deals": [],
   "ratings": [],
   "ticket_prices": [],
   "sidebar": [
     {
-      "headline": "Manchester City prepare to appeal 100+ Premier League charges",
-      "source": "BBC Sport · 6h ago",
-      "article": "Manchester City are preparing to mount an appeal against the Premier League's decision to charge the club with breaching more than 100 financial regulations spanning a multi-year period. The charges stem from alleged breaches of profit and sustainability rules and financial fair play guidelines. City has consistently denied wrongdoing and signaled a robust defense. The case represents the most significant financial integrity investigation in Premier League history. Resolution could take years, with implications for competitive balance and regulatory precedent across European football."
+      "headline": "Danny Wolf defying original NBA expectations and making Nets better for it",
+      "source": "NY Post Sports · just now",
+      "article": "Danny Wolf has emerged as the NBA's 3-point percentage leader and a legitimate 3-and-D wing, transforming the Nets' starting lineup. His offensive efficiency and perimeter defense have exceeded the expectations many held when Brooklyn drafted him, forcing a recalibration of his value within the team's rotation and long-term plans. Wolf's development validates the Nets' developmental philosophy and provides a foundation for roster continuity."
     },
     {
-      "headline": "Patriots gain playoff traction with Tommy DeVito under center",
-      "source": "Deadspin · 6h ago",
-      "article": "The New England Patriots have won two consecutive games with Tommy DeVito at quarterback, unexpectedly positioning themselves as a legitimate threat in the AFC playoff race. DeVito's performance has exceeded early-season expectations, providing stability at a position that has been a revolving door for the franchise. The quarterback's mobility and decision-making have complemented the Patriots' defensive strength, a pairing that could sustain a playoff push if maintained. DeVito's emergence represents one of the offseason's more improbable quarterback stories in a league saturated with high-priced acquisitions and trades."
+      "headline": "Loss to Barca shows how Man City have fallen behind - and they could fall further",
+      "source": "BBC Sport · 1h ago",
+      "article": "Manchester City's Champions League defeat to Barcelona highlights growing concerns about the club's standing among European elite. The loss carries additional weight given Manchester City's ongoing financial breaches appeal, which could carry significant competitive implications if sanctions are imposed. The timing of regulatory decisions could determine whether City can close the gap to Barcelona and other top European clubs."
     },
     {
-      "headline": "Luka Doncic, Austin Reaves among Lakers practice absences",
-      "source": "NY Post Sports · 1h ago",
-      "article": "Luka Doncic sat out Lakers practice Tuesday due to a right calf contusion suffered in Sunday's 117-113 win over the Thunder, when Alex Caruso collided with his leg. Austin Reaves was also absent with left heel soreness, while Quentin Grimes missed practice for personal reasons. Doncic played through the injury in the Thunder game, finishing with a full stat line. The team will provide updated status reports ahead of the next scheduled contest. Calf contusions can linger if not managed carefully, particularly for a high-usage player."
+      "headline": "Maple Leafs notebook: Hiller seeing progress from Nylander, McKenna remains sidelined",
+      "source": "Sportsnet · 4h ago",
+      "article": "The Toronto Maple Leafs have shown signs of progress in December after a disappointing November that yielded just eight points. Coach Craig Hiller has seen encouraging development from William Nylander, while defenseman McKenna remains unavailable. The team's trajectory heading into the final stretch will depend partly on when key personnel return to full availability."
     },
     {
-      "headline": "Maple Leafs show December progress after dreary November stretch",
-      "source": "Sportsnet · 1h ago",
-      "article": "The Toronto Maple Leafs collected just eight points during November, but December has brought visible signs of progress under coach Craig Hiller. Nylander's performance has been a focal point of the turnaround, with Hiller noting concrete improvements in the winger's consistency and engagement. McKenna remains sidelined and unavailable for the near term. The team's trajectory suggests the November slump may have been a temporary dip rather than a structural problem, though a full season context remains early."
+      "headline": "How Tommy DeVito Has Helped Put the Patriots Back in the Playoff Picture",
+      "source": "Deadspin · 9h ago",
+      "article": "Tommy DeVito has led the New England Patriots to two consecutive victories, suddenly positioning the team as a legitimate threat in the AFC playoff race. DeVito's unexpected effectiveness at quarterback has reignited playoff hopes for a franchise that appeared headed toward a prolonged rebuild. His play has demonstrated that roster depth and opportunistic wins can alter playoff scenarios more quickly than anticipated."
     },
     {
-      "headline": "Illinois basketball eyes championship after years of near-misses",
-      "source": "Deadspin · 5h ago",
-      "article": "Illinois men's basketball is making history in Champaign with a roster and structure positioned to end the program's championship drought. The Fighting Illini have experienced several near-misses in recent tournament runs but have never won a national title in the modern era. This season's configuration suggests the program may finally have the talent and depth to break through, though March remains the ultimate judge. The fan base and local media are treating this as a potential turning point for a storied program."
+      "headline": "ACC's New Scripted Microdrama Serves As a Recruitment Poster",
+      "source": "Front Office Sports · 4h ago",
+      "article": "The Atlantic Coast Conference has entered the sports scripted content arms race, using narrative-driven programming to market conference brands and recruit talent. The strategy mirrors similar efforts from other conferences seeking to monetize their content beyond traditional broadcast arrangements and to appeal to younger audiences who consume content differently than traditional television."
     },
     {
-      "headline": "2027 FIFA Women's World Cup draw explained",
-      "source": "CBS Sports · 1h ago",
-      "article": "CBS Sports has published an explainer covering the draw format, qualification process, and logistics for the 2027 FIFA Women's World Cup. The tournament will expand to 32 teams, up from the 24-team format used in recent editions, increasing the number of nations competing and the total number of matches. The draw structure determines group assignments and seeding, factors that significantly influence each nation's pathway to the knockout rounds. The expanded format represents a major shift for the tournament, with implications for scheduling, venue requirements, and competitive balance."
+      "headline": "Timeline of Troy Aikman's broadcasting career",
+      "source": "Sports Media Watch · 8h ago",
+      "article": "Sports Media Watch examined Troy Aikman's broadcasting timeline, tracing major moments throughout his career with ESPN and Monday Night Football. The analysis reveals recurring themes and patterns that provide context for recent controversies overshadowing the current MNF season, offering historical perspective on how the Hall of Famer has navigated broadcasting's highest-profile role."
     }
   ],
   "poll": {
-    "question": "Will a Saudi-backed bid successfully acquire Manchester United?",
+    "question": "Will the Manchester United Saudi bid reach completion at $8B+?",
     "options": [
-      "Yes, deal closes within 18 months at reported $8B valuation",
-      "Possibly, but regulators and Glazers hold out for higher price",
-      "No, deal fails due to regulatory or governance complications",
-      "Uncertain, negotiations stall or interest shifts to other targets"
+      "Yes, deal closes within 12 months",
+      "Yes, but at a lower valuation",
+      "No, regulatory or financial barriers kill it",
+      "Talks remain preliminary indefinitely"
     ]
   },
   "predictions": [
     {
-      "statement": "The Manchester United Saudi bid will face Premier League regulatory scrutiny and may not close in 2026.",
-      "probability": 72,
-      "rationale": "Foreign ownership of major Premier League clubs requires extensive vetting. Saudi PIF has faced previous regulatory questions in European football. Even with preliminary talks confirmed, closing timelines for $8B+ deals typically span 12-24 months minimum."
+      "statement": "Manchester United Saudi acquisition receives Premier League approval and closes by end of 2026.",
+      "probability": 42,
+      "rationale": "The $8B valuation is credible given market comparables, but UK regulatory scrutiny of Saudi ownership, Foreign Office concerns, and Glazer family negotiation dynamics create material friction. The Telegraph report suggests preliminary talks, not imminent closure."
     },
     {
-      "statement": "The NBA will approve the Lakers sale by mid-2026.",
+      "statement": "Manchester City's financial breaches appeal results in points deduction or Champions League ban.",
+      "probability": 56,
+      "rationale": "The 115 alleged charges carry historic severity. Precedent from other regulatory bodies suggests meaningful penalty risk. City's recent form decline also suggests preparation for competitive disadvantage if sanctions apply."
+    },
+    {
+      "statement": "Tigers Woods returns to competitive golf at least once per quarter through 2026.",
       "probability": 68,
-      "rationale": "The franchise is now in formal financial vetting, the final approval stage. No major red flags have been reported. Historical precedent suggests 60-90 days from financial review to Board vote, though complex ownership structures can extend timelines."
+      "rationale": "His selective tournament schedule maximizes both medical recovery and commercial value per appearance. Golf's broadcast demand for his participation, combined with his ability to manage workload, supports steady but infrequent appearances."
     },
     {
-      "statement": "NFL streaming subscriptions will drive at least 15% of league revenue growth in 2026.",
-      "probability": 55,
-      "rationale": "Streaming platforms are aggressively acquiring rights and using NFL as a headline acquisition tool, but attribution of subscription growth to sports is difficult and varies by platform. Amazon and Apple are reporting strong engagement but have not disclosed profit from sports content."
-    },
-    {
-      "statement": "A major injury will sideline a key player before the 2026 NBA All-Star break.",
-      "probability": 85,
-      "rationale": "Luka Doncic and Austin Reaves are already managing lower-body issues. The NBA regular season is halfway through its physical grind. Historically, January-February produces significant injuries across league stars due to load management fatigue and collision frequency."
+      "statement": "Lakers sale closes with NBA approval by June 30, 2026.",
+      "probability": 71,
+      "rationale": "Financial vetting advancement suggests the process is tracking toward completion. NBA transactions at this scale typically take 6-9 months from vetting entry to formal approval. The timeline from \"near finish line\" to close is consistent with spring approval."
     }
   ],
   "injuries": [
     {
-      "player": "Luka Doncic",
-      "team": "Los Angeles Lakers",
-      "league": "NBA",
-      "position": "SF",
-      "status": "DAY_TO_DAY",
-      "injury": "Right calf contusion",
-      "timeline": null,
-      "source": "NY Post Sports",
-      "impact": "Doncic sat out practice but played through the injury Sunday; status updates expected before next game.",
-      "storyIndex": 2
-    },
-    {
-      "player": "Austin Reaves",
-      "team": "Los Angeles Lakers",
-      "league": "NBA",
-      "position": "SG",
-      "status": "DAY_TO_DAY",
-      "injury": "Left heel soreness",
-      "timeline": null,
-      "source": "NY Post Sports",
-      "impact": "Reaves missed practice Tuesday; heel issues can persist and affect lateral quickness for perimeter players.",
-      "storyIndex": 2
-    },
-    {
-      "player": "Quentin Grimes",
-      "team": "Los Angeles Lakers",
-      "league": "NBA",
-      "position": "SG",
-      "status": "DAY_TO_DAY",
-      "injury": "Personal reasons (excused absence)",
-      "timeline": null,
-      "source": "NY Post Sports",
-      "impact": "Grimes missed practice for personal reasons; classification is excused absence rather than injury-related.",
-      "storyIndex": 2
-    },
-    {
       "player": "McKenna",
       "team": "Toronto Maple Leafs",
       "league": "NHL",
-      "position": "",
+      "position": "D",
       "status": "OUT",
-      "injury": "Not specified",
-      "timeline": "Unavailable for near term",
+      "injury": "Unspecified",
+      "timeline": null,
       "source": "Sportsnet",
-      "impact": "McKenna remains sidelined; Hiller has not provided return timeline or diagnosis.",
-      "storyIndex": 6
+      "impact": "Defenseman absence creates depth issues on Toronto's blue line during the team's December playoff-push period.",
+      "storyIndex": 15
     },
     {
       "player": "Tajon Buchanan",
-      "team": "Villarreal CF",
+      "team": "Villarreal",
       "league": "SOCCER",
       "position": "FW",
       "status": "OUT",
-      "injury": "Hamstring injury",
+      "injury": "Hamstring",
       "timeline": null,
       "source": "Sportsnet",
-      "impact": "Canadian winger exited Champions League match Tuesday against Sabah FK with apparent hamstring injury; Canadian national team availability uncertain.",
-      "storyIndex": 1
+      "impact": "Canadian winger's exit from Champions League match reduces Villarreal's wing depth during European competition.",
+      "storyIndex": 999
     }
   ],
   "picks": [
@@ -5972,22 +5916,22 @@
       "_pendingGrade": true
     }
   ],
-  "updatedAt": "2026-04-23T00:00:00Z",
+  "updatedAt": "2026-04-23T18:45:00Z",
   "highlights": [
     {
       "league": "NBA",
-      "title": "@DaKidGowie gets ready for @emirates NBA Cup action with help from @DoorDash !",
-      "videoId": "SlFpp61fuKA",
-      "thumbnail": "https://img.youtube.com/vi/SlFpp61fuKA/mqdefault.jpg",
+      "title": "Celtics with some beautiful ball movement",
+      "videoId": "edaa6-d1GZo",
+      "thumbnail": "https://img.youtube.com/vi/edaa6-d1GZo/mqdefault.jpg",
       "timeAgo": "1h ago",
       "isFallback": false
     },
     {
       "league": "NFL",
-      "title": "Three of the BIGGEST Fantasy Football storylines for Week 14 | ESPN Fantasy",
-      "videoId": "QCidwzOnS3Q",
-      "thumbnail": "https://img.youtube.com/vi/QCidwzOnS3Q/mqdefault.jpg",
-      "timeAgo": "1h ago",
+      "title": "Purdy outpeforming 49er legends",
+      "videoId": "3HJ37aJrhGw",
+      "thumbnail": "https://img.youtube.com/vi/3HJ37aJrhGw/mqdefault.jpg",
+      "timeAgo": "2h ago",
       "isFallback": false
     },
     {
@@ -6000,10 +5944,10 @@
     },
     {
       "league": "NHL",
-      "title": "Best NHL Goals of Week 10 | 2026-27 Season",
-      "videoId": "j81qPBZgCVw",
-      "thumbnail": "https://img.youtube.com/vi/j81qPBZgCVw/mqdefault.jpg",
-      "timeAgo": "4h ago",
+      "title": "Trevor Zegras Tried to Do Trevor Zegras Things 🥍👀",
+      "videoId": "-9h2tX_ztwU",
+      "thumbnail": "https://img.youtube.com/vi/-9h2tX_ztwU/mqdefault.jpg",
+      "timeAgo": "Just now",
       "isFallback": false
     },
     {
@@ -6011,19 +5955,115 @@
       "title": "The moment it all became real for Cotie McMahon 🥹",
       "videoId": "D1Pnr5JxGwE",
       "thumbnail": "https://img.youtube.com/vi/D1Pnr5JxGwE/mqdefault.jpg",
-      "timeAgo": "3h ago",
+      "timeAgo": "6h ago",
       "isFallback": false
     },
     {
       "league": "SOCCER",
-      "title": "Lionel Messi’s EXCLUSIVE INTERVIEW recapping 2026 | ESPN FC",
-      "videoId": "KWorSZQxEAQ",
-      "thumbnail": "https://img.youtube.com/vi/KWorSZQxEAQ/mqdefault.jpg",
-      "timeAgo": "3h ago",
+      "title": "Champions League reaction 🔥 Barca beat Man City, FC Bayern’s shocking upset and more | ESPN FC",
+      "videoId": "4jUp6X7PxO0",
+      "thumbnail": "https://img.youtube.com/vi/4jUp6X7PxO0/mqdefault.jpg",
+      "timeAgo": "1h ago",
       "isFallback": false
     }
   ],
   "reels": [
+    {
+      "league": "NHL",
+      "title": "Trevor Zegras Tried to Do Trevor Zegras Things 🥍👀",
+      "videoId": "-9h2tX_ztwU",
+      "author": "NHL",
+      "pubDate": "2026-12-09T00:49:52+00:00",
+      "link": "https://www.youtube.com/watch?v=-9h2tX_ztwU"
+    },
+    {
+      "league": "NBA",
+      "title": "Celtics with some beautiful ball movement",
+      "videoId": "edaa6-d1GZo",
+      "author": "NBA",
+      "pubDate": "2026-12-09T00:30:30+00:00",
+      "link": "https://www.youtube.com/watch?v=edaa6-d1GZo"
+    },
+    {
+      "league": "SOCCER",
+      "title": "Champions League reaction 🔥 Barca beat Man City, FC Bayern’s shocking upset and more | ESPN FC",
+      "videoId": "4jUp6X7PxO0",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-09T00:05:02+00:00",
+      "link": "https://www.youtube.com/watch?v=4jUp6X7PxO0"
+    },
+    {
+      "league": "SOCCER",
+      "title": "Should Bayern fans be panicked at all? 😬 | ESPN FC Extra Time",
+      "videoId": "V_FiBpuHiRk",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-08T23:59:46+00:00",
+      "link": "https://www.youtube.com/watch?v=V_FiBpuHiRk"
+    },
+    {
+      "league": "SOCCER",
+      "title": "Positive takeaways from Man United's draw against RB Leipzig in Champions League match | ESPN FC",
+      "videoId": "As9ihbV9Hfc",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-08T23:20:10+00:00",
+      "link": "https://www.youtube.com/watch?v=As9ihbV9Hfc"
+    },
+    {
+      "league": "NFL",
+      "title": "Purdy outpeforming 49er legends",
+      "videoId": "3HJ37aJrhGw",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-08T23:17:19+00:00",
+      "link": "https://www.youtube.com/watch?v=3HJ37aJrhGw"
+    },
+    {
+      "league": "SOCCER",
+      "title": "‘An upset for the ages’ 😳 Reaction to FC Bayern’s 5-3 UCL loss to Slavia Prague | ESPN FC",
+      "videoId": "GoYOWlJaIwg",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-08T23:12:21+00:00",
+      "link": "https://www.youtube.com/watch?v=GoYOWlJaIwg"
+    },
+    {
+      "league": "SOCCER",
+      "title": "FULL REACTION to Barcelona vs. Man City 🍿 Raphinha wins it for Barca in the UCL | ESPN FC",
+      "videoId": "QUu-EcRvi3M",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-08T23:06:30+00:00",
+      "link": "https://www.youtube.com/watch?v=QUu-EcRvi3M"
+    },
+    {
+      "league": "NFL",
+      "title": "What went wrong? 🔎 Breaking down the Bengals’ recent slide in form | NFL Live",
+      "videoId": "4fnzueXP1RM",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-08T22:35:40+00:00",
+      "link": "https://www.youtube.com/watch?v=4fnzueXP1RM"
+    },
+    {
+      "league": "NFL",
+      "title": "Can the reigning Super Bowl champions make a playoff run? 🤔",
+      "videoId": "W0n_bHmQ_d4",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-08T22:32:18+00:00",
+      "link": "https://www.youtube.com/watch?v=W0n_bHmQ_d4"
+    },
+    {
+      "league": "NFL",
+      "title": "Reacting to the Cowboys’ MNF loss &amp; Swagu’s disappointment in Jerry’s comments | NFL Live",
+      "videoId": "3EX7ABOMDIM",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-08T22:11:32+00:00",
+      "link": "https://www.youtube.com/watch?v=3EX7ABOMDIM"
+    },
+    {
+      "league": "NFL",
+      "title": "‘The 49ers YEAR!’ 🔥 How SF has PLENTY of ways to win | Move the Sticks",
+      "videoId": "351ITaDXZvY",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-08T22:10:07+00:00",
+      "link": "https://www.youtube.com/watch?v=351ITaDXZvY"
+    },
     {
       "league": "NFL",
       "title": "Three of the BIGGEST Fantasy Football storylines for Week 14 | ESPN Fantasy",
@@ -6042,7 +6082,7 @@
     },
     {
       "league": "NBA",
-      "title": "@DaKidGowie gets ready for @emirates NBA Cup action with help from @DoorDash !",
+      "title": "@DaKidGowie gets ready for Emirates NBA Cup action with help from @DoorDash !",
       "videoId": "SlFpp61fuKA",
       "author": "NBA",
       "pubDate": "2026-12-08T20:57:48+00:00",
@@ -6057,52 +6097,12 @@
       "link": "https://www.youtube.com/watch?v=JMSFN4F-zto"
     },
     {
-      "league": "NFL",
-      "title": "How Did the McDaniel-Harbaugh Experiment Go So Wrong?",
-      "videoId": "fJBvo7H-ULU",
-      "author": "NFL on ESPN",
-      "pubDate": "2026-12-08T20:36:05+00:00",
-      "link": "https://www.youtube.com/watch?v=fJBvo7H-ULU"
-    },
-    {
-      "league": "NFL",
-      "title": "Belichick's NFL Future? Cowboys?",
-      "videoId": "tr1vsRSOr_Y",
-      "author": "NFL on ESPN",
-      "pubDate": "2026-12-08T20:17:31+00:00",
-      "link": "https://www.youtube.com/watch?v=tr1vsRSOr_Y"
-    },
-    {
-      "league": "NFL",
-      "title": "Cam Heyward really called out Mike Tomlin for this 😳 | The Rich Eisen Show",
-      "videoId": "CBk92KpbdWE",
-      "author": "NFL on ESPN",
-      "pubDate": "2026-12-08T19:59:52+00:00",
-      "link": "https://www.youtube.com/watch?v=CBk92KpbdWE"
-    },
-    {
       "league": "WNBA",
       "title": "The moment it all became real for Cotie McMahon 🥹",
       "videoId": "D1Pnr5JxGwE",
       "author": "WNBA",
       "pubDate": "2026-12-08T19:23:06+00:00",
       "link": "https://www.youtube.com/watch?v=D1Pnr5JxGwE"
-    },
-    {
-      "league": "NFL",
-      "title": "How Cam Ward KEEPS proving he’s the guy to build around | Move the Sticks",
-      "videoId": "DNreezm_Nck",
-      "author": "NFL on ESPN",
-      "pubDate": "2026-12-08T19:07:22+00:00",
-      "link": "https://www.youtube.com/watch?v=DNreezm_Nck"
-    },
-    {
-      "league": "NFL",
-      "title": "Oh no 😭 (via @PhiladelphiaEagles/TT)",
-      "videoId": "T-GeixnpemI",
-      "author": "NFL on ESPN",
-      "pubDate": "2026-12-08T18:53:28+00:00",
-      "link": "https://www.youtube.com/watch?v=T-GeixnpemI"
     },
     {
       "league": "SOCCER",
@@ -6201,36 +6201,12 @@
       "link": "https://www.youtube.com/watch?v=L-4k2WHAbh0"
     },
     {
-      "league": "SOCCER",
-      "title": "Messi says it’s just natural 😂✨",
-      "videoId": "59jQB1oqKIA",
-      "author": "ESPN FC",
-      "pubDate": "2026-12-08T16:10:22+00:00",
-      "link": "https://www.youtube.com/watch?v=59jQB1oqKIA"
-    },
-    {
-      "league": "SOCCER",
-      "title": "He snapped 😅 (via @fcbarcelona/TT)",
-      "videoId": "yjr_Gc10yCk",
-      "author": "ESPN FC",
-      "pubDate": "2026-12-08T16:03:41+00:00",
-      "link": "https://www.youtube.com/watch?v=yjr_Gc10yCk"
-    },
-    {
       "league": "NBA",
       "title": "Spurs vs Thunder EPIC Emirates NBA Cup Semifinal Battle 🔥 | NBA Classic Game",
       "videoId": "LBTnv7SdoZ0",
       "author": "NBA",
       "pubDate": "2026-12-08T16:00:11+00:00",
       "link": "https://www.youtube.com/watch?v=LBTnv7SdoZ0"
-    },
-    {
-      "league": "SOCCER",
-      "title": "Messi on if he’s thought about extending his Inter Miami contract 🥲",
-      "videoId": "0ZvqqGgtCk4",
-      "author": "ESPN FC",
-      "pubDate": "2026-12-08T15:42:56+00:00",
-      "link": "https://www.youtube.com/watch?v=0ZvqqGgtCk4"
     },
     {
       "league": "WNBA",
@@ -6247,14 +6223,6 @@
       "author": "NHL",
       "pubDate": "2026-12-08T15:00:10+00:00",
       "link": "https://www.youtube.com/watch?v=icoi7W0oAQE"
-    },
-    {
-      "league": "NBA",
-      "title": "NBA's Nightly Recap | December 7, 2026",
-      "videoId": "NOLc_kjtspY",
-      "author": "NBA",
-      "pubDate": "2026-12-08T07:59:24+00:00",
-      "link": "https://www.youtube.com/watch?v=NOLc_kjtspY"
     },
     {
       "league": "NHL",
@@ -6295,30 +6263,6 @@
       "author": "NHL",
       "pubDate": "2026-12-08T03:28:35+00:00",
       "link": "https://www.youtube.com/watch?v=vN1NgEN-cRc"
-    },
-    {
-      "league": "NHL",
-      "title": "Devils vs. Rangers | NHL Highlights | Dec 7, 2026",
-      "videoId": "YH_V3IKcGfo",
-      "author": "NHL",
-      "pubDate": "2026-12-08T03:10:38+00:00",
-      "link": "https://www.youtube.com/watch?v=YH_V3IKcGfo"
-    },
-    {
-      "league": "SOCCER",
-      "title": "Pochettino and Maresca both having to walk a tight line | ESPN FC",
-      "videoId": "1HG-qNKNd7o",
-      "author": "ESPN FC",
-      "pubDate": "2026-12-07T23:40:31+00:00",
-      "link": "https://www.youtube.com/watch?v=1HG-qNKNd7o"
-    },
-    {
-      "league": "SOCCER",
-      "title": "What would it take for Hotspur to finish above Chelsea? 🤔 | ESPN FC Extra Time",
-      "videoId": "lGc7sJ45tjM",
-      "author": "ESPN FC",
-      "pubDate": "2026-12-07T23:33:21+00:00",
-      "link": "https://www.youtube.com/watch?v=lGc7sJ45tjM"
     },
     {
       "league": "WNBA",
