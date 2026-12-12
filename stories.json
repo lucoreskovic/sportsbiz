@@ -1,73 +1,89 @@
 {
   "clusters": [
     {
-      "category": "media",
+      "category": "leagues",
+      "importance": 9,
+      "leadHeadline": "Celtics hold off Wembanyama, Spurs to take 2026 NBA Cup championship",
+      "leadSource": "Sportsnet · just now",
+      "leadUrl": "",
+      "summary": "The Boston Celtics defeated the San Antonio Spurs 94-84 to win the 2026 NBA Cup championship, the franchise's first in-season championship.",
+      "article": "The Boston Celtics won the 2026 NBA Cup championship with a 94-84 victory over the San Antonio Spurs at Hinkle Fieldhouse in Indianapolis on December 11.\n\nJayson Tatum scored 14 points and added 18 rebounds with seven assists. Paul George added 22 points while Baylor Scheierman contributed 14 points and 10 rebounds.\n\nVictor Wembanyama led all scorers with 30 points and 14 rebounds, but Boston's depth proved decisive. The Celtics finished with 15 three-pointers to the Spurs' 11 and took a 53-47 edge on the boards. The Celtics also committed just five turnovers to the Spurs' 12.\n\nThe Celtics built a 13-point halftime lead and held on in Indianapolis. The Spurs fell in the NBA Cup championship for the second straight season, following a loss to the Knicks in 2025.\n\nThe Celtics join the Los Angeles Lakers, Milwaukee Bucks, and New York Knicks as NBA Cup champions.",
+      "tweets": [
+        {
+          "url": "https://twitter.com/NBA/status/2131552501145158092",
+          "html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\" data-theme=\"dark\"><p>Steve Nash wins this fan a trip to the NBA Paris Game 2027 presented by @TISSOT 👏\n\nThe crowd at Hinkle Fieldhouse in Indianapolis is HYPED! https://t.co/YXmczzegf8</p>&mdash; NBA (@NBA) <a href=\"https://twitter.com/NBA/status/2131552501145158092\">December 12, 2026</a></blockquote>",
+          "author_name": "NBA",
+          "author_url": "https://twitter.com/NBA",
+          "dateMs": 1797036693000
+        }
+      ]
+    },
+    {
+      "category": "leagues",
       "importance": 8,
-      "leadHeadline": "NFL viewership trending as highest on record through Week 13",
-      "leadSource": "Sports Media Watch · 3h ago",
-      "leadUrl": "https://www.sportsmediawatch.com/2026/12/nfl-viewership-highest-on-record-through-week-13/",
-      "summary": "The NFL averaged 19.2 million viewers per window through Week 13, up 3% from last year and the highest at this stage since Nielsen began tracking in 1988. Monday Night Football is averaging 17.7 million viewers through 13 weeks, up 14% from last season.",
-      "article": "The NFL regular season is averaging 19.2 million viewers per window through Week 13, up 3% from the same point last year and officially the highest average at this point of the season in the Nielsen people meter era (1988-present).\n\nThe Seattle Seahawks' 36-10 victory over the Dallas Cowboys on Monday night drew 19.4 million viewers, the most-watched Week 13 Monday Night Football game since ESPN acquired the package in 2006, eclipsing the previous Week 13 high established by the Patriots-Ravens matchup in 2007.\n\nCBS topped the Week 13 slate with 25.7 million viewers for its national window (Bills-Patriots in 76% of markets), while FOX recorded 19.8 million viewers for the Week 13 matchup between the Giants and 49ers, marking the network's highest average for a single game this season.\n\nMonday Night Football is averaging 17.6 million on ESPN networks, the highest for that package through 13 weeks since 2000 on ABC. \"Thursday Night Football\" is averaging 16.78 million on Prime Video, the highest yet for the package through 13 weeks (2006-present).",
+      "leadHeadline": "Anthony Joshua defeats Tyson Fury by majority decision in heavyweight grudge match",
+      "leadSource": "The Guardian · just now",
+      "leadUrl": "https://www.theguardian.com/sport/live/2026/dec/11/tyson-fury-v-anthony-joshua-heavyweight-boxing-updates-live",
+      "summary": "Anthony Joshua defeated Tyson Fury by majority decision over 12 rounds in Cardiff, capturing a third heavyweight world championship. Joshua outpointed a subdued Fury in what observers characterized as an anticlimactic showdown.",
+      "article": "Anthony Joshua defeated Tyson Fury by majority decision in a 12-round heavyweight contest in Cardiff, winning a third world championship belt in a heavily anticipated grudge match that failed to deliver the drama the buildup promised. Joshua, a former champion seeking to reclaim relevance after a career marked by volatility, outpointed Fury across the distance. Fury's performance was described as subdued, and the crowd's reaction was jeers, signaling disappointment in the quality of boxing on display. The win marks Joshua's return to the heavyweight title conversation, though the manner of victory—a majority decision in a bout that lacked explosive moments—undercuts the significance. Fury's subdued effort raises questions about his current standing and motivation. Joshua, now a three-time champion, faces pressure to defend the title against more formidable opposition. The bout, billed as a grudge match, settled little: both fighters have multiple losses in their recent records, and neither clearly positioned themselves as the division's best. What comes next for each is murkier than the result itself.",
       "tweets": []
+    },
+    {
+      "category": "media",
+      "importance": 7,
+      "leadHeadline": "NBA Cup semis continue viewership growth for event, Prime Video",
+      "leadSource": "Sports Media Watch · 9h ago",
+      "leadUrl": "https://www.sportsmediawatch.com/2026/12/nba-cup-viewership-increase-semifinals-prime-video/",
+      "summary": "Tuesday's NBA Cup semifinals averaged 2.03 million viewers on Prime Video, up 21 percent from last year's 1.67 million when games aired on Saturday. The growth marks continued momentum for the NBA's midseason tournament and Amazon's sports portfolio.",
+      "article": "The NBA Cup semifinals delivered rising viewership for both the NBA's midseason tournament and Prime Video's sports offering. Tuesday's matchups averaged 2.03 million viewers on Prime Video, climbing 21 percent year-over-year from last year's 1.67 million average when the semifinals aired on Saturday. The timing shift and scheduling worked in the event's favor: a weekend slot last year underperformed compared to a weekday broadcast this cycle, suggesting the NBA and Amazon found better audience appetite for the tournament outside the traditional weekend sports block. The NBA Cup, still in its second year as a midseason checkpoint, has shown consistent growth in viewership metrics, bolstering the league's argument that the event justifies its prime real estate in the calendar. For Prime Video, the numbers validate Amazon's $2.5 billion rights investment and demonstrate the streamer's ability to draw live-sports audiences competitive with traditional broadcast and cable partners. The trend positions the NBA Cup as a durable property rather than a novelty, and signals that the audience for midseason events, when packaged correctly, can rival playoff-caliber draws.",
+      "tweets": [
+        {
+          "url": "https://twitter.com/NBAPR/status/2131163144739226027",
+          "html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\" data-theme=\"dark\"><p>The Emirates NBA Cup continues to deliver record viewership:\n\n🏆The Semifinal doubleheader (BOS-ATL; SAS-MEM) on @NBAonPrime averaged a record 2.03 million viewers, up 21% year-over-year. The Spurs win to advance to the championship was the most-watched semifinal game ever. https://t.co/dhvek2uZXr</p>&mdash; NBA Communications (@NBAPR) <a href=\"https://twitter.com/NBAPR/status/2131163144739226027\">December 10, 2026</a></blockquote>",
+          "author_name": "NBA Communications",
+          "author_url": "https://twitter.com/NBAPR",
+          "dateMs": 1796943863000
+        }
+      ]
     },
     {
       "category": "leagues",
       "importance": 7,
-      "leadHeadline": "College Sports Overhaul Hits a Wall as Congress Rejects PCSA",
-      "leadSource": "Sportico · 11h ago",
-      "leadUrl": "https://www.sportico.com/law/analysis/2026/pcsa-rejected-where-does-college-sports-go-from-here-1234960583/",
-      "summary": "The U.S. House rejected the Protect College Sports Act in a procedural vote Thursday, leaving college sports in its current chaotic state at least through 2027.",
-      "article": "The House of Representatives rejected the Protect College Sports Act on Thursday in a procedural vote, dealing a significant blow to efforts to bring federal clarity to college athletics. The failed vote means the current landscape of Name, Image and Likeness deals, transfer portal chaos, and conference realignment will persist without congressional intervention for at least another year. The PCSA, which had been positioned as a framework to regulate athlete compensation and protect collegiate sports from further fragmentation, fell short of the support needed to advance. While technically the bill could still be revived before Congress adjourns, the likelihood remains minimal given the procedural setback. The rejection underscores deep divisions over how to structure college sports, with disagreements spanning athlete rights, state-level NIL regulations, and the balance between NCAA autonomy and federal oversight. Without a legislative solution, individual states and conferences will continue establishing their own rules, leaving athletes, schools, and conferences navigating an inconsistent patchwork of regulations.",
+      "leadHeadline": "NBA Eyeing Expansion to Las Vegas, Seattle by 2029",
+      "leadSource": "Front Office Sports · 2h ago",
+      "leadUrl": "https://frontofficesports.com/article/nba-eyeing-expansion-las-vegas-seattle-2029/",
+      "summary": "NBA Commissioner Adam Silver indicated the league is targeting 2029 for expansion to Las Vegas and Seattle, with formal plans expected to emerge in coming months. The expansion would mark the first league growth since 2004.",
+      "article": "NBA Commissioner Adam Silver signaled Friday that the league is zeroing in on 2029 as a target date for expansion into Las Vegas and Seattle, moving the conversation from aspirational to concrete. Silver's remarks, made ahead of the NBA Cup Finals, suggest the league has moved past internal deliberation and into preliminary positioning for the formal expansion process. Las Vegas has long been viewed as the primary target, with investors already circulating interest in an expansion bid; Seattle represents the return of NBA basketball to a city that lost the SuperSonics to Oklahoma City in 2008. The 2029 timeline is aggressive but achievable. It allows time for arena construction or renovation negotiations in both cities, local political approval, and the structuring of expansion fees, which could exceed $3 billion per franchise based on valuations of recent ownership sales. Magic Johnson has begun assembling investors for a potential Seattle bid, underscoring serious capital movement behind the idea. Expansion would increase the league to 32 teams and reshape the conference alignment. It also represents a substantial revenue opportunity for the NBA and existing owners, who would split expansion fees. The league's choice of 2029 suggests Silver believes the market, labor peace, and construction timelines align for execution within that window.",
       "tweets": []
     },
     {
-      "category": "contracts",
+      "category": "labor",
       "importance": 6,
-      "leadHeadline": "McDavid dominates as Oilers put together rare road win in Buffalo",
-      "leadSource": "Sportsnet · 3h ago",
-      "leadUrl": "",
-      "summary": "Connor McDavid led Edmonton to a victory in Buffalo on Thursday, a rare bright spot in the Oilers' historically weak road record in that arena.",
-      "article": "Connor McDavid delivered a dominant performance Thursday as the Edmonton Oilers secured a road win in Buffalo, breaking a troubling trend in what has been historically one of their worst venues. The Oilers' record in Buffalo had been bleak prior to this game, making the victory a notable departure from their typical struggles there. McDavid attacked the game with uncommon aggression, playing with what observers described as explosive intensity from the opening puck drop. The win provides Edmonton with momentum as they navigate a competitive Pacific Division stretch. The Oilers have continued to rely heavily on McDavid's production during critical road games, and his willingness to impose his will early often determines their ability to compete away from home. The victory improves Edmonton's overall record and signals potential depth in their lineup to complement their star player's contributions.",
-      "tweets": []
-    },
-    {
-      "category": "media",
-      "importance": 6,
-      "leadHeadline": "Raptors lineup gains flexibility as Barrett returns in win over Bucks",
-      "leadSource": "Sportsnet · 1h ago",
-      "leadUrl": "",
-      "summary": "RJ Barrett's return in Toronto's Thursday win over Milwaukee gave Raptors coach Darko Rajakovic tactical options after a season spent managing injury-induced roster gaps.",
-      "article": "RJ Barrett's return to the lineup Thursday night in Toronto's victory over the Milwaukee Bucks provided Raptors head coach Darko Rajakovic with newfound flexibility as the team navigates a season heavily disrupted by injuries. Throughout the year, Rajakovic has been forced to shuffle rotations and plug roster holes created by absences, limiting his ability to establish consistent lineups or long-term chemistry. Barrett's availability opens additional combinations and allows the Raptors to deploy him in multiple positions, easing the burden on other players who have been pressed into expanded roles. The win itself validated the coaching staff's patient approach to Barrett's return, suggesting the team can compete when healthy. How Toronto uses Barrett going forward will shape their trade deadline strategy and playoff positioning. The Raptors have demonstrated resilience despite injuries, but adding a capable wing back into the mix could meaningfully improve their ceiling for the final stretch of the season.",
+      "leadHeadline": "UCLA coach Bob Chesney's new contract includes intriguing NFL clause",
+      "leadSource": "NY Post Sports · just now",
+      "leadUrl": "https://nypost.com/2026/12/11/sports/ucla-coach-bob-chesney-new-contract-nfl-clause/",
+      "summary": "UCLA football coach Bob Chesney signed a new contract with an unusual clause reducing his buyout if he departs for an NFL position. The provision signals unusual flexibility in a college coaching deal.",
+      "article": "UCLA football coach Bob Chesney's new contract includes an unconventional clause that substantially reduces his buyout obligation if he departs for an NFL job, a rare and revealing provision in modern college coaching agreements. The clause acknowledges reality: Chesney, a successful college coach with demonstrated ability to build a program, is precisely the type of candidate NFL teams target. Rather than fight that inevitability, UCLA chose to ease his exit path to the NFL. College buyouts typically run $20 million to $40 million, designed to lock coaches in place. Chesney's NFL escape hatch cuts that number sharply, reducing UCLA's leverage if an NFL franchise comes calling. The move reflects both confidence in Chesney and pragmatism about retention in an era when elite college coaches increasingly use the NFL as an exit ramp. It also suggests UCLA views the ability to attract his next successor as preferable to absorbing a massive buyout on a coach who left willingly. This kind of clause remains rare, but signals shifting dynamics in college coaching contracts as the sport recognizes it cannot indefinitely compete with NFL resources and job security. For Chesney, it's a vote of confidence and a pathway—if he proves successful at UCLA, the NFL market remains open without crushing financial penalty.",
       "tweets": []
     },
     {
       "category": "media",
       "importance": 5,
-      "leadHeadline": "Could Fury-AJ superfight signal new era for boxing?",
-      "leadSource": "BBC Sport · 7h ago",
-      "leadUrl": "https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&amp;at_campaign=rss",
-      "summary": "Tyson Fury and Anthony Joshua face off Saturday in what's being billed as British boxing's biggest fight in a generation, with potential implications for the sport's heavyweight landscape.",
-      "article": "Tyson Fury and Anthony Joshua will meet Saturday in a superfight positioned as British boxing's most significant heavyweight clash in a generation. Both fighters carry scars from recent difficult periods in their careers, making Saturday's contest a moment of redemption and relevance for each. BBC sports editor Dan Roan examined the forces at play in the buildup, speaking with key figures in boxing to assess what a Fury-Joshua bout could mean for the broader sport. The fight arrives at a critical juncture for heavyweight boxing, which has fragmented across multiple title belts and organizations. A dominant performance by either fighter could consolidate interest and establish a clear top voice in the division, potentially setting up larger paydays and unification bouts in 2027. Neither fighter is at the peak of their powers, yet the British boxing establishment and international audience view this as a rare opportunity to crown a legitimate heavyweight champion through direct competition. The winner's next moves could reshape promotional landscapes and fighter compensation across the sport.",
+      "leadHeadline": "On the Air: Let Inside the NBA go out with Ernie Johnson",
+      "leadSource": "Sports Media Watch · 6h ago",
+      "leadUrl": "https://www.sportsmediawatch.com/2026/12/on-the-air-inside-the-nba-future-barkley-johnson/",
+      "summary": "Sports Media Watch argues that if Inside the NBA ends, the program should be allowed to conclude with Ernie Johnson at the anchor, honoring his decades as the show's consistent voice. The column reflects on the show's legacy amid Turner Sports transition uncertainty.",
+      "article": "Sports Media Watch advocates for a graceful sunset for Inside the NBA, one of cable sports television's most durable and beloved programs, with longtime host Ernie Johnson guiding viewers through a final season. The case is both practical and sentimental. Johnson has been the show's north star since its inception, a stable presence through coaching changes, cast rotations, and shifts in basketball trends. For viewers who have invited Inside the NBA into their homes for decades, Johnson's voice is inseparable from the program's identity. The broader context is Turner Sports' ongoing uncertainty about its sports portfolio following Warner Bros. Discovery's restructuring and the NBA's upcoming media-rights negotiations. Inside the NBA's fate hangs on those rights deals. If the show does not survive the next contract cycle, allowing Johnson to close it out maintains the show's dignity and respects its cultural footprint in sports television. Johnson's professionalism and credibility with fans make him the ideal steward for a farewell run. The alternative—abrupt cancellation or a diminished final season without Johnson—squanders the opportunity to honor a show that helped define how America consumed basketball analysis. For Turner and the NBA, there is no cost to this gesture and meaningful value in the relationship it preserves.",
       "tweets": []
     },
     {
       "category": "leagues",
       "importance": 4,
-      "leadHeadline": "NCAA Soccer Final Four Tests Reliance on Foreign Players",
-      "leadSource": "Sportico · 2h ago",
-      "leadUrl": "https://www.sportico.com/leagues/college-sports/2026/ncaa-soccer-final-four-foreign-players-1234960458/",
-      "summary": "A Sportico investigation into college soccer rosters reveals the influx of international players into elite programs has become a congressional concern, with the TEAM USA Act proposed to address pathways for domestic talent.",
-      "article": "The composition of rosters at America's elite college soccer programs has become a focal point for lawmakers and sports policy observers. A Sportico article examined the question of who actually fills rosters of top programs, finding that international players comprise a significant portion of squads. The influx prompted Rep. Tim Walberg's introduction of the TEAM USA Act, which would condition participation and funding opportunities on programs' development of domestic talent pathways. The issue highlights a broader tension in college sports: elite programs' competitive incentives to recruit globally versus a national interest in developing American players for future national team consideration. College soccer has become a primary pipeline for US Soccer's youth development, yet reliance on foreign recruitment potentially undermines that function. The NCAA Soccer Final Four provides a visible stage for examining whether top programs are adequately investing in American player development or outsourcing talent acquisition through international recruitment.",
-      "tweets": []
-    },
-    {
-      "category": "media",
-      "importance": 3,
-      "leadHeadline": "Jake Dickert's Michigan Move Is a Betrayal of Everything He Built at Wake Forest",
-      "leadSource": "Deadspin · 10h ago",
-      "leadUrl": "https://deadspin.com/jake-dickerts-michigan-move-is-a-betrayal-of-everything-he-built-at-wake-forest/",
-      "summary": "Wake Forest football coach Jake Dickert departed for Michigan despite building a playoff-contending program, raising questions about coaching loyalty and program priorities in college football.",
-      "article": "Jake Dickert's move from Wake Forest to Michigan represents a stark departure from the foundation he constructed at a mid-tier program. Wake Forest had become a playoff contender under his leadership, with the Demon Deacons developing a competitive culture and winning framework. Michigan, meanwhile, is a struggling program that presents significant rebuilding challenges. The move raises questions about whether Dickert's public commitments to Wake Forest's long-term project were genuine or merely stepping stones toward a more visible job. College football has normalized coaching departures to higher-profile programs, but the timing and circumstances here underscore the transient nature of loyalty in the sport. Wake Forest now faces the challenge of retaining momentum and finding a replacement capable of maintaining the competitive trajectory Dickert established. The broader college football landscape reflects ongoing instability at the coaching level, where financial incentives and prestige often outweigh institutional continuity.",
+      "leadHeadline": "2026 College football awards winners: Jeremiah Smith takes Maxwell, Biletnikoff; Jake Dickert named top coach",
+      "leadSource": "CBS Sports · 2h ago",
+      "leadUrl": "https://www.cbssports.com/college-football/news/college-football-awards-2026-winners-where-to-watch/",
+      "summary": "Jeremiah Smith won the Maxwell Award and the Biletnikoff Award for the 2026 college football season, while Jake Dickert was named the top coach. Smith's dual awards recognized his dominance at the receiver position.",
+      "article": "Jeremiah Smith swept major college football awards for the 2026 season, claiming both the Maxwell Award for outstanding player and the Biletnikoff Award, given to the nation's best receiver. The dual honors underscored Smith's exceptional season and his position as the most impactful pass catcher in the country. Jake Dickert was named the top coach of the season, recognizing his ability to lead and develop talent. The awards process, conducted Friday night, reflects the consensus view of Smith's production and his trajectory toward the NFL. His receipt of both the Maxwell and the Biletnikoff is not commonplace and signals both his individual brilliance and the high regard in which the voting body holds him. Smith's awards validate the expectations that surrounded him entering the season and position him as a leading candidate for the first rounds of the upcoming NFL Draft. Dickert's coaching award recognizes the growing prominence of his program and his ability to compete for national relevance.",
       "tweets": []
     }
   ],
@@ -2394,107 +2410,81 @@
   "deals": [],
   "ratings": [
     {
-      "event": "NFL Regular Season Week 13 Average",
-      "network": "Various",
-      "viewers_m": 19.2,
+      "event": "NBA Cup semifinals",
+      "network": "Amazon Prime",
+      "viewers_m": 2.03,
       "peak_viewers_m": null,
-      "league": "NFL",
-      "storyIndex": 8,
-      "context": "Highest viewership at this point in the season on record, up 3% year-over-year through Week 13.",
-      "capturedAt": "2026-12-11T07:23:37.008Z"
+      "league": "NBA",
+      "storyIndex": 17,
+      "context": "Up 21% from last year (1.67M) when games aired on Saturday; highest average for the round in recent seasons.",
+      "capturedAt": "2026-12-12T03:51:17.182Z"
     }
   ],
-  "ticket_prices": [
-    {
-      "event": "UFC Cleveland: Bo Nickal vs. Joe Pyfer",
-      "league": "OTHER",
-      "get_in_usd": 200,
-      "avg_usd": null,
-      "direction": "up",
-      "pct_change": 0,
-      "timeframe": "vs UFC 203",
-      "storyIndex": 16,
-      "context": "Starting ticket prices at $200 mark a fourfold increase from the cheapest seats at UFC 203 in Cleveland.",
-      "capturedAt": "2026-12-11T07:23:37.008Z"
-    }
-  ],
+  "ticket_prices": [],
   "sidebar": [
     {
-      "headline": "George Kittle, Travis Kelce Grant Wishes to Young Cancer Patient",
-      "source": "NY Post Sports · 3h ago",
-      "article": "George Kittle and Kyle Juszczyk appeared at the 17th annual Holiday Heroes event at Oracle Park, where they met 10-year-old Cannon, who is undergoing cancer treatment. After learning that Cannon's favorite team was the Kansas City Chiefs, Kittle made the moment one the young fan will remember. The event connects athletes with children facing serious illnesses, providing memorable experiences beyond typical fan interactions. Such appearances underscore professional athletes' role in their communities and the outsized impact of personal interaction on patients managing life-threatening conditions. Kittle's willingness to shift focus to a young fan's wishes demonstrates the human side of professional sports."
+      "headline": "Adam Silver: No Replacement Yet for WNBA's Engelbert",
+      "source": "Front Office Sports · 2h ago",
+      "article": "NBA Commissioner Adam Silver confirmed Friday that the league has not yet identified a successor to Cathy Engelbert as WNBA president, a position that has taken on greater visibility as the league pursues expansion and elevated media rights. Silver's remarks came ahead of the NBA Cup Finals and underscore the ongoing search for leadership. Engelbert's tenure included significant progress on labor relations, media deals, and visibility, but her departure creates a void in league operations. The WNBA's executive search is concurrent with the NBA's own strategic initiatives, including potential expansion and upcoming media negotiations. Finding the right fit for the WNBA role requires someone capable of managing growth, advocating for the league's interests in negotiations, and maintaining momentum with players and stakeholders. The absence of a named successor suggests the search is not rushing toward a hire; thoroughness may matter more than speed as the league evaluates candidates."
     },
     {
-      "headline": "Master P on NIL Earnings: 'I Just Want to Be Dad'",
-      "source": "Front Office Sports · 9h ago",
-      "article": "Master P discussed how his son Mercy Miller uses NIL earnings to purchase school supplies and fund free basketball camps. The music mogul emphasized fatherhood over financial gain, illustrating how second-generation athletes are approaching Name, Image and Likeness compensation. Mercy's approach mirrors a broader trend of young athletes using NIL money for community investment rather than purely personal consumption. The conversation highlights the generational shift in athlete entrepreneurship and social responsibility within college sports. Master P's perspective offers insight into parental guidance during the NIL era, where young players navigate sudden financial opportunity alongside athletic development."
+      "headline": "Tyson Foerster has natural hat trick in Flyers shutout win over Flames",
+      "source": "Sportsnet · 1h ago",
+      "article": "Tyson Foerster scored three goals in the first game of a natural hat trick, leading the Philadelphia Flyers to a 4-0 shutout win over the Calgary Flames on Friday night. Joseph Woll made 33 saves in the Flyers' net, delivering a strong performance in front of the crease. The victory ended a five-game losing streak for Philadelphia, a critical juncture for a team seeking to stabilize its season. Foerster's three-goal night was a natural hat trick, the rarest form of the feat, underscoring the efficiency of his play. The Flyers' shutout performance, coupled with Foerster's offensive outburst, signals a potential shift in momentum as the season progresses into its crucial second half."
     },
     {
-      "headline": "Austin Reaves' 'Snowtime' Sweater Signals Lakers' Confidence",
-      "source": "NY Post Sports · 3h ago",
-      "article": "Before facing the Utah Jazz on Thursday, Lakers guard Austin Reaves wore a grey sweater featuring himself and Luka Doncic with the text 'SNOWTIME,' a play on the broader Lakers narrative. The fashion statement reflects the team's internal confidence as they maintain momentum through the season. Such public displays of swagger represent the psychological dimension of contender mentality, where players project certainty before crucial games. The Snowtime branding has become shorthand for the Lakers' championship aspirations, and Reaves' willingness to wear it publicly underscores how comfortable players are with raised expectations. Fashion choices in professional sports often telegraph a team's mental state and collective belief."
+      "headline": "Littler sweeps past Kist to start Worlds title defence",
+      "source": "BBC Sport · 5h ago",
+      "article": "Luke Littler began his PDC World Championship title defense with a convincing 3-0 victory over Christian Kist on Friday, maintaining the dominant form that carried him to last year's title. Littler's sweep in the opening round sets up his path through the tournament and reinforces his status as the favorite to repeat. The victory was comfortable, without the drama or close sets that characterized some of his prior matches. Littler's efficient performance suggests he remains sharp and focused entering the defense phase of his reign."
     },
     {
-      "headline": "Premier League Weekend Preview: Liverpool and Newcastle Face Pivotal Moments",
-      "source": "The Guardian · 7h ago",
-      "article": "Andoni Iraola's Liverpool squad searches for consistency while Newcastle stands at a crossroads heading into the weekend slate. Sunderland enters seeking revenge against Forest after their San Siro trip to AC Milan ended in disappointment. Fulham, meanwhile, cannot rely on departed winger Harry Wilson and must find scoring options elsewhere under Álvaro Arbeloa's direction. The weekend features several storylines that could reshape the lower Premier League table standings. Each club faces different pressure points: Liverpool needs spark, Newcastle requires clarity on its direction, and Sunderland must bounce back from European disappointment. Fulham's offensive struggles despite solid play suggest underlying issues beyond personnel changes."
+      "headline": "What NHL Teams Are Being Held Back by Their Coaching Staffs",
+      "source": "Deadspin · 11h ago",
+      "article": "In the NHL's Pacific Division, the third playoff spot remains contested, with the San Jose Sharks hamstrung by coaching decisions that limit their ability to compete. Coaching staff decisions, from lineup management to in-game adjustments, can determine whether a team reaches the postseason or falls short. The Sharks' struggles suggest internal coaching issues are preventing the roster from performing to its capability. Coaching matters more during tight playoff races when marginal advantages compound into wins and losses. The story underscores how front offices and coaches must align on player usage and game strategy to maximize roster potential."
     },
     {
-      "headline": "UFC 335 on Saturday: Loaded Card Features Oliveira, Pavlovich",
-      "source": "CBS Sports · 5h ago",
-      "article": "UFC 335 takes place Saturday night in Las Vegas with a stacked card featuring Charles Oliveira and Sergei Pavlovich among top bets. The event offers multiple storylines across weight classes and fighting styles, with several contenders positioned to make statements. Betting action is expected to be robust given the fighter quality and multiple title implications across divisions. Analysts highlight Oliveira's striking evolution and Pavlovich's heavyweight destructive potential as marquee angles. The card demonstrates UFC's continued strength in event construction, layering multiple compelling narratives across a single evening to maximize viewer and wagering interest."
+      "headline": "Army vs. Navy Game 2026 prediction, pick, odds, spread: Black Knights, Midshipmen meet for 127th time",
+      "source": "CBS Sports · 2h ago",
+      "article": "The Army Black Knights and Navy Midshipmen renew college football's greatest rivalry Saturday on CBS for the 127th time, a matchup that transcends sport and represents a tradition spanning generations. Army-Navy games carry significance beyond the field: they honor service, celebrate institutional pride, and showcase football at its most elemental. The rivalry's longevity and consistency make it one of the sport's most reliable fixtures. Saturday's renewal will draw significant viewership and cable ratings, as it does annually, cementing its place in the college football calendar. Predictions and odds are secondary to the meaning embedded in the rivalry itself."
     },
     {
-      "headline": "Fox CFO Discusses FIFA World Cup Rights Strategy",
-      "source": "Sports Media Watch · 10h ago",
-      "article": "Fox CFO Steve Tomsic discussed the network's FIFA World Cup rights positioning, while Burke Magnus addressed MLB and NHL rights negotiations. Comcast co-CEO Mike Cavanagh reportedly stated that NBCUniversal is not for sale, addressing speculation around potential broadcast portfolio changes. The updates signal ongoing negotiations across major sports properties ahead of the 2027 and 2028 media rights cycles. These conversations occur against a backdrop of streaming expansion and changing viewer consumption patterns, forcing traditional broadcasters to defend sports rights against digital platforms."
+      "headline": "Magic Johnson Seeking Investors for NBA Seattle Bid",
+      "source": "Sportico · 9h ago",
+      "article": "Magic Johnson is assembling an investor group to pursue an NBA expansion franchise in Seattle, according to multiple people familiar with the process. Johnson's investment deck and preliminary discussions signal serious capital behind a Seattle bid. Though Johnson's spokesperson initially denied discussions were underway, evidence of an active investment deck suggests otherwise. Johnson's involvement lends credibility and visibility to the Seattle expansion effort and positions his group as a leading contender for the franchise rights. With Las Vegas and Seattle emerging as the NBA's primary expansion targets, Johnson's entry into the Seattle market reflects confidence in both the market and the viability of the expansion timeline."
     }
   ],
   "poll": {
-    "question": "Which storyline will have the biggest impact on 2027 sports business?",
+    "question": "Which city will receive its NBA expansion franchise first?",
     "options": [
-      "College sports regulation via federal legislation",
-      "NFL streaming expansion and viewership consolidation",
-      "International soccer player recruitment in US college programs",
-      "Boxing heavyweight unification and promotional consolidation"
+      "Las Vegas (by 2028)",
+      "Seattle (by 2029)",
+      "Las Vegas and Seattle simultaneously",
+      "Neither by 2029; timeline slips"
     ]
   },
   "predictions": [
     {
-      "statement": "Congress will pass some form of college sports regulatory framework within the next 18 months, though it will be narrower than the failed PCSA.",
-      "probability": 62,
-      "rationale": "The PCSA's rejection was procedural, not ideological. Bipartisan support for some regulation exists, but disagreements over scope and enforcement remain. A streamlined bill addressing NIL transparency and state coordination has better odds than comprehensive reform."
+      "statement": "Las Vegas receives its NBA expansion franchise before Seattle by 2030.",
+      "probability": 72,
+      "rationale": "Las Vegas has less political friction, stronger existing infrastructure, and earlier investor interest. The market appetite and arena readiness favor the Nevada timeline over Seattle's rebuild."
     },
     {
-      "statement": "NFL viewership will finish the 2024 season above 19M average per window, marking a third consecutive year of growth.",
-      "probability": 71,
-      "rationale": "Current pace through Week 13 sits at 19.2M, up 3% year-over-year. Playoff ratings typically exceed regular-season averages, and primetime positioning remains strong. Only a major geopolitical event would disrupt the upward trend."
+      "statement": "Magic Johnson successfully leads the Seattle expansion ownership group.",
+      "probability": 58,
+      "rationale": "Johnson's capital and profile are significant assets, but competitive bids from other groups (including other NBA legends) will emerge. His success depends on matching or exceeding rival offers and securing league approval."
     },
     {
-      "statement": "Tyson Fury defeats Anthony Joshua on Saturday and uses the win to position himself as the heavyweight unification target within 12 months.",
-      "probability": 55,
-      "rationale": "Both fighters are vulnerable, but Fury's experience in heavyweight unification scenarios gives him a slight edge. A convincing victory would reset his career narrative and open doors to Usyk rematches or other heavyweight consolidation fights."
+      "statement": "NBA Cup Finals ratings exceed 2.5M average viewership on Prime Video.",
+      "probability": 68,
+      "rationale": "Semis averaged 2.03M, up 21% year-over-year. Finals matchups typically draw bigger audiences than semis. Celtics' brand strength and championship appeal support higher peak viewership."
     },
     {
-      "statement": "College soccer programs will face increased scrutiny on international player composition, leading to at least two major programs adjusting recruitment strategy by 2027.",
-      "probability": 48,
-      "rationale": "Congressional interest alone may pressure programs, but competitive incentives favor international recruitment. Only federal or NCAA policy changes would force meaningful shifts. Two programs voluntarily adjusting is achievable but not highly probable without regulatory mandate."
+      "statement": "Inside the NBA completes a final full season with Ernie Johnson as anchor before 2027.",
+      "probability": 44,
+      "rationale": "Turner and the NBA's media-rights negotiations create uncertainty. While a graceful exit with Johnson is appealing, business pressures and cost-cutting may force earlier cancellation or restructuring. The show's fate depends on new rights holders."
     }
   ],
-  "injuries": [
-    {
-      "player": "RJ Barrett",
-      "team": "Toronto Raptors",
-      "league": "NBA",
-      "position": "SF",
-      "status": "RETURNING",
-      "injury": "Not specified",
-      "timeline": null,
-      "source": "Sportsnet",
-      "impact": "Barrett's return provides coach Darko Rajakovic with positional flexibility and tactical options previously limited by ongoing injuries.",
-      "storyIndex": 15
-    }
-  ],
+  "injuries": [],
   "picks": [
     {
       "type": "moneyline",
@@ -5928,22 +5918,22 @@
       "_pendingGrade": true
     }
   ],
-  "updatedAt": "2024-12-19T14:30:00Z",
+  "updatedAt": "2026-04-23T00:00:00Z",
   "highlights": [
     {
       "league": "NBA",
-      "title": "CAVALIERS at HEAT | FULL GAME HIGHLIGHTS | December 10, 2026",
-      "videoId": "w-ahUKaLZW0",
-      "thumbnail": "https://img.youtube.com/vi/w-ahUKaLZW0/mqdefault.jpg",
-      "timeAgo": "4h ago",
+      "title": "PG Drains a TOUGH Three Over the Defense",
+      "videoId": "35h-ker44AU",
+      "thumbnail": "https://img.youtube.com/vi/35h-ker44AU/mqdefault.jpg",
+      "timeAgo": "Just now",
       "isFallback": false
     },
     {
       "league": "NFL",
-      "title": "‘Found the SWEET SPOT’ Kurt Warner details how Cam Ward is making progress | Move the Sticks",
-      "videoId": "K9Fn3x94QNc",
-      "thumbnail": "https://img.youtube.com/vi/K9Fn3x94QNc/mqdefault.jpg",
-      "timeAgo": "8h ago",
+      "title": "Dan O on the Giants’ sideline moment 👀",
+      "videoId": "eRHSGf36aFw",
+      "thumbnail": "https://img.youtube.com/vi/eRHSGf36aFw/mqdefault.jpg",
+      "timeAgo": "5h ago",
       "isFallback": false
     },
     {
@@ -5951,58 +5941,330 @@
       "title": "MLB Players vs Cricket Stars (MLBx Mumbai ft. Deepak Chahar and Radha Yadav)",
       "videoId": "KI8TazY9YVw",
       "thumbnail": "https://img.youtube.com/vi/KI8TazY9YVw/mqdefault.jpg",
-      "timeAgo": "10d ago",
+      "timeAgo": "11d ago",
       "isFallback": false
     },
     {
       "league": "NHL",
-      "title": "Capitals vs. Kraken | NHL Highlights | Dec 10, 2026",
-      "videoId": "0rqfHO0o3yU",
-      "thumbnail": "https://img.youtube.com/vi/0rqfHO0o3yU/mqdefault.jpg",
-      "timeAgo": "2h ago",
+      "title": "Islanders vs. Hurricanes | NHL Highlights | Dec 11, 2026",
+      "videoId": "Z9K_z3xRJ9I",
+      "thumbnail": "https://img.youtube.com/vi/Z9K_z3xRJ9I/mqdefault.jpg",
+      "timeAgo": "1h ago",
       "isFallback": false
     },
     {
       "league": "WNBA",
-      "title": "Big 4 had the highlight reel working OVERTIME 🤩",
-      "videoId": "C7RAMlElEt0",
-      "thumbnail": "https://img.youtube.com/vi/C7RAMlElEt0/mqdefault.jpg",
-      "timeAgo": "11h ago",
+      "title": "Big stage, BIG rookie energy 🔥",
+      "videoId": "N7OgymLqvLk",
+      "thumbnail": "https://img.youtube.com/vi/N7OgymLqvLk/mqdefault.jpg",
+      "timeAgo": "10h ago",
       "isFallback": false
     },
     {
       "league": "SOCCER",
-      "title": "Sorting out all the controversy in Arsenal vs. Man City match 👀 | ESPN FC",
-      "videoId": "b7Awf0Keipo",
-      "thumbnail": "https://img.youtube.com/vi/b7Awf0Keipo/mqdefault.jpg",
-      "timeAgo": "10d ago",
+      "title": "CONTROVERSIAL ENDING 😱 No. 5 Marshall vs. No. 6 Cornell | NCAA Men's College Cup",
+      "videoId": "3x-_oD56dgc",
+      "thumbnail": "https://img.youtube.com/vi/3x-_oD56dgc/mqdefault.jpg",
+      "timeAgo": "1h ago",
       "isFallback": false
     }
   ],
   "reels": [
     {
-      "league": "NHL",
-      "title": "Capitals vs. Kraken | NHL Highlights | Dec 10, 2026",
-      "videoId": "0rqfHO0o3yU",
-      "author": "NHL",
-      "pubDate": "2026-12-11 05:40:51",
-      "link": "https://www.youtube.com/watch?v=0rqfHO0o3yU"
+      "league": "NBA",
+      "title": "PG Drains a TOUGH Three Over the Defense",
+      "videoId": "35h-ker44AU",
+      "author": "NBA",
+      "pubDate": "2026-12-12T03:36:34+00:00",
+      "link": "https://www.youtube.com/watch?v=35h-ker44AU"
     },
     {
       "league": "NBA",
-      "title": "CAVALIERS at HEAT | FULL GAME HIGHLIGHTS | December 10, 2026",
-      "videoId": "w-ahUKaLZW0",
+      "title": "A HUGE RIGHT-HAND SLAM FROM PG😤",
+      "videoId": "pbgKiWNlf28",
       "author": "NBA",
-      "pubDate": "2026-12-11 03:08:14",
-      "link": "https://www.youtube.com/watch?v=w-ahUKaLZW0"
+      "pubDate": "2026-12-12T03:33:45+00:00",
+      "link": "https://www.youtube.com/watch?v=pbgKiWNlf28"
+    },
+    {
+      "league": "NBA",
+      "title": "Stephon Castle Crosses Up His Defender and Hangs for the Finish",
+      "videoId": "YZKZfr7dPW4",
+      "author": "NBA",
+      "pubDate": "2026-12-12T03:19:32+00:00",
+      "link": "https://www.youtube.com/watch?v=YZKZfr7dPW4"
+    },
+    {
+      "league": "NHL",
+      "title": "Islanders vs. Hurricanes | NHL Highlights | Dec 11, 2026",
+      "videoId": "Z9K_z3xRJ9I",
+      "author": "NHL",
+      "pubDate": "2026-12-12T03:18:11+00:00",
+      "link": "https://www.youtube.com/watch?v=Z9K_z3xRJ9I"
+    },
+    {
+      "league": "NBA",
+      "title": "Castle to Wemby for the Highlight-Reel JAM💥",
+      "videoId": "Tr3q6m5x0uk",
+      "author": "NBA",
+      "pubDate": "2026-12-12T03:16:16+00:00",
+      "link": "https://www.youtube.com/watch?v=Tr3q6m5x0uk"
+    },
+    {
+      "league": "NHL",
+      "title": "Rangers vs. Red Wings | NHL Highlights | Dec 11, 2026",
+      "videoId": "5YlVQ0b1IqU",
+      "author": "NHL",
+      "pubDate": "2026-12-12T03:12:23+00:00",
+      "link": "https://www.youtube.com/watch?v=5YlVQ0b1IqU"
+    },
+    {
+      "league": "NHL",
+      "title": "Cuylle SPOILS Detroit's Epic Comeback! 💔🚨",
+      "videoId": "GUySJLeR7gA",
+      "author": "NHL",
+      "pubDate": "2026-12-12T03:10:34+00:00",
+      "link": "https://www.youtube.com/watch?v=GUySJLeR7gA"
+    },
+    {
+      "league": "NBA",
+      "title": "Baylor Scheierman Is Channeling JIMMY CHITWOOD Tonight",
+      "videoId": "pkl7oxWredo",
+      "author": "NBA",
+      "pubDate": "2026-12-12T03:06:26+00:00",
+      "link": "https://www.youtube.com/watch?v=pkl7oxWredo"
+    },
+    {
+      "league": "NHL",
+      "title": "Flames vs. Flyers | NHL Highlights | Dec 11, 2026",
+      "videoId": "0EYKZ42onhg",
+      "author": "NHL",
+      "pubDate": "2026-12-12T02:50:42+00:00",
+      "link": "https://www.youtube.com/watch?v=0EYKZ42onhg"
+    },
+    {
+      "league": "SOCCER",
+      "title": "CONTROVERSIAL ENDING 😱 No. 5 Marshall vs. No. 6 Cornell | NCAA Men's College Cup",
+      "videoId": "3x-_oD56dgc",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-12T02:43:38+00:00",
+      "link": "https://www.youtube.com/watch?v=3x-_oD56dgc"
+    },
+    {
+      "league": "NHL",
+      "title": "STOP! ✋ THIEF! 🧢",
+      "videoId": "psKhplwXpng",
+      "author": "NHL",
+      "pubDate": "2026-12-12T02:42:35+00:00",
+      "link": "https://www.youtube.com/watch?v=psKhplwXpng"
+    },
+    {
+      "league": "NBA",
+      "title": "Tatum's MONSTER JAM Has Agent Going CRAZY🤯",
+      "videoId": "CbXt4pEReR4",
+      "author": "NBA",
+      "pubDate": "2026-12-12T02:23:37+00:00",
+      "link": "https://www.youtube.com/watch?v=CbXt4pEReR4"
+    },
+    {
+      "league": "NHL",
+      "title": "Always check on your teammates! 🫂",
+      "videoId": "EMIsvbKJfvI",
+      "author": "NHL",
+      "pubDate": "2026-12-12T02:20:51+00:00",
+      "link": "https://www.youtube.com/watch?v=EMIsvbKJfvI"
+    },
+    {
+      "league": "NBA",
+      "title": "Dylan Harper's MONSTER JAM Gets a Big Reaction From Agent",
+      "videoId": "3N7goVyq3o0",
+      "author": "NBA",
+      "pubDate": "2026-12-12T02:07:53+00:00",
+      "link": "https://www.youtube.com/watch?v=3N7goVyq3o0"
+    },
+    {
+      "league": "NBA",
+      "title": "Payton Pritchard Somehow Gets This IMPOSSIBLE Jumper to Fall😳",
+      "videoId": "mFF98IEM3I4",
+      "author": "NBA",
+      "pubDate": "2026-12-12T01:58:43+00:00",
+      "link": "https://www.youtube.com/watch?v=mFF98IEM3I4"
+    },
+    {
+      "league": "NHL",
+      "title": "Even the Goalie Was Confused 💀",
+      "videoId": "FUqDf7U1Bn4",
+      "author": "NHL",
+      "pubDate": "2026-12-12T01:23:54+00:00",
+      "link": "https://www.youtube.com/watch?v=FUqDf7U1Bn4"
+    },
+    {
+      "league": "NHL",
+      "title": "That puck didn't stick around for long 💣",
+      "videoId": "HuPmZgHRiRM",
+      "author": "NHL",
+      "pubDate": "2026-12-12T01:01:07+00:00",
+      "link": "https://www.youtube.com/watch?v=HuPmZgHRiRM"
+    },
+    {
+      "league": "SOCCER",
+      "title": "Premier League's dominance declining? 😬 + UCL predictions, Kylian Mbappe &amp; more! | ESPN FC",
+      "videoId": "mvazAyMD8g8",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-12T00:29:36+00:00",
+      "link": "https://www.youtube.com/watch?v=mvazAyMD8g8"
+    },
+    {
+      "league": "SOCCER",
+      "title": "Rank these three strikers: Raphinha, Haaland and Mbappé 💥 | ESPN FC Extra Time",
+      "videoId": "B0RWGWycwVE",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-12T00:08:13+00:00",
+      "link": "https://www.youtube.com/watch?v=B0RWGWycwVE"
+    },
+    {
+      "league": "SOCCER",
+      "title": "A WASTE OF TIME! 🗣️ Ale Moreno hits back at Poch's demands ahead of 'Relegation Clasico' | ESPN FC",
+      "videoId": "xuMJLK1VUNk",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-12T00:04:10+00:00",
+      "link": "https://www.youtube.com/watch?v=xuMJLK1VUNk"
+    },
+    {
+      "league": "SOCCER",
+      "title": "Arsenal or Real Madrid BEST POSITIONED to win Champions League!? 👀 | ESPN FC",
+      "videoId": "wtO9MuQQwNQ",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-11T23:49:22+00:00",
+      "link": "https://www.youtube.com/watch?v=wtO9MuQQwNQ"
+    },
+    {
+      "league": "SOCCER",
+      "title": "Vini Jr.'s benching + Mbappé's 2 goals in Real Madrid's 4-2 win at Arsenal 👀 | ESPN FC",
+      "videoId": "A2o40OEBNd4",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-11T23:38:17+00:00",
+      "link": "https://www.youtube.com/watch?v=A2o40OEBNd4"
+    },
+    {
+      "league": "SOCCER",
+      "title": "Reaction as LALIGA teams earn KEY WINS vs. Premier League teams in UEFA Champions League 👏 | ESPN FC",
+      "videoId": "KtxeIO9EDF8",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-11T23:31:05+00:00",
+      "link": "https://www.youtube.com/watch?v=KtxeIO9EDF8"
     },
     {
       "league": "NFL",
-      "title": "‘Found the SWEET SPOT’ Kurt Warner details how Cam Ward is making progress | Move the Sticks",
-      "videoId": "K9Fn3x94QNc",
+      "title": "Dan O on the Giants’ sideline moment 👀",
+      "videoId": "eRHSGf36aFw",
       "author": "NFL on ESPN",
-      "pubDate": "2026-12-10 23:03:44",
-      "link": "https://www.youtube.com/watch?v=K9Fn3x94QNc"
+      "pubDate": "2026-12-11T22:58:09+00:00",
+      "link": "https://www.youtube.com/watch?v=eRHSGf36aFw"
+    },
+    {
+      "league": "NFL",
+      "title": "WEEK 14 PICKS &amp; PREDICTIONS 🔮 Bills-Packers, 49ers-Bengals + Giants' injuries &amp; more 👀 | NFL Live",
+      "videoId": "QbnzFQSnknc",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-11T22:57:40+00:00",
+      "link": "https://www.youtube.com/watch?v=QbnzFQSnknc"
+    },
+    {
+      "league": "NFL",
+      "title": "@IanRapoport details what a coaching change might look like for the Cowboys ✍️",
+      "videoId": "ZdTvpCaYB-c",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-11T22:57:31+00:00",
+      "link": "https://www.youtube.com/watch?v=ZdTvpCaYB-c"
+    },
+    {
+      "league": "NFL",
+      "title": "Does Stephen A. have a point? 🤔 (via RichEisenShowOfficial)",
+      "videoId": "AfmqApHgvB0",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-11T22:56:52+00:00",
+      "link": "https://www.youtube.com/watch?v=AfmqApHgvB0"
+    },
+    {
+      "league": "SOCCER",
+      "title": "Elche vs. Sevilla | LALIGA Highlights | ESPN FC",
+      "videoId": "xPxoLdCXOE8",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-11T22:08:07+00:00",
+      "link": "https://www.youtube.com/watch?v=xPxoLdCXOE8"
+    },
+    {
+      "league": "NFL",
+      "title": "The Keys to a Packers Win Over the Bills",
+      "videoId": "HLHlyejLthA",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-11T22:00:13+00:00",
+      "link": "https://www.youtube.com/watch?v=HLHlyejLthA"
+    },
+    {
+      "league": "NFL",
+      "title": "Still love between these two 💯",
+      "videoId": "wnG752RT6Ks",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-11T21:41:13+00:00",
+      "link": "https://www.youtube.com/watch?v=wnG752RT6Ks"
+    },
+    {
+      "league": "NFL",
+      "title": "How Todd Monken has made it WORK",
+      "videoId": "GN6uub1x8vg",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-11T21:00:32+00:00",
+      "link": "https://www.youtube.com/watch?v=GN6uub1x8vg"
+    },
+    {
+      "league": "NFL",
+      "title": "Is it time to MOVE ON from Jaylen Waddle? 🫣",
+      "videoId": "MlLDWN4VzS0",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-11T20:00:07+00:00",
+      "link": "https://www.youtube.com/watch?v=MlLDWN4VzS0"
+    },
+    {
+      "league": "WNBA",
+      "title": "Big stage, BIG rookie energy 🔥",
+      "videoId": "N7OgymLqvLk",
+      "author": "WNBA",
+      "pubDate": "2026-12-11T17:33:49+00:00",
+      "link": "https://www.youtube.com/watch?v=N7OgymLqvLk"
+    },
+    {
+      "league": "WNBA",
+      "title": "Alyssa Thomas | 2026 WNBA Season Highlights",
+      "videoId": "2_VyCBJeN_I",
+      "author": "WNBA",
+      "pubDate": "2026-12-11T17:30:34+00:00",
+      "link": "https://www.youtube.com/watch?v=2_VyCBJeN_I"
+    },
+    {
+      "league": "WNBA",
+      "title": "Episode 4: Behind the Lens &amp; Beyond the Court",
+      "videoId": "liAA-z0bQT0",
+      "author": "WNBA",
+      "pubDate": "2026-12-11T16:59:58+00:00",
+      "link": "https://www.youtube.com/watch?v=liAA-z0bQT0"
+    },
+    {
+      "league": "WNBA",
+      "title": "Kiki Rice couldn’t be stopped this season 💪",
+      "videoId": "dcZEX6iWybo",
+      "author": "WNBA",
+      "pubDate": "2026-12-11T16:06:20+00:00",
+      "link": "https://www.youtube.com/watch?v=dcZEX6iWybo"
+    },
+    {
+      "league": "WNBA",
+      "title": "Two competitions. Two unforgettable performances 🏆",
+      "videoId": "bRZRBWQjZJc",
+      "author": "WNBA",
+      "pubDate": "2026-12-11T15:09:00+00:00",
+      "link": "https://www.youtube.com/watch?v=bRZRBWQjZJc"
     },
     {
       "league": "WNBA",
@@ -6027,62 +6289,6 @@
       "author": "WNBA",
       "pubDate": "2026-12-10T17:30:08+00:00",
       "link": "https://www.youtube.com/watch?v=Wt6SiDYOg3g"
-    },
-    {
-      "league": "WNBA",
-      "title": "The rooks set the bar HIGH 👏",
-      "videoId": "qaENE4HyleA",
-      "author": "WNBA",
-      "pubDate": "2026-12-10T17:00:25+00:00",
-      "link": "https://www.youtube.com/watch?v=qaENE4HyleA"
-    },
-    {
-      "league": "WNBA",
-      "title": "53 POINTS. ONE HISTORIC NIGHT. 🔥",
-      "videoId": "OTKmCz_bGkk",
-      "author": "WNBA",
-      "pubDate": "2026-12-10T16:00:28+00:00",
-      "link": "https://www.youtube.com/watch?v=OTKmCz_bGkk"
-    },
-    {
-      "league": "WNBA",
-      "title": "A little French finesse in the Big Apple 🇫🇷🗽",
-      "videoId": "gdDh1oTZ75g",
-      "author": "WNBA",
-      "pubDate": "2026-12-09T19:00:03+00:00",
-      "link": "https://www.youtube.com/watch?v=gdDh1oTZ75g"
-    },
-    {
-      "league": "WNBA",
-      "title": "Kayla McBride | 2026 WNBA Season Highlights",
-      "videoId": "K9G31zIgYXs",
-      "author": "WNBA",
-      "pubDate": "2026-12-09T18:30:14+00:00",
-      "link": "https://www.youtube.com/watch?v=K9G31zIgYXs"
-    },
-    {
-      "league": "WNBA",
-      "title": "Sydney Taylor was MUST-SEE hoops 🤩",
-      "videoId": "_w5hzLRfh1M",
-      "author": "WNBA",
-      "pubDate": "2026-12-09T18:00:13+00:00",
-      "link": "https://www.youtube.com/watch?v=_w5hzLRfh1M"
-    },
-    {
-      "league": "SOCCER",
-      "title": "Sorting out all the controversy in Arsenal vs. Man City match 👀 | ESPN FC",
-      "videoId": "b7Awf0Keipo",
-      "author": "ESPN FC",
-      "pubDate": "2026-12-01 02:12:09",
-      "link": "https://www.youtube.com/watch?v=b7Awf0Keipo"
-    },
-    {
-      "league": "MLB",
-      "title": "MLB Players vs Cricket Stars (MLBx Mumbai ft. Deepak Chahar and Radha Yadav)",
-      "videoId": "KI8TazY9YVw",
-      "author": "MLB",
-      "pubDate": "2026-12-01 01:00:10",
-      "link": "https://www.youtube.com/watch?v=KI8TazY9YVw"
     }
   ]
 }
