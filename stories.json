@@ -2,70 +2,80 @@
   "clusters": [
     {
       "category": "leagues",
-      "importance": 9,
-      "leadHeadline": "Anthony Joshua beats Tyson Fury on points as heavyweight grudge match falls flat",
-      "leadSource": "The Guardian · 1h ago",
-      "leadUrl": "https://www.theguardian.com/sport/2026/dec/12/anthony-joshua-beats-tyson-fury-on-points-as-heavyweight-grudge-match-falls-flat",
-      "summary": "Joshua outpointed a worn Fury over 12 rounds in Cardiff to claim a third world heavyweight title, though the anticipated explosive fight disappointed crowds who jeered the anticlimactic finish.",
-      "article": "Anthony Joshua won a majority decision over Tyson Fury in Cardiff on Saturday night, capturing his third world heavyweight championship in a fight that fell far short of the knockout drama the boxing world anticipated.\n\nJoshua was the clear and deserved winner across the 12-round distance, outboxing a listless and visibly fatigued Fury. The referee audibly told both fighters during the action that \"it's boring,\" a damning commentary on a fight billed as the defining British heavyweight matchup. Two of the three judges scored it for Joshua; one had it even.\n\nThe result closes out a golden era of British heavyweight boxing on a whimper rather than a bang. Fury, once dominant and sharp, looked a shell of his former self, unable to muster the explosive combinations or lateral movement that defined his prime. Joshua, by contrast, imposed himself methodically, controlling distance and landing the cleaner work.\n\nFor Joshua, the victory means a first meaningful heavyweight title since his 2019 reign. For Fury, it marks a stark descent from his status as the division's most feared operator. The fight's tepid reception underscores boxing's broader struggle: even when two former champions collide in a major market, the sport cannot guarantee the spectacle its audience craves.",
+      "importance": 8,
+      "leadHeadline": "Jack Harrison leads New England Revolution's return to MLS Cup with 2-0 win over Charlotte",
+      "leadSource": "The Guardian · just now",
+      "leadUrl": "https://www.theguardian.com/football/2026/dec/12/mls-playoffs-new-england-revolution-charlotte-fc-vancouver-whitecaps-st-louis",
+      "summary": "New England Revolution defeated Charlotte FC 2-0 at Gillette Stadium on Saturday night to reach the MLS Cup, with Alhassan Yusuf and Peyton Miller scoring first-half goals.",
+      "article": "The New England Revolution are Eastern Conference champions, defeating Charlotte FC 2-0 at Gillette Stadium on Saturday night to reach MLS Cup 2026 presented by Audi. Yusuf, with his back to the net at the top of the 6-yard box, used his first touch to stop an entry played in by Harrison before he turned and scored on the second touch to make it 1-0 in the 13th minute. In the 34th minute, 19-year-old defender Peyton Miller took flight, doubling the Revs lead to 2-0 with a nice header. Harrison led his team-mates in crosses (seven), chances created (three), and competed in the most duels (13). New England's defense held Charlotte to just three shots on goal while leading the game in possession. This will be the sixth time the Revs advance to the MLS Cup, the last time in 2014 losing to the LA Galaxy. New England plays Vancouver or St. Louis on Friday for its first MLS Cup title.",
+      "tweets": []
+    },
+    {
+      "category": "revenue",
+      "importance": 7,
+      "leadHeadline": "Celtics Win NBA Cup As Player Payouts Reach Record High $605K",
+      "leadSource": "Front Office Sports · 5h ago",
+      "leadUrl": "https://frontofficesports.com/article/celtics-win-nba-cup-as-player-payouts-reach-record-high-605k/",
+      "summary": "The Boston Celtics claimed the NBA Cup title as first-place prize money reached $605,000, a 20% increase from 2023 purses. The NBA's investment in its midseason tournament continues to grow player compensation significantly.",
+      "article": "The Boston Celtics won the NBA Cup on Saturday night, claiming a tournament that has become a genuine marquee event for the league. The top prize jumped to $605,000 per player on the winning roster, marking a 20% increase from 2023 when the inaugural tournament launched. The expansion of player payouts reflects the NBA's confidence in the Cup format as a ratings draw and a meaningful competition that sits between the regular season and playoffs. The Celtics' victory extends their dominance into the midseason stage, a tournament designed to give teams a secondary championship opportunity and fans a compelling December event. Early viewership numbers from the semifinals showed the tournament is gaining traction with casual audiences, particularly on Prime Video. The NBA's decision to substantially increase prize money signals management's commitment to making the Cup a permanent fixture rather than an experimental format. Players have embraced the event as a way to earn significant bonuses while competing in meaningful games during a period that would otherwise feel routine. The tournament structure has stabilized around a 32-team field divided into groups, with knockout rounds leading to a final. The Celtics, as one of the league's strongest rosters, converted their group-play success into a championship run.",
       "tweets": [
         {
-          "url": "https://twitter.com/netflix/status/2131548412546003169",
-          "html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\" data-theme=\"dark\"><p>Anthony Joshua getting ready 👀\n\nFury vs. Joshua is LIVE now on Netflix. https://t.co/ZVDNcuS930</p>&mdash; Netflix (@netflix) <a href=\"https://twitter.com/netflix/status/2131548412546003169\">December 12, 2026</a></blockquote>",
-          "author_name": "Netflix",
-          "author_url": "https://twitter.com/netflix",
-          "dateMs": 1797035718000
+          "url": "https://twitter.com/NBA/status/2131597114287476883",
+          "html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\" data-theme=\"dark\"><p>JAYSON TATUM IS THE 2026 @emirates NBA CUP MVP!\n\nJT averaged 27.9 PPG, 9.1 RPG, 6.4 APG in tournament play, leading the Celtics to their first NBA Cup 🏆 https://t.co/atD8GkgGuy</p>&mdash; NBA (@NBA) <a href=\"https://twitter.com/NBA/status/2131597114287476883\">December 12, 2026</a></blockquote>",
+          "author_name": "NBA",
+          "author_url": "https://twitter.com/NBA",
+          "dateMs": 1797047329000
         }
       ]
     },
     {
-      "category": "leagues",
-      "importance": 8,
-      "leadHeadline": "NBA Eyeing Expansion to Las Vegas, Seattle by 2029",
-      "leadSource": "Front Office Sports · 5h ago",
-      "leadUrl": "https://frontofficesports.com/article/nba-eyeing-expansion-las-vegas-seattle-2029/",
-      "summary": "NBA Commissioner Adam Silver signaled Friday that the league is actively exploring expansion to Las Vegas and Seattle, with both markets expected to join by 2029.",
-      "article": "NBA Commissioner Adam Silver told reporters Friday that the league is pursuing expansion into Las Vegas and Seattle, with both franchises expected to begin play by 2029.\n\nThe disclosure came ahead of the NBA Cup Finals and represents a formal acceleration of what had been discussed privately for months. Silver did not announce a formal application process or expansion fee, but his comments suggest serious internal work is already underway to evaluate market readiness, arena infrastructure, and ownership viability in both cities.\n\nSeattle has been without an NBA team since the SuperSonics relocated to Oklahoma City in 2008, leaving an 18-year void in a major metropolitan market. Las Vegas has never housed an NBA franchise, though the city has become a major sports hub following the NFL's Raiders relocation in 2020 and the NHL's Golden Knights entry in 2017.\n\nMagic Johnson has separately begun assembling an investor group for a potential Seattle bid, Sportico reported Friday, though Johnson's representatives initially denied the effort before the outlet obtained an investment deck from his company. The 2029 timeline would align with the conclusion of the current NBA media-rights cycle and allow time for new ownership structures to form.\n\nThe expansion would mark the first NBA growth since Charlotte joined in 2004 and would generate substantial franchise fees, likely exceeding $2.5 billion per team based on current valuation trends.",
+      "category": "media",
+      "importance": 7,
+      "leadHeadline": "Where to watch UFC 335, start times and more key info for tonight's fight card featuring Oliveira vs. Lopes",
+      "leadSource": "CBS Sports · 1h ago",
+      "leadUrl": "https://www.cbssports.com/ufc/news/ufc-335-fight-card-date-charles-oliveira-diego-lopes-main-event/",
+      "summary": "UFC 335 takes place Saturday night in Las Vegas with Charles Oliveira defending his BMF title against Diego Lopes. The fight card will stream live on Paramount+ with full schedule and viewing details available.",
+      "article": "UFC 335 is scheduled for Saturday night at T-Mobile Arena in Las Vegas, headlined by a BMF Championship bout between Charles Oliveira and Diego Lopes. The event marks another high-profile offering on the UFC's calendar as the organization continues to leverage marquee fighters to drive viewership across its media partnerships. Oliveira, a former lightweight champion and perennial title contender, will defend the interim BMF title against Lopes, a rising lightweight known for aggressive striking and submission grappling. The BMF title has become a significant draw for the UFC, offering fighters a path to recognition outside the conventional championship system and giving fans a different kind of competitive framework. Paramount+ holds the exclusive streaming rights for the full card, making it a key barometer for UFC viewership trends on traditional premium streaming services as the sport competes with Netflix and other platforms for combat sports rights. The bout carries particular weight given the UFC's ongoing media rights negotiations and its efforts to maintain pricing power across its portfolio. Oliveira brings veteran star power and legitimacy as a multiple-time title challenger, while Lopes represents emerging talent with significant upside. The card reflects the UFC's strategy of building depth at lightweight while maintaining heavyweight and middleweight centerpieces. Full fight order and start times are available on the CBS Sports and Paramount+ websites.",
       "tweets": []
     },
     {
       "category": "media",
-      "importance": 7,
-      "leadHeadline": "NBA Cup semis continue viewership growth for event, Prime Video",
-      "leadSource": "Sports Media Watch · 13h ago",
-      "leadUrl": "https://www.sportsmediawatch.com/2026/12/nba-cup-viewership-increase-semifinals-prime-video/",
-      "summary": "Tuesday's NBA Cup semifinals averaged 2.03 million viewers on Prime Video, up 21 percent from last year's Saturday broadcast, marking continued momentum for the new tournament format.",
-      "article": "The NBA Cup semifinals drew 2.03 million average viewers on Prime Video on Tuesday, a 21 percent increase from the same round last year when games aired on Saturday and averaged 1.67 million viewers.\n\nThe growth underscores steady audience building for the mid-season tournament, which the NBA rebranded and reformatted in 2024. The numbers represent the highest average for the semifinals round in the event's history.\n\nPrime Video's exclusive broadcast window for the semifinals aligns with Amazon's broader sports streaming ambitions. The NBA has increasingly leaned on the platform for marquee regular-season games and special events, using it to diversify viewership away from traditional cable and network television.\n\nThe 21 percent year-over-year lift, despite moving from a weekend slot to a weekday broadcast, suggests the NBA Cup is gaining traction with fans rather than losing relevance as a novelty tournament. The Finals viewership will provide the next barometer of audience appetite.",
-      "tweets": []
-    },
-    {
-      "category": "labor",
       "importance": 6,
-      "leadHeadline": "Adam Silver: No Replacement Yet for WNBA's Engelbert",
-      "leadSource": "Front Office Sports · 6h ago",
-      "leadUrl": "https://frontofficesports.com/article/adam-silver-no-replacement-wnba-engelbert/",
-      "summary": "NBA Commissioner Adam Silver confirmed Friday that the league has not yet identified a replacement for WNBA Commissioner Cathy Engelbert, who announced her departure earlier this month.",
-      "article": "NBA Commissioner Adam Silver told reporters Friday that the league remains without a replacement candidate for WNBA Commissioner Cathy Engelbert, who announced her departure earlier this month after six seasons in the role.\n\nSilver did not specify a timeline for the hire or indicate whether the search was internal, external, or both. The commissioner's remarks came as the NBA released expansion details about Las Vegas and Seattle, suggesting the league is managing multiple executive-level transitions simultaneously.\n\nEngelbert's departure marks a significant inflection point for the WNBA, which has experienced rapid growth in attendance, media valuation, and player compensation under her tenure. Her exit creates uncertainty around strategic direction at a moment when the league is negotiating its next collective bargaining agreement and exploring expanded media deals.\n\nThe WNBA's next commissioner will inherit a league valued far higher than when Engelbert assumed the role, but will also face immediate pressures around player salary scales, revenue sharing, and the integration of international talent into the ecosystem.",
+      "leadHeadline": "Rogers and Palmer earn Chelsea chaotic draw at Manchester City amid VAR drama",
+      "leadSource": "The Guardian · 7h ago",
+      "leadUrl": "https://www.theguardian.com/football/2026/dec/12/manchester-city-chelsea-premier-league-match-report",
+      "summary": "Manchester City and Chelsea played to a 3-3 draw in a chaotic Premier League match filled with VAR controversy and defensive lapses. The result highlighted the defensive fragility that has defined Enzo Maresca's Chelsea side this season.",
+      "article": "Manchester City and Chelsea ended Saturday's Premier League match in a 3-3 draw, a result that encapsulated the defensive inconsistency plaguing both sides this season. Chelsea goals came from Rogers and Palmer, while City's attack generated enough chances to have won comfortably on a different day. The match was decided as much by VAR interventions and technology reviews as by the quality of play on the field, a dynamic that has increasingly drawn criticism from managers and fans alike. Enzo Maresca's Chelsea side has struggled with defensive organization throughout the campaign, and this draw is symptomatic of a broader pattern. Despite moments of creative dominance, particularly in the attacking third, the team conceded multiple times from defensive breakdowns and set pieces. Manchester City's own defensive issues were on full display, suggesting that even Pep Guardiola's structured approach has cracks when execution falters. The 101 minutes of action mentioned in coverage reflects the accumulation of VAR checks and injury stoppages that have become routine in modern Premier League football. Both teams had legitimate claims for goals denied or allowed by the technology, adding to the sense of chaos that defined the match. Chelsea remains in the title hunt despite defensive concerns, while City's ability to construct attacks suggests they retain enough quality to compete for the crown. The result leaves both teams outside the automatic European positions, a troubling development for sides with championship aspirations.",
       "tweets": []
     },
     {
-      "category": "contracts",
+      "category": "media",
       "importance": 5,
-      "leadHeadline": "How trust in Scott Morrow allowed Rangers to trade away Braden Schneider",
-      "leadSource": "NY Post Sports · 1h ago",
-      "leadUrl": "https://nypost.com/2026/12/12/sports/trust-in-scott-morrow-allowed-rangers-to-trade-away-braden-schneider/",
-      "summary": "The Rangers dealt defenseman Braden Schneider to Buffalo for forward Ryan McLeod, with Scott Morrow's breakout season at the blue line providing confidence to move the former first-round pick.",
-      "article": "The New York Rangers traded defenseman Braden Schneider to the Buffalo Sabres for forward Ryan McLeod on Saturday, a move made possible by the emergence of Scott Morrow as a reliable depth defender.\n\nSchneider, the 16th overall pick in the 2021 NHL Draft, had been a fixture on the Rangers' back line since his entry into the league but had plateaued in secondary and third-pairing minutes. McLeod brings forward depth and penalty-killing capability, addressing a secondary scoring gap the Rangers have carried through the season's first third.\n\nMorrow's progression from prospect to NHL-ready defenseman gave Rangers management sufficient comfort to exit Schneider's contract without severely weakening depth. Morrow has logged consistent minutes at the blue line this season while maintaining a plus/minus rating that justifies expanded ice time.\n\nThe swap represents a calculated bet that McLeod's versatility will yield more value than Schneider's remaining contract years, while Morrow can grow into the vacated slot. For Buffalo, Schneider represents a younger back-line piece on a rebuild trajectory.",
+      "leadHeadline": "Drama, chaos and uncertainty - a game to sum up Man City's season",
+      "leadSource": "BBC Sport · 5h ago",
+      "leadUrl": "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "Manchester City's 3-3 draw with Chelsea exposed the defensive vulnerabilities that have haunted the club throughout the season. The result suggests structural issues beyond individual match performances.",
+      "article": "Manchester City's 3-3 draw against Chelsea on Saturday crystallized a season marked by inconsistency and defensive lapses that have undermined Pep Guardiola's usually watertight system. The match, which stretched beyond regulation time due to VAR reviews, became a microcosm of a larger problem: City's inability to control defensive situations while also generating sufficient attacking dominance to put matches away. The 3-3 scoreline is not typical of Guardiola's teams, which historically build winning records on defensive solidity first. The chaos evident in this single match has been a recurring theme across the campaign, suggesting that the issues are not tactical adjustments but rather personnel and execution at the moment of defensive transition. City's attack remains potent, with multiple players capable of creating and finishing chances, but that offensive strength has been neutralized repeatedly by defensive vulnerabilities. Chelsea's ability to score three times against City indicates that neither side has found defensive reliability this season. The uncertainty referenced in BBC Sport's framing applies not just to this match but to City's broader title chances. If City cannot resolve defensive issues by the backend of the season, they will fall short of their championship ambitions. The result leaves City outside the automatic promotion spots in the title race, a development few would have predicted at the start of the season.",
       "tweets": []
     },
     {
       "category": "media",
       "importance": 4,
-      "leadHeadline": "On the Air: Let Inside the NBA go out with Ernie Johnson",
-      "leadSource": "Sports Media Watch · 10h ago",
-      "leadUrl": "https://www.sportsmediawatch.com/2026/12/on-the-air-inside-the-nba-future-barkley-johnson/",
-      "summary": "A Sports Media Watch column argues that Inside the NBA should conclude its broadcast run with Ernie Johnson at the helm, honoring the show's legacy through its most recognizable voice.",
-      "article": "Sports Media Watch published a column Friday arguing that Inside the NBA should allow Ernie Johnson to serve as the final host of the long-running analysis show, rather than attempting a full roster overhaul or abrupt transition.\n\nJohnson has been the program's anchor since its 1999 debut and has become synonymous with the show's voice across two decades of shifts in basketball media, broadcasting technology, and league narrative. The column contends that Johnson's institutional knowledge and audience connection make him the natural custodian of a farewell run.\n\nInside the NBA has faced uncertainty about its future following the NBA's media-rights realignment. The show's fate depends on where games migrate among ABC, ESPN, and other platforms, and whether the new rights holders commit resources to maintaining the post-game analysis franchise.\n\nThe column does not report concrete news about the show's renewal or cancellation, but rather makes a case for honoring the program's legacy through its most familiar figure rather than pursuing a dramatic refresh that might alienate longtime viewers.",
+      "leadHeadline": "More glory for Greaves with dominant win over Wade",
+      "leadSource": "BBC Sport · 3h ago",
+      "leadUrl": "https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "Beau Greaves won the World Darts Championship on Saturday with a dominant 3-0 victory over James Wade in the final. The triumph marks a breakthrough major title for Greaves in professional darts.",
+      "article": "Beau Greaves captured the World Darts Championship on Saturday with a commanding 3-0 defeat of James Wade at Ally Pally in London. Greaves' performance was clinical and consistent throughout the match, rarely allowing Wade space to generate momentum or construct breaks. The victory represents a significant breakthrough for Greaves in professional darts, a sport where major titles have traditionally been concentrated among a small group of elite players. Wade, a veteran contender with multiple World Championship finals appearances, was unable to match Greaves' intensity or accuracy in the decisive moments. Greaves' pathway to this title involved multiple rounds against established players, suggesting that the younger generation is pushing successfully into the upper tier of competitive darts. The championship victory carries substantial prize money and ranking points that will position Greaves prominently in next season's tour schedules and world rankings. BBC Sport also noted a parallel achievement: Jack Drayton, a scratch golfer, made a dream debut in a separate competition, indicating that weekend sports delivered breakthrough performances across multiple disciplines. Greaves' darts triumph, while not commanding the mass-market attention of football or rugby, represents a significant professional achievement within the darts community and signals a shift in the sport's hierarchy.",
+      "tweets": []
+    },
+    {
+      "category": "media",
+      "importance": 3,
+      "leadHeadline": "Why Golden Knights goal stood after Maple Leafs challenge",
+      "leadSource": "Sportsnet · just now",
+      "leadUrl": "",
+      "summary": "Nic Dowd's second-period goal for the Vegas Golden Knights was upheld after a Toronto Maple Leafs coach's challenge in Saturday's NHL game. The Hockey Central panel analyzed the goal-line decision and the technology that confirmed it.",
+      "article": "The Vegas Golden Knights' Nic Dowd scored in the second period against the Toronto Maple Leafs on Saturday night, and the goal stood after the Maple Leafs exercised their coach's challenge. The Hockey Central panel on Sportsnet broke down the play and the review process that led to the confirmation of the goal. Coach's challenges have become a standard mechanism in modern hockey, allowing teams one opportunity per game to contest a goal through video review. The panel's analysis suggested that the goal-line technology and replay footage clearly showed the puck crossing the line before Dowd's stick made contact, satisfying the threshold for a legal goal. The Maple Leafs' challenge was unsuccessful, a development that has playoff implications if the teams meet in postseason competition. Unsuccessful challenges result in a loss of that team's challenge opportunity for the remainder of the game, forcing managers to be strategic about when they deploy this resource. The Knights' goal stood, adding to their scoring margin in a game that reflected the competitive balance between two Original Six franchises and a modern Western Conference team.",
       "tweets": []
     }
   ],
@@ -2392,81 +2402,94 @@
   "deals": [],
   "ratings": [
     {
-      "event": "NBA Cup semifinals",
+      "event": "NBA Cup Semifinals",
       "network": "Amazon Prime",
       "viewers_m": 2.03,
       "peak_viewers_m": null,
       "league": "NBA",
       "storyIndex": 17,
-      "context": "Up 21% from last year's Saturday broadcast; highest average for semifinals round in event history.",
-      "capturedAt": "2026-12-12T07:20:32.824Z"
+      "context": "Tuesday semifinals averaged 2.03M viewers, up 21% from last year's Saturday broadcast (1.67M).",
+      "capturedAt": "2026-12-13T02:29:29.145Z"
     }
   ],
   "ticket_prices": [],
   "sidebar": [
     {
-      "headline": "Celtics hold off Wembanyama, Spurs to take 2026 NBA Cup championship",
-      "source": "Sportsnet · 4h ago",
-      "article": "The Boston Celtics defeated the San Antonio Spurs in the NBA Cup Finals, holding off a late push by Victor Wembanyama to secure the mid-season tournament crown. The Celtics' depth and perimeter shooting proved decisive against a Spurs squad relying heavily on their young franchise centerpiece. Boston's ability to weather Wembanyama's scoring bursts and force role players to beat them sealed the title. The championship represents another trophy for a Celtics roster that has sustained excellence through consistent roster construction and coaching execution."
+      "headline": "The Onion's Holiday Bowl Partnership Shows How College Football Is Changing",
+      "source": "Deadspin · 10h ago",
+      "article": "The Onion's partnership with the Holiday Bowl represents a seismic shift in how college football markets its postseason. The satirical publication's involvement signals that bowl games are desperate enough to embrace unconventional branding partnerships to maintain relevance. The Holiday Bowl, like most non-playoff bowls, has struggled with attendance and viewership as fans increasingly care only about the College Football Playoff and national championship. The Onion partnership, combined with an AEW halftime spectacle, reflects the postseason's scramble to generate cultural conversations. These efforts underscore a hard truth: traditional bowl games need to offer something beyond football to survive. The arrangement suggests that bowl committees recognize they're competing not just against other bowls but against the entire sports and entertainment ecosystem for audience attention."
     },
     {
-      "headline": "2026 College football awards winners: Jeremiah Smith takes Maxwell, Biletnikoff; Jake Dickert named top coach",
-      "source": "CBS Sports · 5h ago",
-      "article": "The 2026 college football awards circuit crowned Jeremiah Smith the Maxwell Award winner and named him the Biletnikoff Award honoree, cementing his status as the nation's most dominant receiver. Smith's dual hardware reflects a historic season at the position level. Jake Dickert was named the country's top coach by a major voters' panel, recognizing his program's turnaround and consistency in a hypercompetitive coaching landscape. Smith's awards position him as a consensus first-round draft prospect heading into the 2027 NFL Draft cycle."
+      "headline": "Brian Kelly on Lane Kiffin's LSU",
+      "source": "Front Office Sports · 9h ago",
+      "article": "Brian Kelly addressed the recent developments at LSU involving Lane Kiffin, touching on the expansion of the College Football Playoff to 24 teams, rising star quarterback Arch Manning's trajectory, and the circumstances surrounding his own exit from the program. Kelly's comments provide inside perspective on the institutional dynamics that led to LSU's coaching changes and the broader reshaping of college football's power structure. The 24-team playoff format is reshaping how programs recruit and build rosters, as more teams now have realistic paths to postseason play. Arch Manning's presence at Texas adds intrigue to the quarterback succession conversation across multiple blue-chip programs. Kelly's willingness to discuss LSU publicly suggests the relationship has cooled enough to permit candid reflection on what went wrong."
     },
     {
-      "headline": "What NHL Teams Are Being Held Back by Their Coaching Staffs",
-      "source": "Deadspin · 14h ago",
-      "article": "A Deadspin analysis examined coaching shortfalls across the NHL, with particular focus on the Pacific Division playoff race. The San Jose Sharks were highlighted as a team unable to maximize its talent due to coaching staff limitations and strategic execution gaps. The piece argues that roster investment alone cannot overcome coaching deficiency, particularly in tight playoff races where in-game adjustments and personnel deployment determine seeding outcomes. Several other Western Conference contenders face similar questions about whether their coaching infrastructure matches the level of their rosters."
+      "headline": "On the Air: Let Inside the NBA go out with Ernie Johnson",
+      "source": "Sports Media Watch · 1d ago",
+      "article": "Sports Media Watch advocates for a dignified exit strategy for Inside the NBA, potentially centered on Ernie Johnson as the program faces an uncertain future amid broader industry consolidation. The column reflects on the generational impact that the show's cast has had on sports television over decades. Johnson's voice and presence have become synonymous with NBA coverage, and the idea of letting him guide the program toward closure honors his tenure. The broader question looms: as media rights consolidate and traditional cable structures crumble, how do networks honor the personalities who defined eras of sports broadcasting? The piece underscores the nostalgia driving some segments of sports media discourse."
     },
     {
-      "headline": "Giannis Antetokounmpo Has Miami Heat Rolling, Now Comes the Bigger Test",
-      "source": "Deadspin · 16h ago",
-      "article": "Giannis Antetokounmpo's addition to the Miami Heat has stabilized the franchise after a sluggish start and triggered a winning streak that has repositioned them in the Eastern Conference standings. However, Deadspin notes that depth remains the Heat's limiting factor heading into the trade deadline and playoff seeding push. Miami's ability to surround Giannis and their existing stars with rotation-level depth will determine whether the Heat can sustain their current momentum into spring. The analysis suggests that raw talent has helped the Heat, but roster construction gaps still exist."
+      "headline": "How Sports Leaders Can Ensure They're Not Getting Framed",
+      "source": "Sportico · 13h ago",
+      "article": "Professors John Cairney and Rick Burton offer a column examining the narrative patterns surrounding institutional scandals, using the University of Michigan's recent athletic department turmoil as a case study. Two Wolverine athletic directors and two former head football coaches have been involved in dramatic situations that dominated sports business media. The professors argue that sports leaders often become subjects of stories shaped by external forces and PR pressures before they have opportunity to control their own narrative. The University of Michigan's 6-6 record in 2026 adds context to the institutional dysfunction. The piece serves as a reminder that athletic leadership exists within complex ecosystems where public perception is shaped not just by results but by bureaucratic and political dynamics."
     },
     {
-      "headline": "Flames goal-scoring woes continue in shutout loss to Flyers",
-      "source": "Sportsnet · 3h ago",
-      "article": "The Calgary Flames suffered a shutout loss to the Philadelphia Flyers, extending their goal-scoring drought and highlighting what Sportsnet identifies as the team's season-long Achilles heel. Despite positive developments elsewhere in the roster and coaching staff, Calgary continues to underperform offensively relative to its defensive and goaltending metrics. The loss underscores the reality that playoff contention hinges on solving the Flames' consistent failure to generate offensive consistency. Without a midseason scoring catalyst, Calgary's postseason hopes remain precarious despite competitive defense."
+      "headline": "Sirens handed first loss of season by hungry expansion Detroit Clutch",
+      "source": "NY Post Sports · 1h ago",
+      "article": "The New York Sirens suffered their first loss of the season on Saturday, defeated 3-2 by expansion franchise Detroit Clutch before a crowd of 16,216 at Little Caesars Arena. Hannah Bilka scored the go-ahead goal in the third period as Detroit claimed a statement victory in their first home opener. The Clutch, as an expansion team, have instantly become competitive, suggesting that the league's draft and allocation process has successfully distributed talent. The Sirens' first loss of the season indicates that the team had been undefeated until this point, a remarkable run against an increasingly deep opponent pool. Detroit's ability to win at home in their inaugural season offers early validation of the market and the franchise model."
     },
     {
-      "headline": "Army vs. Navy Game 2026 prediction, pick, odds, spread: Black Knights, Midshipmen meet for 127th time",
-      "source": "CBS Sports · 5h ago",
-      "article": "The Army Black Knights and Navy Midshipmen will meet Saturday for the 127th edition of their rivalry on CBS, one of college football's most enduring traditions. CBS Sports provided pregame analysis, picks, and odds for the matchup, which carries significance within service-academy football circles despite broader rankings implications. The game's pageantry and ceremonial importance transcend conventional playoff narratives, cementing its cultural weight in the college football calendar. CBS will broadcast the game to a national audience across its main network."
+      "headline": "Ryan Lee's sister posts heartbreaking tribute after Oklahoma State golf commit dies at 17",
+      "source": "NY Post Sports · 1h ago",
+      "article": "The golf community mourned the loss of Ryan Lee, an Oklahoma State golf commit who died at 17. His sister Summer posted a heartfelt tribute on Instagram honoring her brother's memory and his commitment to the sport. The circumstances surrounding his death were not fully detailed in initial coverage, but the tribute reflects the profound impact he had on those around him. Oklahoma State's golf program issued a statement acknowledging Lee's commitment to the university and his promise as a player. The loss underscores the pressures and challenges facing young athletes at the elite level, even those competing at the amateur and prep levels."
     }
   ],
   "poll": {
-    "question": "Should the NBA prioritize Las Vegas or Seattle as its next expansion market?",
+    "question": "Which offseason storyline will define the 2026-27 sports calendar most?",
     "options": [
-      "Las Vegas first—it's already proven as a sports city with the Raiders and Golden Knights.",
-      "Seattle first—the market has been without a team for 18 years and has strong fan history.",
-      "Expand to both simultaneously to maximize revenue and market penetration.",
-      "Neither—the NBA should focus on strengthening its current markets before expanding."
+      "A major star franchise trade or free-agent signing",
+      "A new league media rights deal reshaping sports broadcasting",
+      "College Football Playoff expansion to 24 teams and its competitive effects",
+      "An injury to a generational player affecting their sport's title race"
     ]
   },
   "predictions": [
     {
-      "statement": "Las Vegas will receive its NBA franchise before Seattle, with ownership finalized by mid-2027.",
-      "probability": 62,
-      "rationale": "Las Vegas has demonstrated rapid absorption of major sports franchises and possesses built arena infrastructure. The Raiders' successful 2020 relocation and Golden Knights' immediate competitiveness suggest lower integration risk. Ownership groups may coalesce faster around a Las Vegas opportunity given the city's proven sports appetite."
+      "statement": "The Boston Celtics will win the full NBA championship after capturing the NBA Cup, extending their dominance into the postseason.",
+      "probability": 32,
+      "rationale": "The Celtics proved they can compete in a midseason tournament format, but NBA Cup success doesn't guarantee playoff depth. The Celtics remain one of the league's strongest rosters, but the full playoff gauntlet exposes flaws in ways midseason competition cannot. They're favorites but not overwhelming ones."
     },
     {
-      "statement": "Magic Johnson's Seattle investor group will ultimately secure the franchise rights ahead of competing bidders.",
-      "probability": 55,
-      "rationale": "Johnson's profile and capital networks give him structural advantages in assembling a credible ownership coalition. However, other deep-pocketed bidders will emerge once the league formally opens applications, introducing genuine competition. His early positioning is significant but not determinative."
+      "statement": "New England Revolution will win the MLS Cup, claiming their first championship in franchise history.",
+      "probability": 28,
+      "rationale": "The Revolution's route to the final is real, and Jack Harrison's signing from Leeds adds proven Premier League pedigree. But MLS Cup finals are unpredictable, and Vancouver and St. Louis represent credible opponents. New England hasn't won before despite deep playoff runs, suggesting historical patterns matter."
     },
     {
-      "statement": "The first NBA expansion franchise fee will exceed $2.8 billion, the highest in league history.",
-      "probability": 71,
-      "rationale": "Franchise valuations have accelerated consistently, and expansion fees have tracked ownership sale prices. The Warriors, Celtics, and Lakers all exceed $7 billion in valuation. An expansion fee pegged at 35-40 percent of average NBA team value places the number comfortably above $2.8 billion."
+      "statement": "Manchester City will not finish in the top four of the Premier League this season due to defensive issues exposed by the Chelsea draw.",
+      "probability": 15,
+      "rationale": "City's defensive vulnerabilities are real, but Pep Guardiola teams historically correct course in the backend of seasons. A 3-3 draw is alarming but not predictive of a complete collapse. City's attacking depth and tactical sophistication give them resilience most teams lack. Finishing outside top four is unlikely despite current issues."
     },
     {
-      "statement": "The WNBA will hire its next commissioner from outside the NBA/sports business mainstream.",
-      "probability": 38,
-      "rationale": "While the league has historically promoted from within or drawn from established sports executives, the WNBA's unique challenges around player compensation and media rights negotiation may push the board toward a candidate with labor relations or media industry expertise outside traditional basketball circles. However, continuity pressures favor an insider with existing NBA and WNBA operational knowledge."
+      "statement": "The UFC's Paramount+ exclusive arrangement for UFC 335 will draw fewer than 1.5 million peak concurrent viewers.",
+      "probability": 42,
+      "rationale": "Premium streaming services have struggled to generate cable-era viewership numbers, even for marquee events. While UFC 335 features the BMF title and notable fighters, it lacks the mega-star drawing power of Conor McGregor or a heavyweight unification bout. Paramount+ remains a niche service relative to traditional cable or free streaming alternatives."
     }
   ],
-  "injuries": [],
+  "injuries": [
+    {
+      "player": "Ryan Lee",
+      "team": "Oklahoma State (Golf)",
+      "league": "OTHER",
+      "position": "GOLFER",
+      "status": "OUT",
+      "injury": "Deceased at age 17",
+      "timeline": null,
+      "source": "NY Post Sports",
+      "impact": "Oklahoma State's golf program loses a committed recruit and the golf community grieves the loss of an emerging junior player.",
+      "storyIndex": 2
+    }
+  ],
   "picks": [
     {
       "type": "moneyline",
@@ -5900,22 +5923,22 @@
       "_pendingGrade": true
     }
   ],
-  "updatedAt": "2026-04-23T18:45:00Z",
+  "updatedAt": "2025-04-23T18:45:00Z",
   "highlights": [
     {
       "league": "NBA",
-      "title": "Jayson Tatum's TOP PLAYS From The 2026 Emirates NBA Cup 🏆 | 2026-27 Season",
-      "videoId": "tx0_svRSW5w",
-      "thumbnail": "https://img.youtube.com/vi/tx0_svRSW5w/mqdefault.jpg",
-      "timeAgo": "1h ago",
+      "title": "VJ Edgecombe Winds Up and UNLEASHES a MONSTER Right-Handed Slam🔥🤯",
+      "videoId": "mwtumrK20IY",
+      "thumbnail": "https://img.youtube.com/vi/mwtumrK20IY/mqdefault.jpg",
+      "timeAgo": "Just now",
       "isFallback": false
     },
     {
       "league": "NFL",
-      "title": "‘Found the SWEET SPOT’ Kurt Warner details how Cam Ward is making progress | Move the Sticks",
-      "videoId": "K9Fn3x94QNc",
-      "thumbnail": "https://img.youtube.com/vi/K9Fn3x94QNc/mqdefault.jpg",
-      "timeAgo": "1d ago",
+      "title": "Brock Purdy vs. a Revamped Rams Defense",
+      "videoId": "ye1IVhDFuFw",
+      "thumbnail": "https://img.youtube.com/vi/ye1IVhDFuFw/mqdefault.jpg",
+      "timeAgo": "12h ago",
       "isFallback": false
     },
     {
@@ -5923,122 +5946,354 @@
       "title": "MLB Players vs Cricket Stars (MLBx Mumbai ft. Deepak Chahar and Radha Yadav)",
       "videoId": "KI8TazY9YVw",
       "thumbnail": "https://img.youtube.com/vi/KI8TazY9YVw/mqdefault.jpg",
-      "timeAgo": "11d ago",
+      "timeAgo": "12d ago",
       "isFallback": false
     },
     {
       "league": "NHL",
-      "title": "Capitals vs. Kraken | NHL Highlights | Dec 10, 2026",
-      "videoId": "0rqfHO0o3yU",
-      "thumbnail": "https://img.youtube.com/vi/0rqfHO0o3yU/mqdefault.jpg",
-      "timeAgo": "1d ago",
+      "title": "Mammoth got the 2 for 1 SPECIAL! 🦣🦣🦣",
+      "videoId": "igZPEuBi2XA",
+      "thumbnail": "https://img.youtube.com/vi/igZPEuBi2XA/mqdefault.jpg",
+      "timeAgo": "Just now",
+      "isFallback": false
+    },
+    {
+      "league": "WNBA",
+      "title": "Carla Leite | 2026 WNBA Season Highlights",
+      "videoId": "XM1nL3L8kAo",
+      "thumbnail": "https://img.youtube.com/vi/XM1nL3L8kAo/mqdefault.jpg",
+      "timeAgo": "9h ago",
       "isFallback": false
     },
     {
       "league": "SOCCER",
-      "title": "Semifinal: No. 3 Duke vs. No. 2 Wake Forest | Full Game Highlights | NCAA Women's College Cup",
-      "videoId": "A0fLwhUWkEc",
-      "thumbnail": "https://img.youtube.com/vi/A0fLwhUWkEc/mqdefault.jpg",
-      "timeAgo": "1d ago",
+      "title": "Real Betis vs. Racing Santander | LALIGA Highlights | ESPN FC",
+      "videoId": "Ec8hLDgLHU0",
+      "thumbnail": "https://img.youtube.com/vi/Ec8hLDgLHU0/mqdefault.jpg",
+      "timeAgo": "4h ago",
       "isFallback": false
     }
   ],
   "reels": [
     {
       "league": "NBA",
-      "title": "Jayson Tatum's TOP PLAYS From The 2026 Emirates NBA Cup 🏆 | 2026-27 Season",
-      "videoId": "tx0_svRSW5w",
+      "title": "VJ Edgecombe Winds Up and UNLEASHES a MONSTER Right-Handed Slam🔥🤯",
+      "videoId": "mwtumrK20IY",
       "author": "NBA",
-      "pubDate": "2026-12-12T06:25:29+00:00",
-      "link": "https://www.youtube.com/watch?v=tx0_svRSW5w"
-    },
-    {
-      "league": "NBA",
-      "title": "Jayson Tatum on the atmosphere in Hinkle Fieldhouse. 🎤",
-      "videoId": "AONTEFfNVj0",
-      "author": "NBA",
-      "pubDate": "2026-12-12T06:08:36+00:00",
-      "link": "https://www.youtube.com/watch?v=AONTEFfNVj0"
-    },
-    {
-      "league": "NBA",
-      "title": "Tatum’s Journey Comes Full Circle at Hinkle Fieldhouse🙌",
-      "videoId": "HhnzywRqdSc",
-      "author": "NBA",
-      "pubDate": "2026-12-12T06:06:40+00:00",
-      "link": "https://www.youtube.com/watch?v=HhnzywRqdSc"
-    },
-    {
-      "league": "NBA",
-      "title": "NBA's Nightly Recap | December 11, 2026",
-      "videoId": "OeoQIJn6bl8",
-      "author": "NBA",
-      "pubDate": "2026-12-12T06:01:05+00:00",
-      "link": "https://www.youtube.com/watch?v=OeoQIJn6bl8"
-    },
-    {
-      "league": "NBA",
-      "title": "Jayson Tatum found a new appreciation for basketball after being sidelined",
-      "videoId": "hdMSEFpiC94",
-      "author": "NBA",
-      "pubDate": "2026-12-12T05:57:59+00:00",
-      "link": "https://www.youtube.com/watch?v=hdMSEFpiC94"
-    },
-    {
-      "league": "NBA",
-      "title": "Winning The NBA Cup in Indy Made It Even More Special for PG👏",
-      "videoId": "JykmoUc62Vo",
-      "author": "NBA",
-      "pubDate": "2026-12-12T05:42:50+00:00",
-      "link": "https://www.youtube.com/watch?v=JykmoUc62Vo"
-    },
-    {
-      "league": "NBA",
-      "title": "EXTENDED: SPURS vs CELTICS | EMIRATES NBA CUP CHAMPIONSHIP 🏆 | FULL GAME HIGHLIGHTS |",
-      "videoId": "mB21vfZ5-1A",
-      "author": "NBA",
-      "pubDate": "2026-12-12T05:40:35+00:00",
-      "link": "https://www.youtube.com/watch?v=mB21vfZ5-1A"
-    },
-    {
-      "league": "NBA",
-      "title": "NBA's Top 10 Plays of the Night | December 11, 2026",
-      "videoId": "_szZNk4WvKY",
-      "author": "NBA",
-      "pubDate": "2026-12-12T04:42:40+00:00",
-      "link": "https://www.youtube.com/watch?v=_szZNk4WvKY"
+      "pubDate": "2026-12-13T02:22:27+00:00",
+      "link": "https://www.youtube.com/watch?v=mwtumrK20IY"
     },
     {
       "league": "NHL",
-      "title": "Capitals vs. Kraken | NHL Highlights | Dec 10, 2026",
-      "videoId": "0rqfHO0o3yU",
+      "title": "Mammoth got the 2 for 1 SPECIAL! 🦣🦣🦣",
+      "videoId": "igZPEuBi2XA",
       "author": "NHL",
-      "pubDate": "2026-12-11 05:40:51",
-      "link": "https://www.youtube.com/watch?v=0rqfHO0o3yU"
+      "pubDate": "2026-12-13T02:15:36+00:00",
+      "link": "https://www.youtube.com/watch?v=igZPEuBi2XA"
+    },
+    {
+      "league": "NHL",
+      "title": "Golden Knights capitalize on failed challenge and TIE the game!",
+      "videoId": "yEnOE9CoAlU",
+      "author": "NHL",
+      "pubDate": "2026-12-13T02:12:45+00:00",
+      "link": "https://www.youtube.com/watch?v=yEnOE9CoAlU"
+    },
+    {
+      "league": "NBA",
+      "title": "Steph Curry Pulls From the LOGO and Drains Another RIDICULOUS Three🎯",
+      "videoId": "-J3lxgk5AsE",
+      "author": "NBA",
+      "pubDate": "2026-12-13T02:05:14+00:00",
+      "link": "https://www.youtube.com/watch?v=-J3lxgk5AsE"
+    },
+    {
+      "league": "NBA",
+      "title": "Brunson vs. Giannis: Two Superstars Trading BUCKETS Early in South Beach🔥",
+      "videoId": "IrOTyHSmZ5w",
+      "author": "NBA",
+      "pubDate": "2026-12-13T02:02:03+00:00",
+      "link": "https://www.youtube.com/watch?v=IrOTyHSmZ5w"
+    },
+    {
+      "league": "NHL",
+      "title": "MARCHAND 🤝 SIRENS 🙌",
+      "videoId": "xo9CKB0sAjY",
+      "author": "NHL",
+      "pubDate": "2026-12-13T02:00:30+00:00",
+      "link": "https://www.youtube.com/watch?v=xo9CKB0sAjY"
+    },
+    {
+      "league": "NHL",
+      "title": "Utah Mammoth score two shorthanded goals OFF THE SAME PENALTY!",
+      "videoId": "fjBvynoAhXk",
+      "author": "NHL",
+      "pubDate": "2026-12-13T01:57:03+00:00",
+      "link": "https://www.youtube.com/watch?v=fjBvynoAhXk"
+    },
+    {
+      "league": "NBA",
+      "title": "Wendell Carter Jr. Rises Up and THROWS DOWN a FEROCIOUS Two-Handed Poster Dunk Over the Defender😤",
+      "videoId": "yjBgbmQk_0Q",
+      "author": "NBA",
+      "pubDate": "2026-12-13T01:53:46+00:00",
+      "link": "https://www.youtube.com/watch?v=yjBgbmQk_0Q"
+    },
+    {
+      "league": "NHL",
+      "title": "Comphers take over Detroit! 🙌",
+      "videoId": "Hj-2kzdITk8",
+      "author": "NHL",
+      "pubDate": "2026-12-13T01:46:29+00:00",
+      "link": "https://www.youtube.com/watch?v=Hj-2kzdITk8"
+    },
+    {
+      "league": "NHL",
+      "title": "How could you do this to me!?",
+      "videoId": "PxFi0Bqesyo",
+      "author": "NHL",
+      "pubDate": "2026-12-13T01:17:48+00:00",
+      "link": "https://www.youtube.com/watch?v=PxFi0Bqesyo"
+    },
+    {
+      "league": "NBA",
+      "title": "Desmond Bane Is Feeling It Early! Nasty Step-Back Three Gets Him Going🔥",
+      "videoId": "lWlXDDLsXaM",
+      "author": "NBA",
+      "pubDate": "2026-12-13T01:08:48+00:00",
+      "link": "https://www.youtube.com/watch?v=lWlXDDLsXaM"
+    },
+    {
+      "league": "NBA",
+      "title": "Embiid's Best Assist of the Night Might Have Come Before the Game ❤",
+      "videoId": "ouDuytLyZuY",
+      "author": "NBA",
+      "pubDate": "2026-12-13T00:47:15+00:00",
+      "link": "https://www.youtube.com/watch?v=ouDuytLyZuY"
+    },
+    {
+      "league": "NBA",
+      "title": "AJ Dybantsa Breaks Out the Handles, Euro-Steps Through Traffic and THROWS IT DOWN😤",
+      "videoId": "2KJz21fe7x8",
+      "author": "NBA",
+      "pubDate": "2026-12-13T00:44:22+00:00",
+      "link": "https://www.youtube.com/watch?v=2KJz21fe7x8"
+    },
+    {
+      "league": "NBA",
+      "title": "AD's Entry Pass Takes a Wild Bounce Off the Backboard and Finds Sarr for the Easy Bucket😮",
+      "videoId": "PbaD6fa9Ous",
+      "author": "NBA",
+      "pubDate": "2026-12-13T00:40:57+00:00",
+      "link": "https://www.youtube.com/watch?v=PbaD6fa9Ous"
+    },
+    {
+      "league": "NHL",
+      "title": "Crosby Isn't Falling for the Shootout Distractions!",
+      "videoId": "_OilpHd-mZs",
+      "author": "NHL",
+      "pubDate": "2026-12-13T00:35:23+00:00",
+      "link": "https://www.youtube.com/watch?v=_OilpHd-mZs"
+    },
+    {
+      "league": "NHL",
+      "title": "Victor Hedman Is Really Doing EVERYTHING 😂",
+      "videoId": "PfVCetUZbgk",
+      "author": "NHL",
+      "pubDate": "2026-12-13T00:05:22+00:00",
+      "link": "https://www.youtube.com/watch?v=PfVCetUZbgk"
     },
     {
       "league": "SOCCER",
-      "title": "Semifinal: No. 3 Duke vs. No. 2 Wake Forest | Full Game Highlights | NCAA Women's College Cup",
-      "videoId": "A0fLwhUWkEc",
+      "title": "Real Betis vs. Racing Santander | LALIGA Highlights | ESPN FC",
+      "videoId": "Ec8hLDgLHU0",
       "author": "ESPN FC",
-      "pubDate": "2026-12-11 04:24:00",
-      "link": "https://www.youtube.com/watch?v=A0fLwhUWkEc"
+      "pubDate": "2026-12-12T22:08:29+00:00",
+      "link": "https://www.youtube.com/watch?v=Ec8hLDgLHU0"
+    },
+    {
+      "league": "SOCCER",
+      "title": "Neymar calling Olise a crack 🔥 (via @fcbayern/TT)",
+      "videoId": "Pxd7i6LkGeY",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-12T21:41:38+00:00",
+      "link": "https://www.youtube.com/watch?v=Pxd7i6LkGeY"
+    },
+    {
+      "league": "SOCCER",
+      "title": "Biggest takeaways from Man City vs. Chelsea &amp; Liverpool vs. Leeds + Barca’s 6-0 win | ESPN FC",
+      "videoId": "NqZ8C7eOeiQ",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-12T21:35:48+00:00",
+      "link": "https://www.youtube.com/watch?v=NqZ8C7eOeiQ"
+    },
+    {
+      "league": "SOCCER",
+      "title": "FULL REACTION to Liverpool vs. Leeds 🗣️ 'Liverpool lacked activity!' - Ale Moreno | ESPN FC",
+      "videoId": "TWu1Xf4E32E",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-12T21:30:42+00:00",
+      "link": "https://www.youtube.com/watch?v=TWu1Xf4E32E"
+    },
+    {
+      "league": "SOCCER",
+      "title": "Jan Age Fjortoft 'CAN'T SEE' Man United beating Crystal Palace at Selhurst Park 👀 | ESPN",
+      "videoId": "yxSwgRUrjWs",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-12T21:20:38+00:00",
+      "link": "https://www.youtube.com/watch?v=yxSwgRUrjWs"
+    },
+    {
+      "league": "SOCCER",
+      "title": "Is the Premier League not as great as it once was? 🤔 | ESPN FC Extra Time",
+      "videoId": "p1glLol52DM",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-12T21:09:33+00:00",
+      "link": "https://www.youtube.com/watch?v=p1glLol52DM"
+    },
+    {
+      "league": "SOCCER",
+      "title": "6-GOAL THRILLER 🤯 REACTION to Man City 3-3 draw vs. Chelsea | ESPN FC",
+      "videoId": "0Tb05-ADvZc",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-12T20:47:09+00:00",
+      "link": "https://www.youtube.com/watch?v=0Tb05-ADvZc"
+    },
+    {
+      "league": "SOCCER",
+      "title": "Reaction to Barcelona’s DOMINANT 6-0 win vs. Malaga 🔥 | ESPN FC",
+      "videoId": "JnRFy1jgSvU",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-12T20:25:15+00:00",
+      "link": "https://www.youtube.com/watch?v=JnRFy1jgSvU"
+    },
+    {
+      "league": "WNBA",
+      "title": "Carla Leite | 2026 WNBA Season Highlights",
+      "videoId": "XM1nL3L8kAo",
+      "author": "WNBA",
+      "pubDate": "2026-12-12T17:30:13+00:00",
+      "link": "https://www.youtube.com/watch?v=XM1nL3L8kAo"
+    },
+    {
+      "league": "WNBA",
+      "title": "A full-circle moment in Season 30 💜💛",
+      "videoId": "H7_SFXKSUyI",
+      "author": "WNBA",
+      "pubDate": "2026-12-12T16:07:09+00:00",
+      "link": "https://www.youtube.com/watch?v=H7_SFXKSUyI"
     },
     {
       "league": "NFL",
-      "title": "‘Found the SWEET SPOT’ Kurt Warner details how Cam Ward is making progress | Move the Sticks",
-      "videoId": "K9Fn3x94QNc",
+      "title": "Brock Purdy vs. a Revamped Rams Defense",
+      "videoId": "ye1IVhDFuFw",
       "author": "NFL on ESPN",
-      "pubDate": "2026-12-10 23:03:44",
-      "link": "https://www.youtube.com/watch?v=K9Fn3x94QNc"
+      "pubDate": "2026-12-12T15:00:00+00:00",
+      "link": "https://www.youtube.com/watch?v=ye1IVhDFuFw"
     },
     {
-      "league": "MLB",
-      "title": "MLB Players vs Cricket Stars (MLBx Mumbai ft. Deepak Chahar and Radha Yadav)",
-      "videoId": "KI8TazY9YVw",
-      "author": "MLB",
-      "pubDate": "2026-12-01 01:00:10",
-      "link": "https://www.youtube.com/watch?v=KI8TazY9YVw"
+      "league": "NFL",
+      "title": "Dan O on the Giants’ sideline moment 👀",
+      "videoId": "eRHSGf36aFw",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-11T22:58:09+00:00",
+      "link": "https://www.youtube.com/watch?v=eRHSGf36aFw"
+    },
+    {
+      "league": "NFL",
+      "title": "WEEK 14 PICKS &amp; PREDICTIONS 🔮 Bills-Packers, 49ers-Bengals + Giants' injuries &amp; more 👀 | NFL Live",
+      "videoId": "QbnzFQSnknc",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-11T22:57:40+00:00",
+      "link": "https://www.youtube.com/watch?v=QbnzFQSnknc"
+    },
+    {
+      "league": "NFL",
+      "title": "@IanRapoport details what a coaching change might look like for the Cowboys ✍️",
+      "videoId": "ZdTvpCaYB-c",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-11T22:57:31+00:00",
+      "link": "https://www.youtube.com/watch?v=ZdTvpCaYB-c"
+    },
+    {
+      "league": "NFL",
+      "title": "Does Stephen A. have a point? 🤔 (via RichEisenShowOfficial)",
+      "videoId": "AfmqApHgvB0",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-11T22:56:52+00:00",
+      "link": "https://www.youtube.com/watch?v=AfmqApHgvB0"
+    },
+    {
+      "league": "NFL",
+      "title": "The Keys to a Packers Win Over the Bills",
+      "videoId": "HLHlyejLthA",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-11T22:00:13+00:00",
+      "link": "https://www.youtube.com/watch?v=HLHlyejLthA"
+    },
+    {
+      "league": "NFL",
+      "title": "Still love between these two 💯",
+      "videoId": "wnG752RT6Ks",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-11T21:41:13+00:00",
+      "link": "https://www.youtube.com/watch?v=wnG752RT6Ks"
+    },
+    {
+      "league": "NFL",
+      "title": "How Todd Monken has made it WORK",
+      "videoId": "GN6uub1x8vg",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-11T21:00:32+00:00",
+      "link": "https://www.youtube.com/watch?v=GN6uub1x8vg"
+    },
+    {
+      "league": "WNBA",
+      "title": "Big stage, BIG rookie energy 🔥",
+      "videoId": "N7OgymLqvLk",
+      "author": "WNBA",
+      "pubDate": "2026-12-11T17:33:49+00:00",
+      "link": "https://www.youtube.com/watch?v=N7OgymLqvLk"
+    },
+    {
+      "league": "WNBA",
+      "title": "Alyssa Thomas | 2026 WNBA Season Highlights",
+      "videoId": "2_VyCBJeN_I",
+      "author": "WNBA",
+      "pubDate": "2026-12-11T17:30:34+00:00",
+      "link": "https://www.youtube.com/watch?v=2_VyCBJeN_I"
+    },
+    {
+      "league": "WNBA",
+      "title": "Episode 4: Behind the Lens &amp; Beyond the Court",
+      "videoId": "liAA-z0bQT0",
+      "author": "WNBA",
+      "pubDate": "2026-12-11T16:59:58+00:00",
+      "link": "https://www.youtube.com/watch?v=liAA-z0bQT0"
+    },
+    {
+      "league": "WNBA",
+      "title": "Kiki Rice couldn’t be stopped this season 💪",
+      "videoId": "dcZEX6iWybo",
+      "author": "WNBA",
+      "pubDate": "2026-12-11T16:06:20+00:00",
+      "link": "https://www.youtube.com/watch?v=dcZEX6iWybo"
+    },
+    {
+      "league": "WNBA",
+      "title": "Two competitions. Two unforgettable performances 🏆",
+      "videoId": "bRZRBWQjZJc",
+      "author": "WNBA",
+      "pubDate": "2026-12-11T15:09:00+00:00",
+      "link": "https://www.youtube.com/watch?v=bRZRBWQjZJc"
+    },
+    {
+      "league": "WNBA",
+      "title": "Big 4 had the highlight reel working OVERTIME 🤩",
+      "videoId": "C7RAMlElEt0",
+      "author": "WNBA",
+      "pubDate": "2026-12-10T20:00:39+00:00",
+      "link": "https://www.youtube.com/watch?v=C7RAMlElEt0"
     }
   ]
 }
