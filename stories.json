@@ -1,73 +1,81 @@
 {
   "clusters": [
     {
-      "category": "media",
+      "category": "leagues",
+      "importance": 8,
+      "leadHeadline": "Brock Purdy and 49ers overpower Chargers in seventh straight win",
+      "leadSource": "The Guardian · 3h ago",
+      "leadUrl": "https://www.theguardian.com/sport/2026/dec/18/san-francisco-49ers-los-angeles-chargers-brock-purdy",
+      "summary": "Brock Purdy threw for three touchdowns as the 49ers beat the Chargers 31-21, extending their winning streak to seven, improving to 13-1.",
+      "article": "The San Francisco 49ers beat the Los Angeles Chargers 31-21 on Thursday, December 17, 2026, at SoFi Stadium. Purdy threw for three touchdowns, giving him a career-high 32 on the season, and completed 24 of 33 passes for 327 yards with a 121.7 passer rating. The victory marks the 49ers' seventh consecutive win.\n\nWith their seventh straight win, the 49ers notched their third 13-1 start in franchise history and have already clinched the NFC West. Purdy is four shy of Steve Young's franchise single-season record of 36 touchdown passes, set in 1998. Purdy threw his first interception since Nov. 8. He had touchdown passes to McCaffrey, George Kittle and Kyle Juszczyk. The Chargers fell to 2-12.",
+      "tweets": [
+        {
+          "url": "https://twitter.com/NFLPlus/status/2133796412685222127",
+          "html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\" data-theme=\"dark\"><p>Brock Purdy threw for 327 yards, 3 TDs, and a 121.7 passer rating in the 49ers’ win over the Chargers, improving to 4-0 in prime time this season. He joins Aaron Rodgers, Tom Brady and Peyton Manning as the only QBs to go undefeated with a 120+ passer rating in at least 4 https://t.co/kBhjIjJibf</p>&mdash; NFL+ (@NFLPlus) <a href=\"https://twitter.com/NFLPlus/status/2133796412685222127\">December 18, 2026</a></blockquote>",
+          "author_name": "NFL+",
+          "author_url": "https://twitter.com/NFLPlus",
+          "dateMs": 1797571683000
+        }
+      ]
+    },
+    {
+      "category": "leagues",
       "importance": 7,
-      "leadHeadline": "Netflix acquisition of 2030, 2034 FIFA World Cup now official",
-      "leadSource": "Sports Media Watch · 3h ago",
-      "leadUrl": "https://www.sportsmediawatch.com/2026/12/netflix-world-cup-deal-officially-announced-2030-2034/",
-      "summary": "Netflix officially acquired exclusive U.S. World Cup rights for 2030 and 2034 for approximately $3.8 billion, beating Fox and moving soccer's biggest tournament behind a paywall for the first time.",
-      "article": "Netflix has acquired exclusive U.S. English and Spanish-language rights to the 2030 and 2034 FIFA World Cup, FIFA announced Thursday.\n\nNetflix is paying about $3.8 billion for U.S. media rights to the 2030 and 2034 men's World Cups. The streaming giant reportedly outbid Fox by about $700 million. Netflix will air all 104 matches on all tiers of its service in both English and Spanish.\n\nThis marks the first time the World Cup will be exclusively streamed in the U.S. rather than broadcast on traditional television. Fox, which had aired the past two World Cups as well as the Women's World Cup, lost out in the bidding. Fox Sports said in a statement \"Earlier today, we were informed by FIFA that we will not retain the rights to broadcast the men's FIFA World Cup.\"\n\nNetflix will make the broadcasts available to bars and restaurants for no additional commercial fee. Netflix has the ability to sublicense certain games to a broadcast network if it chooses.",
+      "leadHeadline": "Mike Evans injury update: WR injures Achilles, 49ers to wait and see on severity",
+      "leadSource": "CBS Sports · 4h ago",
+      "leadUrl": "https://www.cbssports.com/nfl/news/49ers-mike-evans-suffers-injury-update-achilles-chargers/",
+      "summary": "San Francisco 49ers WR Mike Evans suffered an Achilles injury in Thursday's win over the Chargers, compounding an earlier Achilles tendinitis issue in his other leg this season.",
+      "article": "San Francisco 49ers wide receiver Mike Evans sustained an Achilles injury during Thursday night's 31-21 victory over the Los Angeles Chargers. The injury adds another layer of concern for the team as they enter the final weeks of the regular season, particularly given that Evans had already dealt with Achilles tendinitis in his opposite leg earlier this campaign.\n\nThe severity of the new injury remained unclear in the immediate aftermath of the game. The 49ers indicated they would conduct further evaluation to determine whether Evans could continue playing or would require time away from the field. Evans has been a consistent target for Brock Purdy throughout the season and plays a critical role in San Francisco's passing attack.\n\nThe timing of the injury could impact the 49ers' decision-making as they manage their depth chart heading into the playoff stretch. With their division already secured at 13-1, San Francisco may prioritize Evans' long-term health over rushing him back into games. The team typically takes a conservative approach with soft-tissue injuries like Achilles problems, particularly when playoff positioning is already locked.",
       "tweets": []
     },
     {
       "category": "leagues",
+      "importance": 7,
+      "leadHeadline": "Texas Tech QB Thomas Castellanos cleared to play through College Football Playoff after judge grants TRO",
+      "leadSource": "CBS Sports · 5h ago",
+      "leadUrl": "https://www.cbssports.com/college-football/news/thomas-castellanos-eligible-cfp-texas-tech-miami-tro/",
+      "summary": "Texas Tech QB Thomas Castellanos won a temporary restraining order Thursday night from a Lubbock judge, reinstating his eligibility after a Kentucky court had barred him from playing against Miami in the CFP first round.",
+      "article": "Thomas Castellanos will play for Texas Tech against Miami in Saturday's College Football Playoff first round after a Lubbock judge granted a temporary restraining order Thursday night, overturning a Kentucky court's earlier ruling that would have sidelined him. The dual decision marked a dramatic reversal in the ongoing legal battle over the quarterback's eligibility.\n\nOn Tuesday, a Kentucky court had ruled Castellanos ineligible to compete, threatening to force Texas Tech to forfeit the Miami game or start backup quarterback Behren Morton. The quarterback then filed suit in his home venue of Lubbock, arguing the NCAA ruling was improper. Thursday evening's TRO from the Lubbock judge essentially reinstated his eligibility and cleared him to suit up for the postseason matchup.\n\nThe case represents an escalation in athlete litigation against NCAA enforcement. Castellanos' legal team successfully argued that barring him from play would cause irreparable harm, meeting the threshold for a temporary restraining order. The underlying case will likely continue through discovery, but the immediate barrier to his participation has been removed. Texas Tech can now proceed with its playoff preparations knowing its starting quarterback will be available. The Chargers' next opponent is unknown at this stage, but the Miami matchup proceeds as scheduled.",
+      "tweets": []
+    },
+    {
+      "category": "media",
       "importance": 6,
-      "leadHeadline": "Texas Tech QB Sues NCAA in Home Venue to Keep CFP Hopes Alive",
-      "leadSource": "Sportico · 4h ago",
-      "leadUrl": "https://www.sportico.com/law/analysis/2026/castellanos-texas-lawsuit-legal-implications-1234961108/",
-      "summary": "Texas Tech quarterback Tommy Castellanos filed a lawsuit in a Lubbock County court after a Kentucky court ruled him ineligible to play the Red Raiders' first-round College Football Playoff game against No. 7 Miami on Saturday. The 23-year-old, who transferred multiple times, is fighting to restore his playoff eligibility.",
-      "article": "Tommy Castellanos, Texas Tech's star quarterback, is suing in Lubbock County district court to overturn a Kentucky court ruling that declared him ineligible for the College Football Playoff's first-round matchup against No. 7 Miami on Saturday. The 23-year-old, who has played for UCF, Boston College, and Florida State before landing at Texas Tech, is mounting a last-ditch legal fight to stay on the field.\n\nThe Kentucky ruling, handed down Tuesday, barred Castellanos from playing, creating chaos just days before kickoff. By filing suit in his home venue, Castellanos is attempting an end-run around the Kentucky decision and asserting that Texas law or Lubbock County jurisdiction should govern his eligibility rather than Kentucky courts.\n\nThe timing is catastrophic for Texas Tech. Castellanos is the team's engine on offense; losing him against a top-10 Miami team would crater their playoff hopes. The lawsuit reflects a broader tension in college sports over transfer portal rules and NCAA enforcement authority across state lines. Castellanos has bounced through multiple programs, triggering questions about his eligibility status—the precise issue now holding him out.\n\nThe case hinges on technicalities of venue, jurisdiction, and NCAA rulebook interpretation. A Lubbock court decision by Saturday could either clear him to play or leave Texas Tech scrambling to field a backup QB in its playoff opener.",
+      "leadHeadline": "NFL viewership still trending at record pace despite Week 14 dip",
+      "leadSource": "Sports Media Watch · 4h ago",
+      "leadUrl": "https://www.sportsmediawatch.com/2026/12/nfl-viewership-record-pace-despite-week-14-dip/",
+      "summary": "The NFL regular season averaged 19.2 million viewers per telecast through Week 14, up 2% year-over-year and the highest average at this point in the season in recent years.",
+      "article": "The National Football League continues to track at record-setting viewership levels despite a dip in Week 14, maintaining an average of 19.2 million viewers per telecast window through the midpoint of the postseason stretch. The figure represents a 2% increase from the same point last year and marks the highest average viewership at this stage of the season in recent history.\n\nThe sustained high viewership comes after Thanksgiving week delivered particularly strong numbers, suggesting that holiday scheduling and primetime games continue to drive consistent audience engagement. The NFL's inventory of marquee matchups, including playoff seeding implications, has helped maintain viewer interest across the schedule.\n\nWeek 14's modest decline from the week prior did not disrupt the overall upward trajectory. The league's media partners, including CBS, FOX, ESPN, and Amazon Prime Video, have benefited from the strong pace, which carries implications for rights negotiations when current broadcast deals come up for renewal. The continued strength also validates the NFL's shift toward more primetime and cable placement of games, particularly for Thursday and Monday night slots.",
       "tweets": []
     },
     {
-      "category": "labor",
+      "category": "contracts",
       "importance": 5,
-      "leadHeadline": "On the Air: Why Kirk Herbstreit feels out of place on Thursday nights",
-      "leadSource": "Sports Media Watch · 3h ago",
-      "leadUrl": "https://www.sportsmediawatch.com/2026/12/kirk-herbstreit-out-of-place-thursday-night-football-on-the-air/",
-      "summary": "Kirk Herbstreit, Amazon's lead NFL analyst for Thursday Night Football, is struggling to find his rhythm in the role after ESPN pursued bigger names like Troy Aikman, John Lynch, and others before settling on him. His fit as prime analyst has become a live question as the season progresses.",
-      "article": "Kirk Herbstreit landed Amazon's most prominent sports media role, lead analyst for Thursday Night Football, but sources close to the production suggest the veteran ESPN analyst feels out of place in the assignment. Amazon pursued Troy Aikman, John Lynch, and other A-list names before turning to Herbstreit, a dynamic college football voice who now navigates the weekly grind of prime-time NFL analysis.\n\nThe fit matters. Herbstreit built his profile as a cerebral college football commentator, offering real-time strategic breakdowns with a coach's perspective. NFL Thursday Night Football requires a different skill set: quicker pivots between teams, less prep time per matchup, and the pressure of commanding Amazon's flagship sports product against entrenched competition from FOX and ESPN.\n\nSources indicate Herbstreit's adjustment has been uneven. He's sharp in college contexts where he owns the landscape; in NFL prime time, where he's one voice among many and the audience expects Tom Brady-level star power or insider gravitas, the dynamics shift. Amazon spent enormous capital on Thursday Night Football rights and needs an analyst who feels inevitable to viewers, not like a placeholder.\n\nThis is a test of whether established excellence in one format translates cleanly to another. Herbstreit has the smarts and credibility. Whether he has the comfort level and audience magnetism for this specific perch remains an open question heading into late season.",
-      "tweets": []
-    },
-    {
-      "category": "leagues",
-      "importance": 5,
-      "leadHeadline": "'It's About Money': Vancouver's Turf Reignites MLS Field Debate",
-      "leadSource": "Front Office Sports · 3h ago",
-      "leadUrl": "https://frontofficesports.com/article/vancouver-mls-cup-shag-rug-turf/",
-      "summary": "BC Place in Vancouver used grass for the FIFA World Cup but returned to artificial turf for MLS play, reigniting debate over field standards across North American soccer. The flip-flopping reflects cost pressures and the tension between hosting international events and maintaining domestic league standards.",
-      "article": "BC Place, home of Vancouver Whitecaps, switched back to artificial turf after hosting FIFA World Cup matches on grass, sparking renewed criticism of MLS's tolerance for synthetic surfaces. The World Cup infrastructure investment proved temporary; cost and maintenance logic prevailed, returning the field to plastic.\n\nThis contradiction sits at the heart of a long-running MLS debate. Major League Soccer permits artificial turf at several venues—a practice increasingly rare in top-tier soccer globally, where grass is considered the competitive standard. The World Cup, by contrast, demands natural pitches. So BC Place was retrofitted with sod to meet FIFA requirements, only to be pulled back up and replaced with artificial once the tournament ended.\n\nThe economics are blunt. Grass requires constant maintenance, irrigation, and seasonal re-sodding. Artificial turf cuts those costs dramatically. For ownership groups managing thin margins, that difference matters enormously. But players, particularly international stars, see artificial turf as inferior for skill expression and injury risk.\n\nVancouver's World Cup-to-turf pivot is a visible symbol of MLS's cost-first operating model. The league could mandate grass—most premier leagues worldwide have done so. Instead, it permits ownership to choose, which means lower-revenue franchises default to plastic. That creates a two-tier experience: bigger markets like LA, Seattle, and Toronto invest in grass; smaller franchises play on turf. The World Cup interlude proved grass works at BC Place. What happens next says something about where MLS's priorities truly lie.",
+      "leadHeadline": "Nike Sales, Profits Continue Slump in Latest Earnings Report",
+      "leadSource": "Sportico · 10h ago",
+      "leadUrl": "https://www.sportico.com/business/commerce/2026/nike-sales-profits-slump-earnings-report-1234961126/",
+      "summary": "Nike reported lower sales and profits in its fiscal 2027 second quarter ending in November, falling below Wall Street consensus estimates as the company continues a difficult 2026.",
+      "article": "Nike reported declining sales and profits for its fiscal 2027 second quarter, the period ending in November, missing consensus estimates from Wall Street analysts. The results extend the sportswear giant's struggles throughout 2026, raising questions about whether the company's turnaround efforts can arrest the momentum.\n\nThe apparel and footwear maker has faced headwinds from softer consumer demand, inventory management challenges, and increased competition in both the athletic and casual wear segments. Nike's portfolio brands, including Converse and Jordan, have also struggled to maintain their traditional market share, though the company has indicated these represent longer-term strategic investments rather than immediate profit drivers.\n\nThe company did not publicly disclose specific revenue figures in the initial reporting, leaving Wall Street to parse through guidance and forward commentary. Investors will closely monitor Nike's holiday quarter results and 2027 outlook for signs of stabilization. The company's ability to clear excess inventory and reinvigorate its core running and basketball categories will likely determine whether the profit pressure continues into next fiscal year. Nike remains the largest sportswear maker globally, but its recent performance has opened an opening for competitors to gain market share.",
       "tweets": []
     },
     {
       "category": "leagues",
       "importance": 4,
-      "leadHeadline": "Alabama's Charlie Weis Hire Could Be the Key to Kalen DeBoer's Future",
-      "leadSource": "Deadspin · 8h ago",
-      "leadUrl": "https://deadspin.com/alabamas-charlie-weis-hire-could-be-the-key-to-kalen-deboers-future/",
-      "summary": "Kalen DeBoer hired Charlie Weis Jr. as Alabama's offensive coordinator in a move designed to reset the Crimson Tide's struggling passing attack and stabilize DeBoer's first year. The hire signals DeBoer's willingness to bring in established offensive minds to rebuild Alabama's offensive identity.",
-      "article": "Kalen DeBoer, in his first season at Alabama, brought in Charlie Weis Jr. as offensive coordinator in a calculated move to revitalize the Crimson Tide's offense. DeBoer, arriving from Washington with a proven track record developing quarterbacks, faced an immediate crisis: Alabama's passing game looked broken, and the team's national-title aspirations were in freefall.\n\nWeis Jr., son of the legendary Charlie Weis Sr., carries credibility as an offensive mind and has previous coordinator experience. His hire signals DeBoer's pragmatism: acknowledging that Alabama's existing offensive infrastructure wasn't working and bringing in a proven voice to collaborate on solutions.\n\nThe Crimson Tide's offensive woes preceded DeBoer's arrival but have festered under his watch. Quarterback play has been inconsistent, protection schemes have failed, and the team's scoring efficiency has cratered compared to recent Alabama standards. DeBoer built his reputation at Washington and before that at Fresno State by developing young QBs and installing high-octane passing attacks. At Alabama, he inherited a roster built for a different era.\n\nWeis's hire is essentially DeBoer's public acknowledgment that he needs collaborative firepower to reset the offense fast. College football's calendar is unforgiving; there's no time for gradual installation. This hire also protects DeBoer: if the offense clicks, he gets credit; if it doesn't, he can point to external factors. For now, it's a move toward competition relevance rather than a panic pivot.",
+      "leadHeadline": "Oilers heating up as Christmas break approaches",
+      "leadSource": "Sportsnet · 4h ago",
+      "leadUrl": "",
+      "summary": "The Edmonton Oilers posted a dominant win over the Dallas Stars on Thursday as they continue building momentum heading into the holiday break.",
+      "article": "The Edmonton Oilers defeated the Dallas Stars on Thursday night in a commanding performance, extending their recent run of strong play as the NHL season approaches its Christmas break. The win kept the Oilers climbing in the Western Conference standings and established momentum heading into the final stretch before the holidays.\n\nThe Oilers' improvement comes after a slower start to the season, suggesting that Edmonton's core of Connor McDavid and Leon Draisaitl is hitting its stride at the right time of the year. The team's depth scoring and defensive structure both showed improvement in the matchup against Dallas, one of the Western Conference's more competitive clubs.\n\nWith the holiday break providing a natural pause in the schedule, the Oilers can use the time to rest key players and strategize adjustments for the second half. Edmonton sits in a position to compete for playoff seeding if they can maintain the current trajectory through the January season restart. The Stars, meanwhile, face questions about their recent consistency despite their regular-season reputation.",
       "tweets": []
     },
     {
       "category": "leagues",
       "importance": 3,
-      "leadHeadline": "Ron Rivera Will Keep Juggling NFL, Cal Jobs Through Season's End",
-      "leadSource": "Front Office Sports · 2h ago",
-      "leadUrl": "https://frontofficesports.com/article/ron-rivera-keep-juggling-nfl-cal-jobs-seasons-end/",
-      "summary": "Ron Rivera is maintaining dual roles as NFL hearing officer and Cal's head coach and general manager through the end of the season, a juggling act that tests NCAA and NFLPA rules. The arrangement was previously disclosed but remains under scrutiny for potential conflicts.",
-      "article": "Ron Rivera is continuing to hold two senior sports jobs simultaneously: an NFLPA hearing officer role in NFL disciplinary proceedings and his positions as head coach and general manager at Cal. The arrangement, flagged earlier this offseason, persists through the season's conclusion despite questions about conflicts of interest.\n\nRivera's dual assignment is unusual. NFLPA hearing officers are supposed to be independent arbiters in player appeals, while head coaches and GMs operate within competitive team structures. Cal's football program has institutional interests that could theoretically intersect with NFLPA matters, particularly around player representation and collective bargaining dynamics.\n\nThe NFLPA and NFL have apparently signed off on the arrangement, suggesting they view the conflict as manageable or immaterial. Still, the setup invites scrutiny. Rivera has deep relationships across both worlds—he's a former NFL head coach and respected league figure, which is why both entities wanted his involvement. That same stature means his divided attention and dual allegiances could theoretically matter in high-stakes NFLPA cases.\n\nThe arrangement will wind down after this season, according to reporting. For now, it's operational but represents the kind of gray-area dual service that wouldn't fly in corporate governance or other professional contexts. Rivera's reputation and judgment are apparently sufficient to clear it, but it's worth watching whether any high-profile NFLPA cases land on his desk before year's end.",
-      "tweets": []
-    },
-    {
-      "category": "revenue",
-      "importance": 2,
-      "leadHeadline": "Nike Sales, Profits Continue Slump in Latest Earnings Report",
-      "leadSource": "Sportico · 3h ago",
-      "leadUrl": "https://www.sportico.com/business/commerce/2026/nike-sales-profits-slump-earnings-report-1234961126/",
-      "summary": "Nike reported lower-than-expected sales and profits for its fiscal 2027 second quarter ending in November, extending a rough 2026 for the world's largest sportswear maker. The company faces fundamental questions about whether performance can stabilize or will deteriorate further.",
-      "article": "Nike reported fiscal 2027 Q2 earnings that missed Wall Street consensus, posting lower sales and profits for the three-month period ended in November. The results extend a brutal 2026 for the Swoosh, which has struggled with inventory bloat, wholesale softness, and shifting consumer demand.\n\nThe company's earnings miss underscores a deeper problem: Nike's traditional playbook isn't working. For years, the company relied on direct-to-consumer momentum, wholesale margin expansion, and steady international growth. All three vectors have stalled or reversed. Nike's wholesale partners have become more cautious, inventory levels remain elevated despite markdowns, and international markets are softer than expected.\n\nManagement faces hard questions heading into 2027. Can they stabilize the business through operational discipline, or are structural headwinds—shifting consumer preferences toward comfort over status, competition from newer brands, oversaturation of product lines—imposing permanent margin pressure?\n\nThe stock has absorbed the pain, but investors are watching for inflection signals. Nike needs either revenue growth or margin expansion; getting both simultaneously looks unlikely in near term. The company still dominates sportswear globally, but dominance without growth is a slow fade. How management responds to this quarter will signal whether they've diagnosed the problem correctly or are hoping for cyclical recovery that may not materialize.",
+      "leadHeadline": "Grange: Will latest Leonard setback derail Raptors season?",
+      "leadSource": "Sportsnet · 9h ago",
+      "leadUrl": "",
+      "summary": "The Toronto Raptors face fresh uncertainty after a Kawhi Leonard injury update, compounding concerns after the team avoided the worst-case scenario with Scottie Barnes.",
+      "article": "The Toronto Raptors' season outlook darkened following a new Kawhi Leonard injury report, adding to questions about the team's ability to compete for playoff positioning. The timing proved particularly difficult given that the organization had recently navigated what it considered a dodged bullet with Scottie Barnes' health status.\n\nLeonard's availability has been a persistent storyline for the Raptors, who built their recent roster construction around his two-way impact when healthy. The latest setback threatens to disrupt lineup continuity and force interim head coach and front office to adjust rotation and playoff preparation strategies.\n\nThe Raptors entered this season with significant playoff aspirations after acquiring Leonard, but recurring injury concerns have limited the amount of time the roster has played together. Toronto's depth will be tested if Leonard misses extended time, forcing role players and younger contributors to assume larger offensive and defensive responsibilities. How the Raptors navigate this stretch will likely determine whether they can mount a meaningful playoff run or face a disappointing early exit.",
       "tweets": []
     }
   ],
@@ -2391,95 +2399,119 @@
     ],
     "source": "espn"
   },
-  "deals": [
-    {
-      "type": "media_rights",
-      "parties": "Netflix ⇄ FIFA",
-      "value_usd": null,
-      "term_years": null,
-      "league": "SOCCER",
-      "headline": "Netflix secures FIFA World Cup rights for 2030, 2034",
-      "storyIndex": 17,
-      "blurb": "Netflix becomes first streaming service to hold primary World Cup media rights for consecutive tournaments, reshaping global soccer broadcasting.",
-      "capturedAt": "2026-12-18T01:53:10.930Z"
-    }
-  ],
+  "deals": [],
   "ratings": [],
   "ticket_prices": [],
   "sidebar": [
     {
-      "headline": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
-      "source": "BBC Sport · 3h ago",
-      "article": "The Carabao Cup semi-finals are set. Manchester City, defending holders, drew Everton in one pairing, while Liverpool face Crystal Palace in the other. The matchups pit title contenders against sides fighting for European qualification, creating intriguing dynamics across the two legs. City's experience in knockout competitions makes them favorites in their tie, but Everton have shown resilience at home. Liverpool's draw against Palace offers no guarantees; the Eagles have surprised bigger teams this season. These semis are scheduled for early 2027."
+      "headline": "Ron Rivera Will Keep Juggling NFL, Cal Jobs Through Season's End",
+      "source": "Front Office Sports · 10h ago",
+      "article": "Cal's football coach and general manager, Ron Rivera, will continue balancing both roles through the end of the season while also serving as an NFL/NFLPA hearing officer. Rivera's multi-role arrangement represents an unusual commitment in modern college football, where head coaching duties alone typically demand full-time attention. The dual responsibilities require careful time management, particularly as the Pac-12 continues its transition and Cal navigates postseason positioning. Rivera's experience in the NFL gives him perspective on both landscapes, though the logistics of traveling between Berkeley and his other obligations add complexity to the arrangement. The situation underscores the evolving nature of college football employment and the blurred lines between college and professional coaching roles in certain circumstances."
     },
     {
-      "headline": "Premier League: 10 things to look out for this weekend",
-      "source": "The Guardian · 2h ago",
-      "article": "Hull City, buoyed by recent form, travel to Manchester. Chelsea will deploy dead-ball tactics against Aston Villa. Sunderland's Malick Fofana continues his integration into the squad after returning from injury. Newcastle faces scrutiny over stadium plans as rivals debate relocating home grounds. Brentford's experience since leaving Griffin Park shows how stadium moves can energize clubs. This weekend features the full chaos of a congested winter schedule with European competition looming."
+      "headline": "Bring on relegation: why some Man Utd fans want the drop",
+      "source": "BBC Sport · 1h ago",
+      "article": "Some Manchester United supporters are openly hoping for Premier League relegation, believing it would force a change in club ownership. The sentiment reflects deep frustration with current ownership structure and direction, suggesting that extreme measures like dropping two divisions might be preferable to the status quo. Fan movements of this nature are historically rare and represent a dramatic statement about the disconnect between ownership vision and supporter expectations. While relegation would devastate United financially and competitively, the fact that segments of the fanbase view it as a preferable outcome underscores the severity of the institutional discontent. The club's recent performance on the pitch has amplified these calls, turning what might otherwise remain fringe opinion into broader conversation among supporters."
     },
     {
-      "headline": "49ers fans overwhelm Chargers' home crowd at SoFi Stadium",
-      "source": "NY Post Sports · just now",
-      "article": "San Francisco's traveling support turned SoFi Stadium into an all-red spectacle Thursday night, overwhelming the Chargers' home advantage. The scene echoed previous instances where 49ers' national brand and West Coast accessibility combine to pack opposing stadiums with San Francisco colors. The 49ers missed the chance to face the Rams at the same venue because that matchup was relocated to Melbourne, Australia. This crowd dynamic has become a recurring feature of 49ers road games."
+      "headline": "Brazil striker Endrick wants to leave Real Madrid",
+      "source": "BBC Sport · 1h ago",
+      "article": "Real Madrid's Brazilian striker Endrick, who has started only two games this season, stated his desire to leave the club in January or late December to secure more regular playing time. The young attacker's frustration reflects a common tension in European football, where promising talents struggle to find opportunities at elite clubs with established lineups. Endrick's willingness to publicly discuss a midseason exit puts pressure on Real Madrid's hierarchy to either guarantee playing time or accommodate his departure. His availability in the winter transfer window could attract multiple suitors across Europe's top leagues, particularly clubs seeking a young, talented forward to fill injury gaps or long-term roster needs."
     },
     {
-      "headline": "Australia v New Zealand: second men's Test, day two – live",
-      "source": "The Guardian · just now",
-      "article": "New Zealand sits at 247-5 on the second day of the Adelaide Oval Test against Australia. Blundell and Phillips are at the crease, navigating a spell from starc and facing Australia's pace attack on a deck offering some assistance to fast bowlers. The trans-Tasman rivalry continues to deliver tight cricket; the series dynamic shifts with each session. Australia's ability to take wickets in clusters will determine the match's trajectory."
+      "headline": "Alabama's Charlie Weis Hire Could Be the Key to Kalen DeBoer's Future",
+      "source": "Deadspin · 15h ago",
+      "article": "Alabama head coach Kalen DeBoer hired offensive specialist Charlie Weis Jr. as part of a broader offensive reset for the Crimson Tide. DeBoer's decision to bring in Weis reflects recognition that Alabama's offensive production needs improvement if the program is to return to national contention. Weis Jr.'s offensive pedigree and experience coaching at the college and professional levels could provide fresh perspective and execution for a program accustomed to championship-caliber play. The hire signals DeBoer's willingness to make bold staffing decisions early in his tenure, suggesting he is not constrained by Alabama tradition or reluctant to overhaul existing systems. The offensive coordinator addition could prove pivotal to whether DeBoer stabilizes the program and rebuilds the elite status Alabama enjoyed under previous leadership."
     },
     {
-      "headline": "How debutant Tribe seized the day in the Bullring",
-      "source": "BBC Sport · 6h ago",
-      "article": "Asa Tribe went from outside the England squad to scoring a half-century on his Test debut in Johannesburg in little more than 24 hours. The debutant's rapid call-up and immediate impact represent the kind of opportunity that defines careers. Tribe's half-century on debut is rare; it signals both his readiness and the squad's faith in his ability to perform under pressure. Such debuts often become the opening chapter of a player's most significant moments."
+      "headline": "Justin Bieber's 49ers support at SoFi Stadium gets Keenan Allen to sing 'Peaches'",
+      "source": "NY Post Sports · 1h ago",
+      "article": "Justin Bieber attended Thursday's 49ers game at SoFi Stadium, rooting for San Francisco against the Chargers, an appearance that prompted wide receiver Keenan Allen to sing Bieber's hit single 'Peaches' in the locker room after the game. The celebrity appearance added a lighthearted moment to the 49ers' dominant 31-21 victory. Allen's postgame musical acknowledgment became a minor social media moment, blending pop culture and sports in the way that Los Angeles-based NFL games often generate. While the moment carried little bearing on the actual game result, it reflects the broader cultural intersection of entertainment and professional sports, particularly in star-studded Southern California venues."
     },
     {
-      "headline": "Edmonton Oilers face Dallas Stars in Western Conference matchup",
-      "source": "Sportsnet · 1h ago",
-      "article": "Two of the Western Conference's best teams collide Thursday as Edmonton travels to face Dallas. The Oilers and Stars have emerged as top-tier contenders this season, making this matchup a barometer for playoff positioning and head-to-head momentum. Both teams feature dynamic offenses and improving defense; the game could swing on special teams and goaltending depth. Sportsnet will broadcast the contest."
+      "headline": "On the Air: Why Kirk Herbstreit feels out of place on Thursday nights",
+      "source": "Sports Media Watch · 9h ago",
+      "article": "Amazon's exclusive Thursday Night Football analyst Kirk Herbstreit has expressed discomfort with his role in the network's primetime slot, suggesting a cultural or operational mismatch with the Amazon production environment. When Amazon secured the exclusive rights to Thursday Night Football, the company pursued prominent names from traditional broadcast networks, including then-FOX analyst Troy Aikman, 49ers GM John Lynch, and others before Herbstreit took the position. Herbstreit's public acknowledgment of feeling out of place raises questions about the transition from cable broadcast standards to streaming production practices and whether established analysts can smoothly acclimate to digital-first environments. His comments may reflect broader industry tension as legacy sports broadcasters navigate the shift toward streaming platforms and emerging production workflows."
     }
   ],
   "poll": {
-    "question": "Which storyline will prove most consequential by season's end?",
+    "question": "Which storyline will have the bigger impact on the NFL's final five weeks?",
     "options": [
-      "Netflix's World Cup streaming deal reshapes soccer broadcasting forever",
-      "Tommy Castellanos wins his eligibility fight and leads Texas Tech deep in CFP",
-      "Kirk Herbstreit finds his rhythm and Amazon's TNF gains viewer momentum",
-      "Nike's turnaround stalls and the company faces structural decline"
+      "49ers' 13-1 dominance and playoff seeding implications",
+      "Record-setting viewership sustaining into the playoffs",
+      "Injury depth across contenders affecting playoff rosters",
+      "Emerging backup QB situations in playoff-bound teams"
     ]
   },
   "predictions": [
     {
-      "statement": "Netflix's 2030/2034 World Cup deal triggers at least two traditional broadcasters to exit soccer rights bidding entirely by 2028.",
-      "probability": 62,
-      "rationale": "The Netflix precedent signals that FIFA will increasingly favor streaming and direct-to-consumer models over traditional TV. Broadcasters facing rising acquisition costs and declining linear ratings may exit the market rather than overpay for diminishing audiences."
+      "statement": "The 49ers finish 15-2 and earn the NFC's No. 1 seed.",
+      "probability": 72,
+      "rationale": "At 13-1 with the division locked, San Francisco can manage load in final two games while maintaining their current momentum. Their defense and Purdy's efficiency are elite-tier, and the remaining schedule includes weak matchups. Only a catastrophic collapse derails the top seed."
     },
     {
-      "statement": "Tommy Castellanos loses his lawsuit and misses the Miami game, forcing Texas Tech to start a backup QB in Round 1.",
-      "probability": 71,
-      "rationale": "Kentucky courts have already ruled against him; a Texas court is unlikely to override that decision in 48 hours. Castellanos faces an uphill jurisdictional and procedural battle. College football rarely reverses eligibility rulings via emergency legal action."
+      "statement": "Mike Evans misses three or more games with his Achilles injury.",
+      "probability": 58,
+      "rationale": "Achilles injuries, particularly in a player who already dealt with tendinitis in the opposite leg, typically require conservative recovery timelines. The 49ers' division lead gives them flexibility to rest him through the fantasy playoffs, though the postseason urgency may force quicker returns."
     },
     {
-      "statement": "Kirk Herbstreit remains Amazon's Thursday Night Football lead analyst through the 2027 season without public pressure to replace him.",
-      "probability": 55,
-      "rationale": "Amazon is sunk-cost committed and Herbstreit is capable; they won't panic-swap mid-contract. But if ratings underperform and social media sentiment hardens, internal pressure could build. The company has deep pockets and faces no ratings emergency yet."
+      "statement": "Nike's holiday quarter results show sequential sales growth, signaling a turnaround.",
+      "probability": 41,
+      "rationale": "While holiday spending can boost apparel sales, Nike's structural challenges and inventory oversupply persist. Consumer demand softness and competitive pressure make a dramatic reversal unlikely in a single quarter, though increased discounting could lift top-line figures."
     },
     {
-      "statement": "Nike reports positive sales growth in Q3 FY2027 and stock gains 8% or more in response.",
-      "probability": 38,
-      "rationale": "Nike's inventory and wholesale challenges are structural, not cyclical. A single positive quarter doesn't reverse systemic headwinds. The company would need to demonstrate margin expansion and international stabilization to trigger sustained investor confidence."
+      "statement": "Thomas Castellanos plays the entire CFP run without further legal obstruction.",
+      "probability": 76,
+      "rationale": "The TRO established legal precedent and the underlying case merits are stronger now that a home-venue judge has sided with the player. The NCAA's position weakens with each ruling against it. Expect CFP to proceed without interruption barring new filings."
     }
   ],
   "injuries": [
     {
+      "player": "Mike Evans",
+      "team": "San Francisco 49ers",
+      "league": "NFL",
+      "position": "WR",
+      "status": "DAY_TO_DAY",
+      "injury": "Achilles injury",
+      "timeline": null,
+      "source": "CBS Sports",
+      "impact": "Evans is a primary target for Brock Purdy; his absence would shift offensive load to other receivers and test depth in the passing game.",
+      "storyIndex": 5
+    },
+    {
+      "player": "Kawhi Leonard",
+      "team": "Toronto Raptors",
+      "league": "NBA",
+      "position": "SF",
+      "status": "DAY_TO_DAY",
+      "injury": "Injury (unnamed)",
+      "timeline": null,
+      "source": "Sportsnet",
+      "impact": "Leonard's recurring injury concerns limit team continuity and force role players to assume larger responsibilities, complicating playoff preparation.",
+      "storyIndex": 15
+    },
+    {
+      "player": "Scottie Barnes",
+      "team": "Toronto Raptors",
+      "league": "NBA",
+      "position": "PF",
+      "status": "RETURNING",
+      "injury": "Previous injury (resolved)",
+      "timeline": null,
+      "source": "Sportsnet",
+      "impact": "Raptors avoided worst-case scenario with Barnes' status, but his return window remains uncertain and compounds uncertainty with Leonard's new setback.",
+      "storyIndex": 15
+    },
+    {
       "player": "Malick Fofana",
       "team": "Sunderland AFC",
       "league": "SOCCER",
-      "position": "",
+      "position": "FW",
       "status": "DAY_TO_DAY",
-      "injury": "Injury requiring recovery time",
+      "injury": "Injury (needs time)",
       "timeline": null,
       "source": "The Guardian",
-      "impact": "Sunderland managing Fofana's return gradually as the squad contends with a congested fixture list.",
+      "impact": "Fofana's injury requires recovery time, reducing Sunderland's attacking options in a competitive Premier League race.",
       "storyIndex": 12
     }
   ],
@@ -5916,22 +5948,22 @@
       "_pendingGrade": true
     }
   ],
-  "updatedAt": "2026-04-23T00:00:00Z",
+  "updatedAt": "2026-04-23T23:45:00Z",
   "highlights": [
     {
       "league": "NBA",
-      "title": "HOW DID THAT GO IN?! Ja Morant pulls off a circus layup",
-      "videoId": "wNMbPD7Qmio",
-      "thumbnail": "https://img.youtube.com/vi/wNMbPD7Qmio/mqdefault.jpg",
-      "timeAgo": "1h ago",
+      "title": "NBA's Nightly Recap | December 17, 2026",
+      "videoId": "20E9hAYuiAs",
+      "thumbnail": "https://img.youtube.com/vi/20E9hAYuiAs/mqdefault.jpg",
+      "timeAgo": "2h ago",
       "isFallback": false
     },
     {
       "league": "NFL",
-      "title": "Only NFL Experts Can Guess These Coordinators!",
-      "videoId": "QSeeW82roQ4",
-      "thumbnail": "https://img.youtube.com/vi/QSeeW82roQ4/mqdefault.jpg",
-      "timeAgo": "1h ago",
+      "title": "'A blessing to play with someone that good' - Christian McCaffrey on Brock Purdy 🗣️ | SportsCenter",
+      "videoId": "ed21h-db-m0",
+      "thumbnail": "https://img.youtube.com/vi/ed21h-db-m0/mqdefault.jpg",
+      "timeAgo": "4h ago",
       "isFallback": false
     },
     {
@@ -5944,10 +5976,10 @@
     },
     {
       "league": "NHL",
-      "title": "Impossible angle shot makes Draisaitl first to 30 goals!",
-      "videoId": "kVAQOh4vyjo",
-      "thumbnail": "https://img.youtube.com/vi/kVAQOh4vyjo/mqdefault.jpg",
-      "timeAgo": "Just now",
+      "title": "Nylander gives defense a go 👀",
+      "videoId": "B6GleG5ulMM",
+      "thumbnail": "https://img.youtube.com/vi/B6GleG5ulMM/mqdefault.jpg",
+      "timeAgo": "4h ago",
       "isFallback": false
     },
     {
@@ -5955,7 +5987,7 @@
       "title": "Inspired by the Bay, designed for the stars 🌉⭐",
       "videoId": "UElAHwAihmk",
       "thumbnail": "https://img.youtube.com/vi/UElAHwAihmk/mqdefault.jpg",
-      "timeAgo": "6h ago",
+      "timeAgo": "13h ago",
       "isFallback": false
     },
     {
@@ -5963,42 +5995,154 @@
       "title": "Endrick wants to leave Real Madrid 😳 What's next for his future⁉️ | ESPN FC",
       "videoId": "JKXJEbAxj9w",
       "thumbnail": "https://img.youtube.com/vi/JKXJEbAxj9w/mqdefault.jpg",
-      "timeAgo": "1h ago",
+      "timeAgo": "9h ago",
       "isFallback": false
     }
   ],
   "reels": [
     {
-      "league": "NHL",
-      "title": "Impossible angle shot makes Draisaitl first to 30 goals!",
-      "videoId": "kVAQOh4vyjo",
-      "author": "NHL",
-      "pubDate": "2026-12-18T01:27:18+00:00",
-      "link": "https://www.youtube.com/watch?v=kVAQOh4vyjo"
+      "league": "NBA",
+      "title": "NBA's Nightly Recap | December 17, 2026",
+      "videoId": "20E9hAYuiAs",
+      "author": "NBA",
+      "pubDate": "2026-12-18T07:06:38+00:00",
+      "link": "https://www.youtube.com/watch?v=20E9hAYuiAs"
     },
     {
       "league": "NBA",
-      "title": "HOW DID THAT GO IN?! Ja Morant pulls off a circus layup",
-      "videoId": "wNMbPD7Qmio",
+      "title": "NBA's Top 10 Plays of the Night | December 17, 2026",
+      "videoId": "pRJl6xgDU8E",
       "author": "NBA",
-      "pubDate": "2026-12-18T01:23:51+00:00",
-      "link": "https://www.youtube.com/watch?v=wNMbPD7Qmio"
-    },
-    {
-      "league": "NBA",
-      "title": "Cooper Flagg THROWS IT DOWN! LeBron answers with an AND-ONE!",
-      "videoId": "09lle3E-Ovo",
-      "author": "NBA",
-      "pubDate": "2026-12-18T01:16:26+00:00",
-      "link": "https://www.youtube.com/watch?v=09lle3E-Ovo"
+      "pubDate": "2026-12-18T05:46:01+00:00",
+      "link": "https://www.youtube.com/watch?v=pRJl6xgDU8E"
     },
     {
       "league": "NHL",
-      "title": "Knee-drop Sid is AUTOMATIC! ✅",
-      "videoId": "Rcj-2YiGVH0",
+      "title": "Nylander gives defense a go 👀",
+      "videoId": "B6GleG5ulMM",
       "author": "NHL",
-      "pubDate": "2026-12-18T01:10:35+00:00",
-      "link": "https://www.youtube.com/watch?v=Rcj-2YiGVH0"
+      "pubDate": "2026-12-18T05:16:13+00:00",
+      "link": "https://www.youtube.com/watch?v=B6GleG5ulMM"
+    },
+    {
+      "league": "NHL",
+      "title": "Hurricanes vs. Mammoth | NHL Highlights | Dec 17, 2026",
+      "videoId": "OFSK1zNsDn0",
+      "author": "NHL",
+      "pubDate": "2026-12-18T05:03:30+00:00",
+      "link": "https://www.youtube.com/watch?v=OFSK1zNsDn0"
+    },
+    {
+      "league": "NHL",
+      "title": "Speed of FRIENDSHIP 🏃💨",
+      "videoId": "OKlWt1dkw4g",
+      "author": "NHL",
+      "pubDate": "2026-12-18T05:00:15+00:00",
+      "link": "https://www.youtube.com/watch?v=OKlWt1dkw4g"
+    },
+    {
+      "league": "NFL",
+      "title": "'A blessing to play with someone that good' - Christian McCaffrey on Brock Purdy 🗣️ | SportsCenter",
+      "videoId": "ed21h-db-m0",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-18T04:57:50+00:00",
+      "link": "https://www.youtube.com/watch?v=ed21h-db-m0"
+    },
+    {
+      "league": "NBA",
+      "title": "Nickeil Alexander-Walker Went Off for 32 PTS &amp; 5 3PM | December 17, 2026",
+      "videoId": "yVY2lZrBmAA",
+      "author": "NBA",
+      "pubDate": "2026-12-18T04:52:02+00:00",
+      "link": "https://www.youtube.com/watch?v=yVY2lZrBmAA"
+    },
+    {
+      "league": "NHL",
+      "title": "Goalie uses his HEAD! 😵‍💫",
+      "videoId": "aDVahvQRhzc",
+      "author": "NHL",
+      "pubDate": "2026-12-18T04:51:52+00:00",
+      "link": "https://www.youtube.com/watch?v=aDVahvQRhzc"
+    },
+    {
+      "league": "NBA",
+      "title": "“I'm a big fan of his.”LeBron following Cooper’s first career triple-double",
+      "videoId": "E1KKmGLbw74",
+      "author": "NBA",
+      "pubDate": "2026-12-18T04:42:31+00:00",
+      "link": "https://www.youtube.com/watch?v=E1KKmGLbw74"
+    },
+    {
+      "league": "NBA",
+      "title": "HAWKS at NUGGETS | FULL GAME HIGHLIGHTS | December 17, 2026",
+      "videoId": "Afk2edhAvBk",
+      "author": "NBA",
+      "pubDate": "2026-12-18T04:39:47+00:00",
+      "link": "https://www.youtube.com/watch?v=Afk2edhAvBk"
+    },
+    {
+      "league": "NFL",
+      "title": "Pat Surtain II reached out after this fan's jersey was cut off from a seizure (via @pinch3cacho/TT)",
+      "videoId": "sgtsF-QvwcE",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-18T04:30:58+00:00",
+      "link": "https://www.youtube.com/watch?v=sgtsF-QvwcE"
+    },
+    {
+      "league": "NBA",
+      "title": "Final 5:13 WILD ENDING Mavericks at 76ers | December 17, 2026",
+      "videoId": "xITOjuChMX0",
+      "author": "NBA",
+      "pubDate": "2026-12-18T04:28:57+00:00",
+      "link": "https://www.youtube.com/watch?v=xITOjuChMX0"
+    },
+    {
+      "league": "NHL",
+      "title": "Best. Night. Ever.",
+      "videoId": "_bESVOwTrYQ",
+      "author": "NHL",
+      "pubDate": "2026-12-18T04:24:07+00:00",
+      "link": "https://www.youtube.com/watch?v=_bESVOwTrYQ"
+    },
+    {
+      "league": "NHL",
+      "title": "Stars vs. Oilers | NHL Highlights | Dec 17, 2026",
+      "videoId": "Xd5Cj7z1JgM",
+      "author": "NHL",
+      "pubDate": "2026-12-18T04:02:25+00:00",
+      "link": "https://www.youtube.com/watch?v=Xd5Cj7z1JgM"
+    },
+    {
+      "league": "NBA",
+      "title": "EXTENDED: MAVERICKS at 76ERS | FULL GAME HIGHLIGHTS | December 17, 2026",
+      "videoId": "aRH7DeqXhnE",
+      "author": "NBA",
+      "pubDate": "2026-12-18T03:54:08+00:00",
+      "link": "https://www.youtube.com/watch?v=aRH7DeqXhnE"
+    },
+    {
+      "league": "NBA",
+      "title": "Jokic connects with Brazile on halfcourt alley-oop",
+      "videoId": "JroEv7rGSUE",
+      "author": "NBA",
+      "pubDate": "2026-12-18T03:47:33+00:00",
+      "link": "https://www.youtube.com/watch?v=JroEv7rGSUE"
+    },
+    {
+      "league": "NHL",
+      "title": "Only need ONE GLOVE to call game! 🧤",
+      "videoId": "VXvQ-J7v31M",
+      "author": "NHL",
+      "pubDate": "2026-12-18T03:45:16+00:00",
+      "link": "https://www.youtube.com/watch?v=VXvQ-J7v31M"
+    },
+    {
+      "league": "NHL",
+      "title": "Hand-Eye for the TIE! 🖐️👁️",
+      "videoId": "dqiRvIu4vX4",
+      "author": "NHL",
+      "pubDate": "2026-12-18T03:35:21+00:00",
+      "link": "https://www.youtube.com/watch?v=dqiRvIu4vX4"
     },
     {
       "league": "NFL",
@@ -6009,68 +6153,12 @@
       "link": "https://www.youtube.com/watch?v=QSeeW82roQ4"
     },
     {
-      "league": "NBA",
-      "title": "LeBron STILL GETS UP! The King throws down a double-clutch slam😤",
-      "videoId": "RG_tMg1q9ds",
-      "author": "NBA",
-      "pubDate": "2026-12-18T00:49:01+00:00",
-      "link": "https://www.youtube.com/watch?v=RG_tMg1q9ds"
-    },
-    {
-      "league": "NHL",
-      "title": "Just happy to be here 😁",
-      "videoId": "QUgv12Fr4Gs",
-      "author": "NHL",
-      "pubDate": "2026-12-18T00:45:31+00:00",
-      "link": "https://www.youtube.com/watch?v=QUgv12Fr4Gs"
-    },
-    {
-      "league": "NBA",
-      "title": "Ja Morant somehow gets this wild layup to fall🔥",
-      "videoId": "4-k52eTQqX8",
-      "author": "NBA",
-      "pubDate": "2026-12-18T00:37:52+00:00",
-      "link": "https://www.youtube.com/watch?v=4-k52eTQqX8"
-    },
-    {
-      "league": "NBA",
-      "title": "VJ Edgecombe turns a pump fake into a MONSTER JAM💥😤",
-      "videoId": "YpsAQSLo0fo",
-      "author": "NBA",
-      "pubDate": "2026-12-18T00:33:04+00:00",
-      "link": "https://www.youtube.com/watch?v=YpsAQSLo0fo"
-    },
-    {
-      "league": "NBA",
-      "title": "LeBron vs. Cooper Flagg: The King gets to the rim🔥",
-      "videoId": "dawMiuBAk70",
-      "author": "NBA",
-      "pubDate": "2026-12-18T00:29:15+00:00",
-      "link": "https://www.youtube.com/watch?v=dawMiuBAk70"
-    },
-    {
-      "league": "NBA",
-      "title": "Jaylen Brown opens his scoring in his return with a tough midrange bucket",
-      "videoId": "K_l2WLnGakw",
-      "author": "NBA",
-      "pubDate": "2026-12-18T00:25:41+00:00",
-      "link": "https://www.youtube.com/watch?v=K_l2WLnGakw"
-    },
-    {
       "league": "SOCCER",
       "title": "Endrick wants to leave Real Madrid 😳 What's next for his future⁉️ | ESPN FC",
       "videoId": "JKXJEbAxj9w",
       "author": "ESPN FC",
       "pubDate": "2026-12-18T00:25:32+00:00",
       "link": "https://www.youtube.com/watch?v=JKXJEbAxj9w"
-    },
-    {
-      "league": "NBA",
-      "title": "THINGS ONLY COOPER AND LEBRON DID AS TEENAGERS😮‍💨",
-      "videoId": "ygE4L8NqeAY",
-      "author": "NBA",
-      "pubDate": "2026-12-18T00:10:43+00:00",
-      "link": "https://www.youtube.com/watch?v=ygE4L8NqeAY"
     },
     {
       "league": "SOCCER",
@@ -6121,14 +6209,6 @@
       "link": "https://www.youtube.com/watch?v=F9Wf6yiksQE"
     },
     {
-      "league": "NHL",
-      "title": "Logan Cooley's Prettiest Goal Doesn't Count?! 😂",
-      "videoId": "jb_cyt4cVzM",
-      "author": "NHL",
-      "pubDate": "2026-12-17T23:00:32+00:00",
-      "link": "https://www.youtube.com/watch?v=jb_cyt4cVzM"
-    },
-    {
       "league": "SOCCER",
       "title": "Real Avila vs. Real Madrid REACTION ⚽️ + Jose Mourinho's comments on Endrick | ESPN FC",
       "videoId": "G85_5vM_oiU",
@@ -6161,14 +6241,6 @@
       "link": "https://www.youtube.com/watch?v=baeWwqO59BU"
     },
     {
-      "league": "NHL",
-      "title": "The Goalies Are Having One of THOSE Weeks | Weird NHL Vol. 146",
-      "videoId": "WAvY9KIi4HA",
-      "author": "NHL",
-      "pubDate": "2026-12-17T21:00:24+00:00",
-      "link": "https://www.youtube.com/watch?v=WAvY9KIi4HA"
-    },
-    {
       "league": "NFL",
       "title": "NFL MOCK DRAFT 🏈 Arch Manning is 'not a first-round player to me' 🗣️ - Field Yates | Big Day",
       "videoId": "fdSa5XI3HHQ",
@@ -6177,52 +6249,12 @@
       "link": "https://www.youtube.com/watch?v=fdSa5XI3HHQ"
     },
     {
-      "league": "NHL",
-      "title": "Man, everyone is in this movie 💥",
-      "videoId": "8tolmP1WG4Y",
-      "author": "NHL",
-      "pubDate": "2026-12-17T20:00:28+00:00",
-      "link": "https://www.youtube.com/watch?v=8tolmP1WG4Y"
-    },
-    {
       "league": "WNBA",
       "title": "Inspired by the Bay, designed for the stars 🌉⭐",
       "videoId": "UElAHwAihmk",
       "author": "WNBA",
       "pubDate": "2026-12-17T19:58:23+00:00",
       "link": "https://www.youtube.com/watch?v=UElAHwAihmk"
-    },
-    {
-      "league": "NFL",
-      "title": "NFC Teams Better Than AFC Teams?",
-      "videoId": "ArBjF2EPjLE",
-      "author": "NFL on ESPN",
-      "pubDate": "2026-12-17T19:34:15+00:00",
-      "link": "https://www.youtube.com/watch?v=ArBjF2EPjLE"
-    },
-    {
-      "league": "NHL",
-      "title": "Fowler sprawls and robs Carlsson's point-blank chance 😲",
-      "videoId": "PtXhTyYM_0Y",
-      "author": "NHL",
-      "pubDate": "2026-12-17T19:30:01+00:00",
-      "link": "https://www.youtube.com/watch?v=PtXhTyYM_0Y"
-    },
-    {
-      "league": "NFL",
-      "title": "Can You Start These Players With CONFIDENCE?! | ESPN Fantasy",
-      "videoId": "e6ykt-rePL0",
-      "author": "NFL on ESPN",
-      "pubDate": "2026-12-17T19:28:53+00:00",
-      "link": "https://www.youtube.com/watch?v=e6ykt-rePL0"
-    },
-    {
-      "league": "NHL",
-      "title": "Can Leon Draisaitl Pass a Quiz About His Own Career?",
-      "videoId": "UW6dSdNvQ6s",
-      "author": "NHL",
-      "pubDate": "2026-12-17T17:30:30+00:00",
-      "link": "https://www.youtube.com/watch?v=UW6dSdNvQ6s"
     },
     {
       "league": "WNBA",
