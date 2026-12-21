@@ -2,162 +2,72 @@
   "clusters": [
     {
       "category": "leagues",
-      "importance": 9,
-      "leadHeadline": "New Zealand pull off last-gasp win over Australia",
-      "leadSource": "BBC Sport · now",
-      "leadUrl": "https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o?at_medium=RSS&amp;at_campaign=rss",
-      "summary": "New Zealand won their first Test in Australia in 15 years by 77 runs at Adelaide, holding off a final-session collapse to end a drought that stretched back to December 2011.",
-      "article": "New Zealand earned their first Test win over Australia in 15 years Monday at Adelaide, holding firm in a final-hour shootout that saw Australia lose seven for 50 after tea while chasing 351.\n\nThe scores were New Zealand 384 and 329-8 declared; Australia 363 and 277. Rachin Ravindra took the final wicket with 4.5 overs remaining, and the win sends New Zealand to a 1-0 lead in the four-match series.\n\nMatthew Fisher took four wickets in a second-Test performance; Ravindra took 3-28 and Michael Rae 2-52. The result carries weight because it's only New Zealand's fourth Test win in Australia all-time.\n\nNew Zealand were without their entire first-choice pace attack—Matt Henry, Kyle Jamieson and Will O'Rourke injured. Captain Tom Latham said: \"Just the character, the discipline that they showed to take it to the last hour, then get the rewards in the last couple of overs, is obviously really special.\"",
-      "tweets": []
-    },
-    {
-      "category": "leagues",
       "importance": 8,
-      "leadHeadline": "Panthers Close to Quieting NFL's Annual Playoff Debate",
-      "leadSource": "Front Office Sports · 9h ago",
-      "leadUrl": "https://frontofficesports.com/article/panthers-nfl-playoff-reseeding-nfc-south/",
-      "summary": "The Panthers clinched the NFC South on Sunday with a stunning blowout of the Bengals in Week 15, securing a playoff spot and ending a long championship drought for Carolina. The win puts the team two games ahead in what had been an unpredictable division race.",
-      "article": "The Carolina Panthers clinched the NFC South on Sunday with a commanding victory over the Cincinnati Bengals in Week 15, putting to rest what had been an annual wrangle over whether a mediocre division winner deserved a playoff berth. The Panthers' blowout finish to the regular season delivered something the NFC South hasn't provided in years: a division champion that feels credible.\n\nThe Bengals' collapse in the second half underlined how decisively the Panthers executed when it mattered. This wasn't a squeaker or a one-score upset; it was domination, the kind that leaves no doubt about which team belonged in January. For Carolina, it marks a return to playoff football after years of flux and rebuilding.\n\nThe larger narrative matters too. The NFC South has long drawn criticism for producing weak division champions who get bounced early or don't belong in the dance at all. The Panthers' performance against Cincinnati suggests they're different. Two games ahead in the East entering the final stretch of the season, Carolina has built enough cushion that they look capable of competing in the postseason rather than simply filling a slot. The debate over whether weak division winners deserve byes will persist, but it won't center on Carolina this year.",
+      "leadHeadline": "U.S. Senate Approves PCSA in Historic Vote but Legal Battles Could Loom",
+      "leadSource": "Front Office Sports · 1h ago",
+      "leadUrl": "https://frontofficesports.com/article/protect-college-sports-act-bill/",
+      "summary": "Senate approves college sports overhaul 71-27, sending sweeping NCAA antitrust protections and athlete pay restrictions to Trump. Legal challenges likely ahead.",
+      "article": "The U.S. Senate passed the Protect College Sports Act 71-27 early Sunday, ending months of legislative gridlock to deliver the NCAA an antitrust exemption allowing it to enforce rules on student-athlete compensation, transfers and eligibility. The bill now goes to President Trump's desk.\n\nStarting in 2028, schools will be able to share a new $22.5 million retention pool with athletes annually, but the legislation also imposes restrictions. It includes a controversial amendment limiting rosters in all sports to 20% or fewer international representation.\n\nOpposition came swift. Jay Williams, the former Duke basketball star and longtime college basketball analyst, said \"The future of college athletics should be negotiated with athletes, not legislated around them.\" He argued that \"the fundamental flaw in the Protect College Sports Act is that it seeks to professionalize the economics of college sports without extending corresponding economic rights to the athletes.\"\n\nLegal challenges could take several years to resolve, though after more than 40 college sports reform bills failed in Congress over the past six years, the PCSA is the first to cross the finish line.",
       "tweets": []
     },
     {
       "category": "labor",
-      "importance": 8,
-      "leadHeadline": "U.S. Senate Approves PCSA in Historic Vote but Legal Battles Could Loom",
-      "leadSource": "Sportico · 21h ago",
-      "leadUrl": "https://www.sportico.com/law/analysis/2026/senate-passes-pcsa-trump-legal-1234961215/",
-      "summary": "The U.S. Senate passed the amended Protect College Sports Act by a vote of 71-27 early Sunday morning, with President Trump expected to sign the historic college sports reform bill into law. NCAA president Charlie Baker called it a 'huge win' for student-athletes.",
-      "article": "The U.S. Senate approved the Protect College Sports Act in a 71-27 vote early Sunday morning, clearing the way for the most significant college sports regulatory overhaul in decades. President Trump is expected to sign the amended bill into law, delivering on years of legislative effort to establish federal guardrails around name, image, and likeness compensation and athlete compensation structures.\n\nThe 71-vote margin suggests bipartisan support, a rarity on issues touching NCAA governance. NCAA president Charlie Baker praised the outcome, calling it a \"huge win to student-athletes,\" signaling the association's acceptance of federal oversight after years of regulatory resistance.\n\nWhat the bill does: it creates a uniform national framework for NIL deals, restricts some forms of compensation, and empowers the NCAA to enforce new rules across member institutions. What it doesn't yet resolve is whether legal challenges from athletes' rights groups and state attorneys general will slow implementation.\n\nLawyers representing college athletes have already signaled that litigation is likely, particularly around questions of whether the PCSA adequately protects athletes from restrictive clauses or whether certain compensation structures still constitute illegal pay-to-play arrangements. The Senate vote represents a legislative victory, but the real battle—fought in federal court—hasn't started. Trump's expected signature moves the law toward implementation, but final architecture will be tested in litigation.",
+      "importance": 7,
+      "leadHeadline": "NBA Hammers Bucks for Salary-Cap Circumvention in Trent Jr. Deal",
+      "leadSource": "Sportico · 1d ago",
+      "leadUrl": "https://www.sportico.com/law/analysis/2026/nba-gary-trent-jr-salary-cap-circumvention-punishment-1234961212/",
+      "summary": "The NBA stripped the Milwaukee Bucks of two first-round picks for a salary-cap circumvention scheme involving Gary Trent Jr., who signed a below-market contract in exchange for a future bonus guarantee. The penalties signal the league's escalating enforcement on cap manipulation.",
+      "article": "The NBA announced Saturday it would strip the Milwaukee Bucks of two first-round picks, along with additional unspecified penalties, for a salary-cap circumvention scheme centered on Gary Trent Jr.'s contract structure for the 2025-26 season.\n\nThe league determined the Bucks agreed to sign Trent to a below-market deal with an implicit promise to pay him a more lucrative bonus later, allowing the franchise to manipulate its current salary-cap position. The arrangement violated league rules prohibiting teams from deferring compensation in ways that obscure true player cost.\n\nThis case carries particular weight because it arrives amid broader scrutiny of cap management across the league. The Clippers faced similar allegations in recent years, though the two cases present different factual patterns and penalty severity. The Bucks' punishment—the loss of premium draft capital—targets a team's long-term roster construction ability, making it among the NBA's harsher cap-violation consequences.\n\nThe decision reflects Adam Silver's directive to enforce salary-cap rules more aggressively. As expansion conversations continue and teams explore creative ways to manage payroll constraints, the Bucks case serves as a cautionary example. Teams exploring novel contract structures will now operate under heightened league scrutiny.",
+      "tweets": []
+    },
+    {
+      "category": "revenue",
+      "importance": 6,
+      "leadHeadline": "Tiger and Rory's TMRW Sports Valued at $1.2B in Series B Round",
+      "leadSource": "Sportico · 6h ago",
+      "leadUrl": "https://www.sportico.com/business/finance/2026/tmrw-sports-tiger-woods-rory-mcilroy-series-b-valuation-1234961229/",
+      "summary": "TMRW Sports, backed by Tiger Woods and Rory McIlroy, closed a Series B funding round valuing the company at $1.2 billion, more than double its $500 million Series A valuation from 2024. The tech-driven team golf league TGL is the venture's flagship product.",
+      "article": "TMRW Sports, the golf-tech venture co-founded by Tiger Woods and Rory McIlroy, has closed a Series B funding round that values the company at $1.2 billion, more than doubling its Series A valuation of roughly $500 million in 2024.\n\nThe specific size of the Series B investment was not disclosed, though the valuation jump signals strong investor confidence in the venture's trajectory. TMRW is best known for TGL, its tech-driven team golf league that launched in early 2024 and has sought to reimagine professional golf for younger audiences through a franchise-based model and primetime television scheduling.\n\nThe Series B close comes as TMRW works to establish TGL as a fixture on the professional golf calendar. The league competes for viewership and sponsorship dollars alongside the PGA Tour, which remains golf's established powerhouse but faces its own competitive pressures from LIV Golf and other ventures.\n\nWoods and McIlroy's involvement lends credibility and marketing heft to the venture, though TMRW's ability to sustain profitability and grow viewership will determine whether the $1.2 billion valuation proves justified. The funding round suggests venture capital remains willing to bet on alternative sports properties and digital-first fan engagement models, particularly those backed by marquee athletes.",
+      "tweets": []
+    },
+    {
+      "category": "media",
+      "importance": 5,
+      "leadHeadline": "How NBA Expansion Could Become a Salary-Cap Escape Hatch",
+      "leadSource": "Deadspin · 1h ago",
+      "leadUrl": "https://deadspin.com/how-nba-expansion-could-become-a-salary-cap-escape-hatch/",
+      "summary": "Adam Silver's NBA expansion plans could offer existing franchises a creative solution to salary-cap pressure by allowing new teams to absorb players while helping contenders reset their payroll constraints. The strategy mirrors historical expansion mechanics.",
+      "article": "As the NBA confronts mounting salary-cap pressure, Adam Silver's expansion plans are emerging as a potential structural solution: new franchises could absorb players from existing teams, effectively functioning as a cap-relief mechanism.\n\nThe mechanics work like this: When a league expands, it typically stages a dispersal or expansion draft in which new teams select players from incumbent rosters. Rather than losing star-caliber players to expansion picks, teams could strategically offer contracts that expansion franchises absorb, freeing up cap space for the contributing franchises.\n\nThis approach offers several advantages for the league. It provides new owners with an established player base without requiring a massive acquisition in free agency. Incumbent teams gain breathing room to manage their rosters under the existing salary cap. And it avoids the revenue-sharing complications of pure cap-relief mechanisms like a \"hard amnesty\" window.\n\nHistorically, the NBA used expansion drafts this way in 1961 and 1995, though the salary-cap dynamics have grown far more complex since then. The modern salary cap floor, luxury-tax penalties, and repeater taxes create urgency for established franchises to find relief mechanisms.\n\nSilver's expansion interest, discussed publicly for the past two years, would likely involve Las Vegas and/or Seattle returning to the NBA. Any expansion decision would arrive with detailed rules governing player dispersal and cap impact, shaping how the NBA's competitive balance and financial stability evolve over the next decade.",
       "tweets": []
     },
     {
       "category": "contracts",
-      "importance": 7,
-      "leadHeadline": "NBA Hammers Bucks for Salary-Cap Circumvention in Trent Jr. Deal",
-      "leadSource": "Sportico · 18h ago",
-      "leadUrl": "https://www.sportico.com/law/analysis/2026/nba-gary-trent-jr-salary-cap-circumvention-punishment-1234961212/",
-      "summary": "The NBA stripped the Milwaukee Bucks of two first-round picks for a salary-cap circumvention scheme involving Gary Trent Jr., who signed a below-market 2025-26 deal in exchange for a promise of a larger future contract. The penalty marks one of the league's most significant cap-violation rulings in recent years.",
-      "article": "The NBA announced Saturday it will penalize the Milwaukee Bucks with the loss of two first-round picks for a salary-cap circumvention scheme centered on Gary Trent Jr.'s contract structure. The league found that the Bucks signed Trent to a below-market deal for the 2025-26 season with an understanding that he would receive a substantially larger contract in a future year, effectively spreading his true compensation across multiple seasons to mask the actual cost against the salary cap.\n\nThe two first-round forfeitures represent a significant financial and roster-building penalty. For a franchise trying to build around Damian Lillard and Giannis Antetokounmpo, losing premium draft capital over the next two seasons directly constrains their ability to add young talent or make trades that rely on cheap rookie deals.\n\nThis case stands out because it targets a specific player contract rather than broad team spending patterns. The Trent deal was structured in a way designed to fool the league's salary-cap accounting, which is why the NBA's investigation and subsequent ruling carry weight. The decision signals that the league will pursue circumvention cases even when star players like Lillard are involved, and that creative contract architecture won't pass inspection.\n\nThe Bucks have the right to appeal, but the precedent is now set: teams cannot use future-contract guarantees to artificially suppress current-year cap hits. Milwaukee's draft cupboard just got thinner.",
-      "tweets": []
-    },
-    {
-      "category": "leagues",
-      "importance": 7,
-      "leadHeadline": "Oh, what fun: Oilers roll into Christmas break as league leaders",
-      "leadSource": "Sportsnet · 5h ago",
-      "leadUrl": "",
-      "summary": "The Edmonton Oilers enter the NHL's Christmas break atop the league standings with 11 points ahead of second-place Vegas in the Pacific Division, setting up a strong second half of the season. The team's offensive firepower and consistency have established them as the league's early elite.",
-      "article": "The Edmonton Oilers roll into a six-day Christmas break leading the National Hockey League in points, an 11-point cushion over Vegas in the Pacific and a position of authority they'll carry into the second half of the season. Fun is the operative word around the Oilers right now, and for good reason: they're winning, scoring, and doing it with the kind of consistency that suggests this isn't a mirage.\n\nThat lead matters because it's not theoretical. Edmonton has 11 actual points on the next-closest team in their division, which means they've built separation through real wins, not luck. In the compressed Western Conference, where any team within five points has a realistic trade-deadline target list in hand, that 11-point buffer is a legitimate luxury.\n\nThe Oilers' ability to sustain this kind of offensive output—the foundation of their lead—will be tested in the new year when teams make acquisitions and defensively adjust. But heading into the break, Edmonton has legitimacy as the league's most dominant team. That changes everything about how other contenders view the trade deadline, and it changes how fans in Edmonton think about February and beyond.",
-      "tweets": []
-    },
-    {
-      "category": "leagues",
-      "importance": 7,
-      "leadHeadline": "Giants' $100 Million Bet on John Harbaugh Is Paying Off",
-      "leadSource": "Front Office Sports · 10h ago",
-      "leadUrl": "https://frontofficesports.com/article/giants-john-harbaugh-nfc-east/",
-      "summary": "The Giants are two games ahead in the NFC East under head coach John Harbaugh, validating the franchise's major investment in the veteran coach. The improvement has been swift and tangible after years of carousel leadership.",
-      "article": "The New York Giants are two games ahead in the NFC East, a lead that validates the franchise's decision to pay John Harbaugh at the elite-coach price point and give him the roster authority to execute a full rebuild. Harbaugh's first season in New York has produced measurable results: winning record, division lead, and a team that looks different than the one that existed before his arrival.\n\nThe Giants' $100 million commitment to Harbaugh was scrutinized when it was announced. Defensive coordinators and respected coaches don't routinely get paid like established Super Bowl winners. But Harbaugh's track record in Baltimore, where he built and sustained a consistent playoff franchise, suggested the investment was defensible. What matters now is that the results have come faster than many predicted.\n\nTwo games ahead entering the final weeks of the season, the Giants control their own destiny in what had looked like a wide-open division. That separation is built on defensive stability, role clarity, and the kind of organizational coherence that the team lacked in the McCarthy era. Harbaugh's ability to establish system and demand accountability has shown up in wins.\n\nThe path forward depends on sustaining this, particularly in a division with Philadelphia and Washington still capable of making runs. But for a franchise that cycled through coaches and lost organizational identity, Harbaugh's presence and early results suggest the investment is working.",
-      "tweets": []
-    },
-    {
-      "category": "leagues",
-      "importance": 6,
-      "leadHeadline": "Manchester United bottom of Premier League at Christmas after Arsenal resist barrage",
-      "leadSource": "The Guardian · 15h ago",
-      "leadUrl": "https://www.theguardian.com/football/2026/dec/20/arsenal-manchester-united-premier-league-match-report",
-      "summary": "Manchester United will occupy the bottom of the Premier League table on Christmas Day after their loss to Arsenal, a position from which only four teams have avoided relegation in the Premier League era. Yet their second-half performance hinted at remaining hope for recovery.",
-      "article": "Manchester United will finish Christmas Day at the bottom of the Premier League standings after losing to Arsenal, a nadir that history says is nearly impossible to escape. Only four teams since the Premier League began have climbed out of the basement on December 25 and survived in the top flight. United trailed 3-1 four minutes after the second-half restart when Arsenal exposed their defensive vulnerabilities yet again.\n\nThe numbers are bleak. The table doesn't lie, and United's current position reflects a season that has unraveled despite managerial and personnel changes. But anyone who watched the match, particularly United's rally after falling three goals down, would recognize that the team contains something the numbers don't yet capture: a willingness to compete and fight even when the game appeared lost.\n\nThat doesn't excuse the position or rewrite the historical record. Teams at the bottom on Christmas rarely climb out. But United's ability to generate a second-half response suggests there's enough core talent and fight in the squad to mount a recovery if they can stabilize their defense and generate consistent results in January.\n\nThe path forward is narrow and the precedent is against them. Still, the second-half performance offers at least a thread of hope that this season, while dire, isn't yet decided.",
-      "tweets": []
-    },
-    {
-      "category": "leagues",
       "importance": 5,
-      "leadHeadline": "Malik Nabers delivers electric Giants performance as targets he's pleaded for kept coming",
-      "leadSource": "NY Post Sports · 4h ago",
-      "leadUrl": "https://nypost.com/2026/12/21/sports/malik-nabers-delivers-electric-giants-performance-as-targets-hes-pleaded-for-kept-coming/",
-      "summary": "Giants wide receiver Malik Nabers delivered a standout performance on Sunday with targets he had been demanding, finishing the day with smiles instead of the sideline frustration that had characterized earlier in the season. His connection with the quarterback appears to be solidifying.",
-      "article": "Malik Nabers showed up Sunday without the viral frustration clips or angry outbursts on the sideline that had defined earlier portions of his season. This time, the day ended with smiles, and the difference came down to one thing: volume.\n\nNabers has been vocal about wanting more targets, and the Giants delivered. The targets he pleaded for kept coming throughout the game, and the results justified the emphasis. When a receiver gets the ball in rhythm and consistently, the kind of electric performances that had been sporadic suddenly look routine.\n\nWhat's significant is the shift in tone. Nabers is a young player on a team trying to establish an offensive identity under new coaching. The frustration was real, the demands were fair, and the Giants' decision to respond with volume rather than dismiss his concerns suggests organizational growth. For Harbaugh's staff, it also signals that they're willing to adjust scheme and game-plan based on what their playmakers are telling them works.\n\nNabers' performance matters because it validates his role in the Giants' long-term offense. A young receiver who can generate yards and open up the rest of the passing attack is foundational. Getting him opportunities, particularly in a winning context, matters for his development and for the team's ability to sustain their current run.",
+      "leadHeadline": "No time to waste: College Football Playoff first-round losers face major roster questions in 2027",
+      "leadSource": "CBS Sports · 1h ago",
+      "leadUrl": "https://www.cbssports.com/college-football/news/college-football-playoff-first-round-losers-offseason-questions-2027/",
+      "summary": "Boise State, Indiana, Tennessee, and Texas Tech must quickly address quarterback depth, transfer-portal strategy, and retention of star playmakers after first-round playoff exits. The offseason window for roster decisions has compressed under the new playoff format.",
+      "article": "The first-round losers of the College Football Playoff now face an accelerated offseason timeline to reshape their rosters for 2027. Boise State, Indiana, Tennessee, and Texas Tech each exited the playoff early and must immediately confront quarterback battles, transfer-portal retention, and decisions about which core playmakers will return.\n\nThe compressed offseason differs sharply from prior eras when teams could spend the spring and early summer reconsidering roster needs. The expanded playoff format, combined with the open transfer portal and free-agent-style recruiting, has forced program leaders to act decisively in January.\n\nIndiana and Tennessee, both surprise playoff qualifiers, face particular pressure. Indiana must determine whether its quarterback situation was a strength or a weakness and address it before top portal targets sign elsewhere. Tennessee needs clarity on its offensive weapons and defensive personnel to retain draft-eligible stars who might otherwise leave early.\n\nBoise State and Texas Tech confront similar pressures. Both must assess whether their playoff runs were sustainable or aberrations, then commit to either a full rebuild or incremental improvement. The teams' ability to retain key roster pieces and win the transfer-portal battle will largely determine whether they can compete for future playoff berths.\n\nPrograms that move decisively will shape their 2027 rosters by mid-February. Those that hesitate risk losing star players to both the NFL draft and competitive transfer offers.",
       "tweets": []
     },
     {
-      "category": "leagues",
-      "importance": 5,
-      "leadHeadline": "Joe Root urges England to kick on after Test triumph: 'Our dream is lofty, it's miles off'",
-      "leadSource": "The Guardian · 16h ago",
-      "leadUrl": "https://www.theguardian.com/sport/2026/dec/20/joe-root-england-south-africa-first-test-victory-wanderers-cricket",
-      "summary": "England captain Joe Root called on his team not to overstate their significance after a dominant 218-run victory against South Africa in the first Test, insisting the win is just a start toward winning the series and dislodging South Africa from the top of the world rankings. His measured tone reflects the larger ambition.",
-      "article": "Joe Root addressed his team's dominant 218-run victory over South Africa in the first Test with deliberate understatement: \"All it is is a start.\" The England captain's refusal to overstate the significance of one win, however convincing, reflects the scope of what his team is chasing.\n\nRoot's stated objective extends beyond the series. England wants to displace South Africa from the top of the world rankings, a target that requires sustained excellence across multiple Test cycles. One 218-run victory, while professional and disciplined, doesn't accomplish that. It merely positions England to pursue it.\n\nWhat matters about Root's framing is that it establishes expectation management. Cricket teams that inflate the meaning of single wins often struggle in the subsequent matches; teams that treat wins as stepping stones rather than destinations tend to build momentum. England's performance in Adelaide was professional and clean, the kind of execution that suggests systems are working. Root's refusal to call it a turning point suggests he understands the difference between winning a match and building a team.\n\nThe series ahead will tell whether this performance was a snapshot or a blueprint. For now, England has momentum, a first-Test victory they clearly needed, and a captain who knows the difference between satisfaction and complacency.",
-      "tweets": []
-    },
-    {
-      "category": "leagues",
+      "category": "media",
       "importance": 4,
-      "leadHeadline": "Knicks' Trade Plans Could Put Their Championship-Winning Core at Risk",
-      "leadSource": "Deadspin · 17h ago",
-      "leadUrl": "https://deadspin.com/knicks-trade-plans-could-put-their-championship-winning-core-at-risk/",
-      "summary": "The Knicks are reportedly open to trading nearly every player except Jalen Brunson and Karl-Anthony Towns as they explore roster moves, raising questions about whether aggressive dealing could jeopardize the core that has positioned them as contenders. The aggressive approach carries real risk.",
-      "article": "The Knicks' willingness to trade nearly everyone except Jalen Brunson and Karl-Anthony Towns signals an aggressive posture toward the trade deadline, but it also carries real risk. A championship-contending core requires continuity and chemistry, elements that aggressive roster turnover can disrupt.\n\nSetting two players as untouchable makes strategic sense. Brunson is the primary ballhandler and shot-creator; Towns is the spacing anchor that makes the offense function. But if everyone else is available, the Knicks are essentially saying they view their current depth as replaceable. That might be true for mid-rotation players, but it becomes dangerous if trades force them to part with key rotation contributors to acquire marginal upgrades.\n\nThe deadline usually rewards teams that identify specific needs and make targeted moves, not teams that openly shop their entire roster. That approach invites other general managers to low-ball offers and to assume the Knicks are desperate to move salary or shake up chemistry.\n\nWhat the Knicks need to prove is that they can improve their roster without destabilizing it. That requires restraint and specificity, not a \"everyone's available\" mentality that signals panic. The championship core they've built is real; the risk is in dismantling it in pursuit of marginal gains.",
+      "leadHeadline": "Why Shohei Ohtani isn't chasing a Cy Young anymore: Not the top priority",
+      "leadSource": "CBS Sports · 1h ago",
+      "leadUrl": "https://www.cbssports.com/mlb/news/shohei-ohtani-cy-young-priority-dodgers/",
+      "summary": "After an injury-riddled 2026 season, Shohei Ohtani is prioritizing overall health and balance over individual awards like the Cy Young. His focus has shifted to availability and consistency rather than peak performance metrics.",
+      "article": "Shohei Ohtani has recalibrated his approach heading into 2027 following an injury-marred 2026 season that limited his availability and peak output. Rather than pursue another Cy Young Award, Ohtani is now prioritizing overall health, durability, and balance across his two-way responsibilities.\n\nThe shift reflects a pragmatic reassessment of his priorities. At 32 years old, with significant injury history accumulated since joining the Dodgers in 2023, Ohtani recognizes that individual accolades depend first on games played. Missing time to injuries directly undermines any bid for major awards.\n\nOhtani's focus on health also signals awareness of his long-term value to Los Angeles. A healthy, available Ohtani who pitches 150-170 innings and bats in 130-140 games provides far more value to the Dodgers' postseason hopes than a peak-performance version who breaks down mid-season. The calculus is especially relevant given his massive contract commitment runs through 2034.\n\nThis mindset parallels other veteran stars who've transitioned from award-hunting to availability-focused strategies. Clayton Kershaw, Francisco Lindor, and Mike Trout have all made similar adjustments as they've aged, emphasizing consistency and playoff readiness over regular-season statistical leaderboards.\n\nFor the Dodgers, Ohtani's reframing is welcome news. A disciplined, durable two-way performer beats a brilliance-interrupted-by-injury every season.",
       "tweets": []
     },
     {
-      "category": "leagues",
-      "importance": 4,
-      "leadHeadline": "Murray-Boyles taking spotlight through Raptors' injuries",
-      "leadSource": "Sportsnet · 8h ago",
-      "leadUrl": "",
-      "summary": "Collin Murray-Boyles has emerged as a leading contributor for a short-handed Raptors team navigating injuries, proving that Toronto's depth contains more talent than is typically credited. The team is winning with reserve players stepping into expanded roles.",
-      "article": "The Raptors are winning with their best players unavailable, which means Collin Murray-Boyles is getting opportunities to prove what he can do with consistent minutes. The result is a short-handed team that's executing better than expected.\n\nMurray-Boyles represents the class of reserve-caliber players who often don't get recognized until opportunity forces them into the spotlight. Toronto's injury situation has done exactly that, and the team has responded by winning. That matters because it suggests the Raptors' roster depth is real, not theoretical.\n\nTeams with the best players usually win, an axiom that holds across basketball. But there's a secondary insight: teams with legitimate depth and role clarity can survive extended absences from stars. The Raptors are demonstrating that principle. Murray-Boyles' emergence is part of a larger story about organizational depth and development.\n\nWhat's next depends on how long the Raptors can sustain performance without their primary contributors. Murray-Boyles and the reserve group have proved they can function in expanded roles, but integration of a healthy roster usually creates friction and requires rebalancing. For now, the Raptors' injury situation has become an asset rather than a liability, a rare outcome that speaks to the talent in their depth chart.",
-      "tweets": []
-    },
-    {
-      "category": "leagues",
+      "category": "media",
       "importance": 3,
-      "leadHeadline": "Amon-Ra St. Brown injury: Lions star wide receiver ruled out with rib injury vs. Vikings",
-      "leadSource": "CBS Sports · 6h ago",
-      "leadUrl": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings/",
-      "summary": "Amon-Ra St. Brown was ruled out with a rib injury after not returning from halftime against the Vikings, removing the Lions' primary pass-catcher from a crucial divisional matchup. The absence weakens Detroit's offensive attack heading into the final stretch.",
-      "article": "Amon-Ra St. Brown was ruled out with a rib injury after failing to emerge for the second half against Minnesota, a decision that removes the Lions' primary receiver and pass-catching threat from a key divisional game. St. Brown did not appear in uniform after halftime, signaling the injury warranted caution despite the game's importance.\n\nSt. Brown's absence creates an immediate offensive challenge for Detroit. As the team's most reliable target and ball-mover in the passing attack, his presence forces opposing defenses to allocate coverage resources. Without him, the Lions' passing game loses flexibility and stress-testing capability.\n\nThe rib injury is a category that typically requires monitoring but isn't necessarily season-ending. St. Brown's status for upcoming games will depend on how the injury responds to treatment. For the Vikings matchup, however, Detroit must adjust to his absence and find offensive balance without their top receiver available.",
-      "tweets": []
-    },
-    {
-      "category": "leagues",
-      "importance": 3,
-      "leadHeadline": "Trey Murphy's best game as a Net comes as chemistry with Julius Randle starts to grow",
-      "leadSource": "NY Post Sports · 4h ago",
-      "leadUrl": "https://nypost.com/2026/12/21/sports/trey-murphys-best-game-as-a-net-has-them-craving-more/",
-      "summary": "Trey Murphy had been a sought-after trade candidate last year but is now delivering his best performance as a Net, with his developing chemistry with Julius Randle suggesting both players may be finding their role in Brooklyn's system. The connection appears to be solidifying after a slow start.",
-      "article": "Trey Murphy delivered his best performance as a member of the Nets with developing chemistry between himself and Julius Randle, a pairing that looked uncertain when both arrived in Brooklyn but now appears to be taking shape. Murphy had been one of the more sought-after trade candidates circulating in the market over the past year, suggesting he was viewed as potentially replaceable. The performance Sunday challenges that narrative.\n\nWhat's notable is the timing. Murphy's emergence coincides with Randle's integration into the offense, suggesting the two are learning to operate within the same system. That kind of chemistry-building is incremental and sometimes invisible in real-time, but it shows up in the box score when two players start generating easy scoring opportunities for each other.\n\nFor Brooklyn, it matters because it suggests their current roster construction might have more functional pieces than observers credit. Murphy and Randle aren't superstars, but if they can establish consistent chemistry and two-man game, they provide the kind of offensive foundation that contending teams need. The fact that Murphy's best game came as this partnership developed is worth noting as the Nets navigate the second half of the season.",
-      "tweets": []
-    },
-    {
-      "category": "leagues",
-      "importance": 2,
-      "leadHeadline": "Pavel Dorofeyev returns from IR at much-needed time for Rangers",
-      "leadSource": "NY Post Sports · 4h ago",
-      "leadUrl": "https://nypost.com/2026/12/21/sports/rangers-pavel-dorofeyev-returns-from-second-stint-on-ir/",
-      "summary": "Pavel Dorofeyev returned from the injured list to provide the Rangers a scoring boost after weeks without him while dealing with two separate injuries. His availability addresses a gap in New York's offensive depth during the stretch run.",
-      "article": "Pavel Dorofeyev returned from the injured reserve after a spell sidelined by two separate injuries, arriving at a moment when the Rangers needed offensive reinforcement. The timing matters because roster consistency directly affects how teams perform in tight playoff races.\n\nDorofeyev's absence had created a gap in scoring depth that backup contributors couldn't fully cover. His return gives the Rangers an additional scoring option in a lineup that had been searching for reliable secondary scoring. The absence of consistent scoring from multiple sources is a vulnerability in January and February.\n\nWhat's ahead for Dorofeyev is ramping up to game-speed intensity and working back into the lineup's rhythm. Players returning from significant injuries often need several games to regain conditioning and touch. The Rangers will need to monitor his workload while extracting value from his presence.",
-      "tweets": []
-    },
-    {
-      "category": "leagues",
-      "importance": 1,
-      "leadHeadline": "WWE's John Cena Classic Gives Fans a Welcome Change From Standard PLEs",
-      "leadSource": "Deadspin · 18h ago",
-      "leadUrl": "https://deadspin.com/wwes-john-cena-classic-gives-fans-a-welcome-change-from-standard-ples/",
-      "summary": "WWE's inaugural John Cena Classic featured Kehlani Jordan and Zilla Fatu winning the women's and men's tournaments, giving NXT prospects a spotlight opportunity distinct from standard premium live events. The format shift offered a fresh alternative for developmental talent.",
-      "article": "WWE's John Cena Classic delivered a tournament structure that allowed NXT-level talent to compete outside the standard premium live event framework. Kehlani Jordan and Zilla Fatu took the respective men's and women's titles, providing both wrestlers high-profile moments in a branded event.\n\nTournament formats serve a specific function in professional wrestling: they concentrate multiple storylines into a compact timeframe and create urgency that multi-match cards sometimes lack. The inaugural Cena Classic appears to have used that structure effectively to showcase developmental talent in a context where NXT talent gets limited opportunities to main-roster visibility.\n\nWhat matters for WWE is whether this event format becomes recurring. One-off tournaments can build momentum or test a structure; sustained formats can build recurring brand equity. If the John Cena Classic becomes an annual fixture, it establishes a pipeline that sends a consistent signal to the audience and to wrestlers about opportunity pathways.",
-      "tweets": []
-    },
-    {
-      "category": "leagues",
-      "importance": 1,
-      "leadHeadline": "NCAA Silent on Fate of 'Class of 2022' Athletes Under Protect College Sports Act",
-      "leadSource": "Front Office Sports · 13h ago",
-      "leadUrl": "https://frontofficesports.com/article/ncaa-2022-fifth-year-college-sports-bill/",
-      "summary": "Lawyers representing the 'Class of 2022' college athletes argue that the new Protect College Sports Act would allow their clients to play, but the NCAA has not publicly addressed how existing cases would be handled under the reformed regulatory framework. Clarity is pending as the law approaches implementation.",
-      "article": "With the Protect College Sports Act moving toward presidential signature, lawyers representing the 'Class of 2022' athletes argue that the reformed regulatory environment would permit their clients to participate in collegiate sports, a position the NCAA has not addressed publicly. The ambiguity underscores a gap between legislative language and implementation reality.\n\nThe PCSA fundamentally restructures how college sports regulates athlete compensation and eligibility. Athletes who had been subject to restrictions under previous NCAA rules may find those restrictions lift or become unenforceable under the new framework. Whether that extends to athletes subject to existing sanctions or eligibility disputes depends on how the law is interpreted and applied.\n\nThe NCAA's silence on the question is itself informative. Rather than provide clear guidance, the association has let lawyers extrapolate from legislative text. That approach typically invites litigation, which appears to be the trajectory. Expect federal court to eventually decide whether existing athlete cases fall under old rules or new ones, a process that will delay final resolution and consume resources for all parties.",
+      "leadHeadline": "While Rodgers Remains Unsigned, Criticism Shifts to Mike McCarthy",
+      "leadSource": "Front Office Sports · 2h ago",
+      "leadUrl": "https://frontofficesports.com/article/aaron-rodgers-remains-unsigned-criticism-mike-mccarthy/",
+      "summary": "Aaron Rodgers remains without a team heading into the offseason while Mike McCarthy, the Steelers coach, faces criticism following a tie against Baltimore. The quarterback market has stalled amid broader roster uncertainty.",
+      "article": "Aaron Rodgers has yet to sign with a team for 2027, leaving multiple franchises in limbo as the offseason progresses. The delay has shifted scrutiny from quarterbacks seeking employment to coaches managing expectations on existing rosters.\n\nMike McCarthy drew criticism from Pittsburgh after the Steelers tied the Ravens, a result that halted momentum heading into the postseason window. The tie underscored defensive vulnerabilities and offensive inconsistency that McCarthy must address if the Steelers hope to contend in 2027.\n\nRodgers' unsigned status carries broader implications. Teams exploring quarterback upgrades must decide whether to wait for Rodgers to commit or move forward with trade acquisitions or draft prospects. The uncertainty ripples through the market, affecting salary-cap planning and trade-deadline strategy across multiple franchises.\n\nMeanwhile, coaching dynamics have come into sharper focus. McCarthy's performance review will heavily weight the Ravens tie and overall December execution. His job security, though not publicly questioned, now depends on demonstrating control over Pittsburgh's culture and consistency heading into the final weeks of the season.",
       "tweets": []
     }
   ],
@@ -2481,96 +2391,108 @@
     ],
     "source": "espn"
   },
-  "deals": [],
+  "deals": [
+    {
+      "type": "acquisition",
+      "parties": "TMRW Sports (Series B investors) ⇄ TMRW Sports",
+      "value_usd": null,
+      "term_years": null,
+      "league": "OTHER",
+      "headline": "TMRW Sports Series B valued at $1.2B, doubling Series A valuation",
+      "storyIndex": 1,
+      "blurb": "Tiger Woods and Rory McIlroy's golf-tech venture closes Series B at $1.2B valuation, up from $500M in Series A (2024).",
+      "capturedAt": "2026-12-21T20:00:22.814Z"
+    }
+  ],
   "ratings": [],
   "ticket_prices": [],
   "sidebar": [
     {
-      "headline": "Professional & disciplined England is just what was needed - Agnew",
-      "source": "BBC Sport · 4h ago",
-      "article": "Jonathan Agnew's analysis of England's first-Test victory over South Africa centered on the professional and disciplined execution that the squad needed to demonstrate. Stephen Fleming and Joe Root delivered the kind of structured, methodical performance that separates winning series from one-off victories. Agnew's framing acknowledged that tactical clarity and role definition matter more than raw talent in extended series contexts. For England, the win represents not just a scalp but validation of a system that rotating through bowlers, maintaining field discipline, and trusting the batting order can produce results overseas. The takeaway is that England's coaching staff has established structures that players execute consistently."
+      "headline": "England assistant Barry shortlisted for Ipswich manager role",
+      "source": "BBC Sport · 7h ago",
+      "article": "England assistant manager Anthony Barry is among candidates shortlisted by Ipswich Town as the club seeks a successor to Gary O'Neil. Barry's presence on the shortlist reflects Ipswich's interest in promoting from within the English coaching ranks. His experience at international level and familiarity with top-tier systems could appeal to the Premier League club as it navigates its current challenges. The search signals Ipswich's desire to maintain tactical stability while addressing on-pitch performance issues. Barry's candidacy will be weighed against other managerial options in the coming weeks."
     },
     {
-      "headline": "NFL Week 15 grades for every team: Bengals fail badly against Panthers, Steelers struggle in ugly tie",
-      "source": "CBS Sports · 5h ago",
-      "article": "CBS Sports' Week 15 grades separated teams into tiers based on execution and results. The Panthers earned top marks for their dominant performance, the Jaguars and Bills for securing division titles, and the Bengals for a catastrophic second half. The Steelers' mediocre performance in a tie carried its own message: a team capable of better but settling for less. These grades matter because they signal which teams have momentum into the final weeks and which are struggling to establish consistent identity. The Panthers' elevation in grade reflects not just one win but a consistent approach. The Bengals' harsh assessment underscores how quickly momentum can reverse."
+      "headline": "Chelsea faces injury concerns ahead of Aston Villa clash",
+      "source": "The Guardian · 1h ago",
+      "article": "Chelsea manager Enzo Maresca confirmed that Cole Palmer missed training earlier in the week due to a cold but is available for selection against Aston Villa, though he may not start. João Pedro is fully fit and ready to play. Maresca indicated both players' involvement will be managed carefully heading into the match, with Palmer potentially featuring in the second half. The availability updates come as Chelsea prepares for the Premier League encounter at 8pm GMT. Maresca's cautious approach suggests the club is prioritizing depth and rotation as it manages the January fixture congestion."
     },
     {
-      "headline": "Pavel Dorofeyev returns from IR at much-needed time for Rangers",
-      "source": "NY Post Sports · 4h ago",
-      "article": "Pavel Dorofeyev's return from the injured list addresses a specific Rangers need for secondary scoring depth. The timing matters because his availability comes during a stretch run where every scoring contribution can swing tight playoff races. Dorofeyev's dual-injury situation had forced the Rangers into an extended adaptation, testing their depth and backup options. His return signals that New York's supporting cast can expand again, reducing burden on primary scoring threats. The Rangers needed this boost."
+      "headline": "Manchester United plotting January transfer blitz: Striker, center-back, left-back priority",
+      "source": "BBC Sport · 6h ago",
+      "article": "Rock-bottom Manchester United is preparing a January transfer push targeting a striker, center-back, and left-back as the club fights to avoid relegation. The recruitment strategy underscores Mauricio Pochettino's urgency to strengthen defensive and attacking depth. Centers are a hot commodity during this transfer window, raising the acquisition price for most targets. United faces a crowded market where multiple clubs compete for the same pool of available players. Executive leadership must balance financial constraints with the competitive necessity to reinforce critical positions within weeks."
     },
     {
-      "headline": "Malik Nabers delivers electric Giants performance as targets he's pleaded for kept coming",
-      "source": "NY Post Sports · 4h ago",
-      "article": "Malik Nabers' Sunday performance proved that volume and consistency matter for young receivers still developing consistency in the NFL. The absence of sideline frustration clips and the presence of smiles suggested organizational responsiveness to player feedback. Harbaugh's willingness to adjust play-calling based on what a receiver is communicating signals coaching flexibility and an athlete-centric approach. Nabers' performance validates his role in the long-term offense. When young talent gets opportunity, the results usually follow."
+      "headline": "Kentucky basketball's December turnaround silences doubters",
+      "source": "Deadspin · 3h ago",
+      "article": "After a rocky start to the college basketball season that had fans questioning Mark Pope's tenure at Kentucky, the Wildcats engineered a December turnaround that quieted early criticism. The momentum shift suggests Pope's offensive system is taking hold and roster cohesion is improving. Kentucky's ability to win close games and execute in tight spots indicates the program has stabilized after preseason concerns. The turnaround does not erase early-season struggles but demonstrates the Wildcats possess talent and coaching sufficient to compete. Pope's seat, once described as blazing hot, has cooled considerably following the recent run."
     },
     {
-      "headline": "Oh, what fun: Oilers roll into Christmas break as league leaders",
-      "source": "Sportsnet · 5h ago",
-      "article": "Edmonton's 11-point lead in the Pacific Division and league-leading point total heading into the Christmas break represents more than regular-season dominance. The Oilers have established separation that provides breathing room through the second half and into the trade deadline. That kind of cushion allows teams to focus on depth and supplementary pieces rather than scrambling for core acquisitions. The fun Sportsnet references isn't just the wins but the security that comes with a legitimate lead and the confidence that consistency can sustain it."
+      "headline": "Ollie Watkins rules out Manchester United move; commits to Al-Hilal",
+      "source": "The Guardian · 1h ago",
+      "article": "Ollie Watkins has publicly rejected Manchester United's interest in a January move, stating he remains happy at Saudi Pro League side Al-Hilal. The striker's declaration deals a blow to Pochettino's offensive recruitment efforts as United seeks reinforcement to avoid relegation. Watkins' contentment abroad signals that Premier League teams cannot assume automatic appeals to returning stars midseason. His commitment to Al-Hilal suggests the Saudi club's financial package and playing time are sufficient to retain a player United viewed as a potential savior. Pochettino must now pivot to alternative targets."
     },
     {
-      "headline": "Joe Root urges England to kick on after Test triumph: 'Our dream is lofty, it's miles off'",
-      "source": "The Guardian · 16h ago",
-      "article": "Joe Root's deliberate understatement of England's first-Test victory reflects captaincy wisdom about managing expectation and momentum. His refusal to treat one win as transformational suggests he understands that building sustained excellence requires sequential victories, not single moments of execution. Root's framing positions the team for a longer arc of improvement rather than a spike followed by regression. That kind of philosophical grounding often separates teams that win a series from teams that win a match and fade."
+      "headline": "Gianni Infantino commits FIFA to $75M investment in Trump's Board of Peace",
+      "source": "The Guardian · 2h ago",
+      "article": "FIFA president Gianni Infantino pledged the world governing body would spearhead a $75 million investment into Donald Trump's Board of Peace initiative, a project intended to begin in Gaza. The commitment was made without full disclosure to the FIFA council and other key committees, with the chief financial officer among those not informed. The project has not yet launched, raising questions about implementation timelines and regulatory oversight. Infantino's unilateral commitment reflects his authority as president but also highlights governance tensions within FIFA regarding major financial decisions. The investment signals FIFA's willingness to engage in geopolitical initiatives beyond traditional soccer activities."
     }
   ],
   "poll": {
-    "question": "Which storyline will have the biggest impact on 2026 sports business?",
+    "question": "Which offseason move will have the biggest impact on 2027 championship contention?",
     "options": [
-      "College sports reform under the PCSA reshaping athlete compensation nationwide",
-      "NBA cap enforcement against circumvention schemes changing contract architecture",
-      "NFL playoff formatting debates driving expansion or realignment discussions",
-      "Cricket's Test format revival accelerating broadcast rights growth in emerging markets"
+      "Aaron Rodgers finally signing with a QB-needy team",
+      "NBA expansion and the salary-cap relief it creates",
+      "College athletes gaining negotiated say via PCSA amendments",
+      "Manchester United's January transfer haul and relegation fight"
     ]
   },
   "predictions": [
     {
-      "statement": "The PCSA will face meaningful legal challenges in federal court within 90 days of Trump's signature, delaying full implementation.",
-      "probability": 76,
-      "rationale": "Athletes' rights groups and state attorneys general have already signaled litigation plans. The gap between legislative language and regulatory clarity typically invites court intervention, particularly in an area as complex as athlete compensation structures. Expect immediate injunctions to stall parts of the law while constitutionality questions resolve."
+      "statement": "President Trump signs the Protect College Sports Act within 10 days, granting the NCAA sweeping antitrust protections despite expected legal challenges from athlete advocates.",
+      "probability": 78,
+      "rationale": "The bill has already passed the Senate and awaits only Trump's signature. His administration has signaled support for business-friendly regulation, and the NCAA enjoys bipartisan backing. Legal challenges will follow but won't delay signing."
     },
     {
-      "statement": "The Panthers will win at least one playoff game this season after clinching the NFC South.",
-      "probability": 58,
-      "rationale": "Carolina's dominant Week 15 performance suggests they're built differently than typical weak division winners. Their two-game lead entering the final stretch provides security to build momentum into January. However, single-elimination volatility and playoff-caliber competition remain wild variables. A team that can blow out the Bengals has credibility; they still need to prove it twice more."
+      "statement": "Aaron Rodgers signs a one-year, fully guaranteed deal with the Pittsburgh Steelers by February 1, ending his free-agency limbo.",
+      "probability": 42,
+      "rationale": "Rodgers remains unsigned, but the Steelers' tie against Baltimore suggests quarterback instability. Pittsburgh has the cap space and need, but Rodgers' asking price and health concerns create friction. Alternative suitors (Raiders, Jets, Broncos) may move first."
     },
     {
-      "statement": "John Harbaugh and the Giants finish as the NFC East champion by at least two games.",
-      "probability": 69,
-      "rationale": "Their current two-game lead with six weeks remaining provides a cushion most teams don't have. Harbaugh's ability to establish system and demand accountability has shown up in wins. Philadelphia and Washington are capable competitors, but neither has shown the consistency the Giants have. The coaching upgrade and organizational coherence are real differentiators."
+      "statement": "NBA expansion to Las Vegas and Seattle is officially announced by June 1, 2027, with player-dispersal details triggering immediate salary-cap relief discussions.",
+      "probability": 55,
+      "rationale": "Silver has signaled serious expansion interest, and two markets are ready. Expansion mechanics could solve cap problems, but the NBA will move cautiously to avoid competitive imbalance. Announcement before 2027 draft is plausible but not certain."
     },
     {
-      "statement": "New Zealand will win the Test series against Australia on the back of their Adelaide victory.",
-      "probability": 51,
-      "rationale": "One win doesn't typically predict series outcomes in cricket, but the Kiwis' ability to win while depleted suggests genuine quality and depth. Australia's home vulnerability, exposed in Adelaide, is a problem that gets compounded if momentum swings. That said, Australia remains the more experienced outfit and home advantage in subsequent Tests matters. This is a true toss-up scenario."
+      "statement": "Manchester United avoids relegation, finishing 15th or higher by season's end, using January transfers as a turning point in their campaign.",
+      "probability": 68,
+      "rationale": "United has the financial resources and marquee brand to attract talent and generate late-season momentum. While rock-bottom, they've recovered from worse positions historically. Pochettino's experience and a striker acquisition should provide enough lift."
     }
   ],
   "injuries": [
     {
-      "player": "Amon-Ra St. Brown",
-      "team": "Detroit Lions",
-      "league": "NFL",
-      "position": "WR",
-      "status": "OUT",
-      "injury": "Rib injury",
-      "timeline": null,
-      "source": "CBS Sports",
-      "impact": "Lions lose their primary receiver and pass-catching target, forcing offensive adjustment in a divisional matchup.",
-      "storyIndex": 13
+      "player": "Cole Palmer",
+      "team": "Chelsea",
+      "league": "SOCCER",
+      "position": "MF",
+      "status": "QUESTIONABLE",
+      "injury": "Cold",
+      "timeline": "Game-time decision vs Aston Villa",
+      "source": "The Guardian",
+      "impact": "Palmer may not start but could feature in the second half; Chelsea has depth to manage his absence if needed.",
+      "storyIndex": 3
     },
     {
-      "player": "Pavel Dorofeyev",
-      "team": "New York Rangers",
-      "league": "NHL",
-      "position": "",
-      "status": "RETURNING",
-      "injury": "Multiple injuries",
-      "timeline": null,
-      "source": "NY Post Sports",
-      "impact": "Rangers gain secondary scoring depth after weeks of offensive scarcity, addressing depth chart needs in the stretch run.",
-      "storyIndex": 10
+      "player": "Shohei Ohtani",
+      "team": "Los Angeles Dodgers",
+      "league": "MLB",
+      "position": "P/DH",
+      "status": "DAY_TO_DAY",
+      "injury": "General injury concerns from 2026 season",
+      "timeline": "Prioritizing durability for 2027",
+      "source": "CBS Sports",
+      "impact": "Ohtani is shifting focus from award-chasing to health and availability; reduced statistical peaks but improved reliability for playoff push.",
+      "storyIndex": 5
     }
   ],
   "picks": [
@@ -6006,22 +5928,22 @@
       "_pendingGrade": true
     }
   ],
-  "updatedAt": "2025-12-23T18:45:00Z",
+  "updatedAt": "2026-04-23T23:45:00Z",
   "highlights": [
     {
       "league": "NBA",
-      "title": "NBA's Nightly Recap | December 20, 2026",
-      "videoId": "7VeIUJII5ys",
-      "thumbnail": "https://img.youtube.com/vi/7VeIUJII5ys/mqdefault.jpg",
-      "timeAgo": "3h ago",
+      "title": "The NBA’s WILDEST Christmas Day Endings 🎄🍿 | Countdown to Tip-Off!",
+      "videoId": "Mj83zU7qykk",
+      "thumbnail": "https://img.youtube.com/vi/Mj83zU7qykk/mqdefault.jpg",
+      "timeAgo": "4h ago",
       "isFallback": false
     },
     {
       "league": "NFL",
-      "title": "FULL REACTION to Lions’ SNF win over the Vikings 🔥 + Bobby Wagner joins | SC with SVP",
-      "videoId": "iJIGRnFjlJ4",
-      "thumbnail": "https://img.youtube.com/vi/iJIGRnFjlJ4/mqdefault.jpg",
-      "timeAgo": "4h ago",
+      "title": "🐴 Broncos survive AGAIN! A 31-30 nail-biter over the Raiders! 😅🏈 #broncoscountry",
+      "videoId": "3exxu9XnFvU",
+      "thumbnail": "https://img.youtube.com/vi/3exxu9XnFvU/mqdefault.jpg",
+      "timeAgo": "1h ago",
       "isFallback": false
     },
     {
@@ -6029,74 +5951,266 @@
       "title": "MLB Players vs Cricket Stars (MLBx Mumbai ft. Deepak Chahar and Radha Yadav)",
       "videoId": "KI8TazY9YVw",
       "thumbnail": "https://img.youtube.com/vi/KI8TazY9YVw/mqdefault.jpg",
-      "timeAgo": "20d ago",
+      "timeAgo": "21d ago",
       "isFallback": false
     },
     {
       "league": "NHL",
-      "title": "MacKinnon Is BACK for the Comeback! 🔥",
-      "videoId": "VS8LYERZ9rc",
-      "thumbnail": "https://img.youtube.com/vi/VS8LYERZ9rc/mqdefault.jpg",
-      "timeAgo": "5h ago",
+      "title": "Place au Championnat mondial junior 2027!",
+      "videoId": "tVwXNoZdeAw",
+      "thumbnail": "https://img.youtube.com/vi/tVwXNoZdeAw/mqdefault.jpg",
+      "timeAgo": "2h ago",
       "isFallback": false
     },
     {
       "league": "WNBA",
-      "title": "&quot;Season 30 brought the action AND the fun 🤣🤣🤣",
-      "videoId": "EoWjjLcWv94",
-      "thumbnail": "https://img.youtube.com/vi/EoWjjLcWv94/mqdefault.jpg",
-      "timeAgo": "17h ago",
+      "title": "A golden summer to remember 🥇",
+      "videoId": "lnKaNjEaTnE",
+      "thumbnail": "https://img.youtube.com/vi/lnKaNjEaTnE/mqdefault.jpg",
+      "timeAgo": "2h ago",
       "isFallback": false
     },
     {
       "league": "SOCCER",
-      "title": "😭😭",
-      "videoId": "9mLkB3TZcgY",
-      "thumbnail": "https://img.youtube.com/vi/9mLkB3TZcgY/mqdefault.jpg",
-      "timeAgo": "8h ago",
+      "title": "The most memorable goal for Carlos Tevez 😂 | ESPN FC",
+      "videoId": "PTbYdyFBFbg",
+      "thumbnail": "https://img.youtube.com/vi/PTbYdyFBFbg/mqdefault.jpg",
+      "timeAgo": "4h ago",
       "isFallback": false
     }
   ],
   "reels": [
     {
       "league": "NBA",
-      "title": "NBA's Nightly Recap | December 20, 2026",
-      "videoId": "7VeIUJII5ys",
+      "title": "Cooper Flagg’s Top 20 Career Plays So Far 👀",
+      "videoId": "9NrUyTtQNyA",
       "author": "NBA",
-      "pubDate": "2026-12-21T07:26:27+00:00",
-      "link": "https://www.youtube.com/watch?v=7VeIUJII5ys"
-    },
-    {
-      "league": "NBA",
-      "title": "NBA's Top 10 Plays of the Night | December 20, 2026",
-      "videoId": "pOAPc97B0jE",
-      "author": "NBA",
-      "pubDate": "2026-12-21T06:37:39+00:00",
-      "link": "https://www.youtube.com/watch?v=pOAPc97B0jE"
-    },
-    {
-      "league": "NBA",
-      "title": "PACERS at CLIPPERS | FULL GAME HIGHLIGHTS | December 20, 2026",
-      "videoId": "blIAM2hLU1o",
-      "author": "NBA",
-      "pubDate": "2026-12-21T05:50:15+00:00",
-      "link": "https://www.youtube.com/watch?v=blIAM2hLU1o"
+      "pubDate": "2026-12-21T19:08:04+00:00",
+      "link": "https://www.youtube.com/watch?v=9NrUyTtQNyA"
     },
     {
       "league": "NFL",
-      "title": "FULL REACTION to Lions’ SNF win over the Vikings 🔥 + Bobby Wagner joins | SC with SVP",
-      "videoId": "iJIGRnFjlJ4",
+      "title": "🐴 Broncos survive AGAIN! A 31-30 nail-biter over the Raiders! 😅🏈 #broncoscountry",
+      "videoId": "3exxu9XnFvU",
       "author": "NFL on ESPN",
-      "pubDate": "2026-12-21T05:39:08+00:00",
-      "link": "https://www.youtube.com/watch?v=iJIGRnFjlJ4"
+      "pubDate": "2026-12-21T19:00:33+00:00",
+      "link": "https://www.youtube.com/watch?v=3exxu9XnFvU"
+    },
+    {
+      "league": "NHL",
+      "title": "Place au Championnat mondial junior 2027!",
+      "videoId": "tVwXNoZdeAw",
+      "author": "NHL",
+      "pubDate": "2026-12-21T18:30:17+00:00",
+      "link": "https://www.youtube.com/watch?v=tVwXNoZdeAw"
+    },
+    {
+      "league": "NFL",
+      "title": "How The Lions Top-Ranked Pass Rush Took Down The Vikings",
+      "videoId": "sM_Wu80MpyE",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-21T18:15:12+00:00",
+      "link": "https://www.youtube.com/watch?v=sM_Wu80MpyE"
     },
     {
       "league": "NBA",
-      "title": "Steph Curry Went Off for 31 PTS &amp; 6 Threes | December 20, 2026",
-      "videoId": "Jn4GxgodRyc",
+      "title": "NBA's TOP Performances of Week 9 | 2026-27 Season",
+      "videoId": "cDtZF1xH_2o",
       "author": "NBA",
-      "pubDate": "2026-12-21T05:02:43+00:00",
-      "link": "https://www.youtube.com/watch?v=Jn4GxgodRyc"
+      "pubDate": "2026-12-21T18:00:32+00:00",
+      "link": "https://www.youtube.com/watch?v=cDtZF1xH_2o"
+    },
+    {
+      "league": "NBA",
+      "title": "These holiday handles 👀🎄 (via yuma.bball11/IG)",
+      "videoId": "9cYQlmCD7NM",
+      "author": "NBA",
+      "pubDate": "2026-12-21T17:59:22+00:00",
+      "link": "https://www.youtube.com/watch?v=9cYQlmCD7NM"
+    },
+    {
+      "league": "NBA",
+      "title": "This little Steph fan is too funny 😭",
+      "videoId": "gOcRQjwoRtU",
+      "author": "NBA",
+      "pubDate": "2026-12-21T17:59:04+00:00",
+      "link": "https://www.youtube.com/watch?v=gOcRQjwoRtU"
+    },
+    {
+      "league": "NBA",
+      "title": "He had to make sure we saw it with the celly 😂",
+      "videoId": "Pz5K_YLa1Lg",
+      "author": "NBA",
+      "pubDate": "2026-12-21T17:58:49+00:00",
+      "link": "https://www.youtube.com/watch?v=Pz5K_YLa1Lg"
+    },
+    {
+      "league": "WNBA",
+      "title": "A golden summer to remember 🥇",
+      "videoId": "lnKaNjEaTnE",
+      "author": "WNBA",
+      "pubDate": "2026-12-21T17:52:06+00:00",
+      "link": "https://www.youtube.com/watch?v=lnKaNjEaTnE"
+    },
+    {
+      "league": "NBA",
+      "title": "A new No. 1 leads the way in John Schuhmann’s Power Rankings 👀",
+      "videoId": "Ctby5LzfJBM",
+      "author": "NBA",
+      "pubDate": "2026-12-21T17:28:39+00:00",
+      "link": "https://www.youtube.com/watch?v=Ctby5LzfJBM"
+    },
+    {
+      "league": "NHL",
+      "title": "Don't Drop the Puck! NHL Stars Test Their Skills",
+      "videoId": "jlK4yAMsAA8",
+      "author": "NHL",
+      "pubDate": "2026-12-21T17:00:29+00:00",
+      "link": "https://www.youtube.com/watch?v=jlK4yAMsAA8"
+    },
+    {
+      "league": "NFL",
+      "title": "When Will the Lamar Jackson/Ravens Situation Be Resolved?",
+      "videoId": "PEPJ2YvzCgg",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-21T17:00:28+00:00",
+      "link": "https://www.youtube.com/watch?v=PEPJ2YvzCgg"
+    },
+    {
+      "league": "NBA",
+      "title": "NBA's TOP Dunks of Week 9 | 2026-27 Season",
+      "videoId": "KgXFwz9v5GI",
+      "author": "NBA",
+      "pubDate": "2026-12-21T17:00:23+00:00",
+      "link": "https://www.youtube.com/watch?v=KgXFwz9v5GI"
+    },
+    {
+      "league": "NFL",
+      "title": "Did Josh Allen vault himself back into the NFL MVP conversation by beating the Bears? 🤨 | First Take",
+      "videoId": "AP15aw61IZE",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-21T16:42:22+00:00",
+      "link": "https://www.youtube.com/watch?v=AP15aw61IZE"
+    },
+    {
+      "league": "NBA",
+      "title": "The NBA’s WILDEST Christmas Day Endings 🎄🍿 | Countdown to Tip-Off!",
+      "videoId": "Mj83zU7qykk",
+      "author": "NBA",
+      "pubDate": "2026-12-21T16:22:42+00:00",
+      "link": "https://www.youtube.com/watch?v=Mj83zU7qykk"
+    },
+    {
+      "league": "NFL",
+      "title": "NFL Week 15 Recap: Biggest Winners, Injuries &amp; MNF Preview! | Fantasy Focus",
+      "videoId": "WgUYnOA3AxY",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-21T16:15:42+00:00",
+      "link": "https://www.youtube.com/watch?v=WgUYnOA3AxY"
+    },
+    {
+      "league": "NHL",
+      "title": "When the Ref Gives You a Lift! 😂",
+      "videoId": "cTE1y_09aBs",
+      "author": "NHL",
+      "pubDate": "2026-12-21T16:00:27+00:00",
+      "link": "https://www.youtube.com/watch?v=cTE1y_09aBs"
+    },
+    {
+      "league": "SOCCER",
+      "title": "The most memorable goal for Carlos Tevez 😂 | ESPN FC",
+      "videoId": "PTbYdyFBFbg",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-21T15:43:14+00:00",
+      "link": "https://www.youtube.com/watch?v=PTbYdyFBFbg"
+    },
+    {
+      "league": "NFL",
+      "title": "Dan Orlovsky weighs in on the Cowboys' struggles 👀",
+      "videoId": "knh8Zq4FHQA",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-21T15:31:55+00:00",
+      "link": "https://www.youtube.com/watch?v=knh8Zq4FHQA"
+    },
+    {
+      "league": "NFL",
+      "title": "'They got to golden horseshoe up something!' - Rex says Payton's calls aren't by design 🤔 | Get Up",
+      "videoId": "EUc97vRuzvQ",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-21T15:02:53+00:00",
+      "link": "https://www.youtube.com/watch?v=EUc97vRuzvQ"
+    },
+    {
+      "league": "NFL",
+      "title": "🦁 THE LIONS DEFENSE DOMINATES! 🛡️ Detroit's Defense Leads the Way to Victory Over the Vikings! 🔥🏈",
+      "videoId": "mFvlJEau0kE",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-21T15:00:33+00:00",
+      "link": "https://www.youtube.com/watch?v=mFvlJEau0kE"
+    },
+    {
+      "league": "SOCCER",
+      "title": "Jules Kounde is 28 years old &amp; can’t keep up with the Barca youngsters 😂 (via Jules Kounde/Snapchat)",
+      "videoId": "-X5cFI0F8hs",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-21T15:00:19+00:00",
+      "link": "https://www.youtube.com/watch?v=-X5cFI0F8hs"
+    },
+    {
+      "league": "SOCCER",
+      "title": "Carlos Tevez’s STAR-STUDDED farewell: Lionel Messi, Rio Ferdinand and… | ESPN FC",
+      "videoId": "00bs0r8RBWI",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-21T14:55:52+00:00",
+      "link": "https://www.youtube.com/watch?v=00bs0r8RBWI"
+    },
+    {
+      "league": "NHL",
+      "title": "When Your Job Fights Back! 💀",
+      "videoId": "4TElO3oAXz0",
+      "author": "NHL",
+      "pubDate": "2026-12-21T14:30:35+00:00",
+      "link": "https://www.youtube.com/watch?v=4TElO3oAXz0"
+    },
+    {
+      "league": "SOCCER",
+      "title": "🤣🤣🤣",
+      "videoId": "GhCv9CKNgDE",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-21T14:07:40+00:00",
+      "link": "https://www.youtube.com/watch?v=GhCv9CKNgDE"
+    },
+    {
+      "league": "SOCCER",
+      "title": "Carlos Tevez's farewell video 🇦🇷",
+      "videoId": "_L6-bqfFYGk",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-21T14:07:19+00:00",
+      "link": "https://www.youtube.com/watch?v=_L6-bqfFYGk"
+    },
+    {
+      "league": "SOCCER",
+      "title": "Took Martín Palermo three tries to score on Gianluigi Buffon 😭",
+      "videoId": "uG2G-2fKj5Q",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-21T14:07:15+00:00",
+      "link": "https://www.youtube.com/watch?v=uG2G-2fKj5Q"
+    },
+    {
+      "league": "NHL",
+      "title": "The Sights and Sounds of the 2026 NHL Global Series",
+      "videoId": "SiomAYJIVLc",
+      "author": "NHL",
+      "pubDate": "2026-12-21T14:00:39+00:00",
+      "link": "https://www.youtube.com/watch?v=SiomAYJIVLc"
+    },
+    {
+      "league": "SOCCER",
+      "title": "Lionel Messi's HAT TRICK [ALL GOALS] | Highlights | ESPN FC",
+      "videoId": "x6t8781NBgk",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-21T13:43:14+00:00",
+      "link": "https://www.youtube.com/watch?v=x6t8781NBgk"
     },
     {
       "league": "NHL",
@@ -6115,14 +6229,6 @@
       "link": "https://www.youtube.com/watch?v=KstQFhge5hc"
     },
     {
-      "league": "NFL",
-      "title": "Week 15 Winners &amp; Losers: Jerry Jones Is Failing the Cowboys",
-      "videoId": "6yK3fUL27MY",
-      "author": "NFL on ESPN",
-      "pubDate": "2026-12-21T04:21:09+00:00",
-      "link": "https://www.youtube.com/watch?v=6yK3fUL27MY"
-    },
-    {
       "league": "NHL",
       "title": "Kraken vs. Avalanche | NHL Highlights | Dec 20, 2026",
       "videoId": "qsxQoIgJwts",
@@ -6131,188 +6237,12 @@
       "link": "https://www.youtube.com/watch?v=qsxQoIgJwts"
     },
     {
-      "league": "NBA",
-      "title": "Jayson Tatum (35 PTS) &amp; Paul George (30 PTS) Put on a SHOW! | December 20, 2026",
-      "videoId": "OzuKB4ZvEcQ",
-      "author": "NBA",
-      "pubDate": "2026-12-21T04:02:50+00:00",
-      "link": "https://www.youtube.com/watch?v=OzuKB4ZvEcQ"
-    },
-    {
-      "league": "NBA",
-      "title": "PISTONS at CELTICS | FULL GAME HIGHLIGHTS | December 20, 2026",
-      "videoId": "QIu0yeVk9Kg",
-      "author": "NBA",
-      "pubDate": "2026-12-21T03:58:18+00:00",
-      "link": "https://www.youtube.com/watch?v=QIu0yeVk9Kg"
-    },
-    {
-      "league": "NHL",
-      "title": "Schaefer Was RIGHT THERE in OT!",
-      "videoId": "QimCpY4m4KI",
-      "author": "NHL",
-      "pubDate": "2026-12-21T03:58:00+00:00",
-      "link": "https://www.youtube.com/watch?v=QimCpY4m4KI"
-    },
-    {
-      "league": "NHL",
-      "title": "MacKinnon Ties It with SECONDS Left in his Return!",
-      "videoId": "leUv8NnUb0I",
-      "author": "NHL",
-      "pubDate": "2026-12-21T03:50:36+00:00",
-      "link": "https://www.youtube.com/watch?v=leUv8NnUb0I"
-    },
-    {
-      "league": "NBA",
-      "title": "WARRIORS at BUCKS | FULL GAME HIGHLIGHTS | December 20, 2026",
-      "videoId": "dZDXqty6mD8",
-      "author": "NBA",
-      "pubDate": "2026-12-21T03:46:51+00:00",
-      "link": "https://www.youtube.com/watch?v=dZDXqty6mD8"
-    },
-    {
-      "league": "NBA",
-      "title": "Shai Gilgeous-Alexander Came Up Big With 34 PTS &amp; 6 AST | December 20, 2026",
-      "videoId": "ZDL88tLEVf0",
-      "author": "NBA",
-      "pubDate": "2026-12-21T03:40:37+00:00",
-      "link": "https://www.youtube.com/watch?v=ZDL88tLEVf0"
-    },
-    {
-      "league": "NHL",
-      "title": "Rangers vs. Islanders | NHL Highlights | Dec 20, 2026",
-      "videoId": "94MV7cjMp4A",
-      "author": "NHL",
-      "pubDate": "2026-12-21T03:21:50+00:00",
-      "link": "https://www.youtube.com/watch?v=94MV7cjMp4A"
-    },
-    {
-      "league": "NHL",
-      "title": "Ducks vs. Oilers | NHL Highlights | Dec 20, 2026",
-      "videoId": "gFjOssr28qk",
-      "author": "NHL",
-      "pubDate": "2026-12-21T03:15:16+00:00",
-      "link": "https://www.youtube.com/watch?v=gFjOssr28qk"
-    },
-    {
-      "league": "NHL",
-      "title": "Predators vs. Devils | NHL Highlights | Dec 20, 2026",
-      "videoId": "gMa2-VLM0-E",
-      "author": "NHL",
-      "pubDate": "2026-12-21T03:04:42+00:00",
-      "link": "https://www.youtube.com/watch?v=gMa2-VLM0-E"
-    },
-    {
-      "league": "NFL",
-      "title": "Packers-Bears on Christmas Day 👀🍿 (via KarlWinterTV/X)",
-      "videoId": "AtG124zahic",
-      "author": "NFL on ESPN",
-      "pubDate": "2026-12-21T02:53:11+00:00",
-      "link": "https://www.youtube.com/watch?v=AtG124zahic"
-    },
-    {
       "league": "SOCCER",
       "title": "😭😭",
       "videoId": "9mLkB3TZcgY",
       "author": "ESPN FC",
       "pubDate": "2026-12-21T01:32:03+00:00",
       "link": "https://www.youtube.com/watch?v=9mLkB3TZcgY"
-    },
-    {
-      "league": "NFL",
-      "title": "NFL Week 15 Reaction 🍿 Panthers &amp; Jaguars clinch divisions + Giants control NFC East | NFL Primetime",
-      "videoId": "N01MJ4bunes",
-      "author": "NFL on ESPN",
-      "pubDate": "2026-12-21T01:30:33+00:00",
-      "link": "https://www.youtube.com/watch?v=N01MJ4bunes"
-    },
-    {
-      "league": "SOCCER",
-      "title": "Adios Apache: Carlos Tevez Farewell | Full Match Highlights | ESPN FC",
-      "videoId": "CEALR9SQAHI",
-      "author": "ESPN FC",
-      "pubDate": "2026-12-21T01:29:39+00:00",
-      "link": "https://www.youtube.com/watch?v=CEALR9SQAHI"
-    },
-    {
-      "league": "SOCCER",
-      "title": "A lot of legends in there 🙌",
-      "videoId": "ZY5OOas41NA",
-      "author": "ESPN FC",
-      "pubDate": "2026-12-21T01:29:04+00:00",
-      "link": "https://www.youtube.com/watch?v=ZY5OOas41NA"
-    },
-    {
-      "league": "SOCCER",
-      "title": "Messi hat trick ⭐️",
-      "videoId": "VUH7YjWHVZc",
-      "author": "ESPN FC",
-      "pubDate": "2026-12-21T01:26:27+00:00",
-      "link": "https://www.youtube.com/watch?v=VUH7YjWHVZc"
-    },
-    {
-      "league": "SOCCER",
-      "title": "Messi doing it all 🔥",
-      "videoId": "mJ49QBDsXKY",
-      "author": "ESPN FC",
-      "pubDate": "2026-12-21T01:25:14+00:00",
-      "link": "https://www.youtube.com/watch?v=mJ49QBDsXKY"
-    },
-    {
-      "league": "SOCCER",
-      "title": "What a hit 🔥",
-      "videoId": "hV4yFKT16SQ",
-      "author": "ESPN FC",
-      "pubDate": "2026-12-21T01:24:04+00:00",
-      "link": "https://www.youtube.com/watch?v=hV4yFKT16SQ"
-    },
-    {
-      "league": "SOCCER",
-      "title": "Carlos Tevez reflects on his career in emotional farewell speech | ESPN FC",
-      "videoId": "AkM_d03VNHs",
-      "author": "ESPN FC",
-      "pubDate": "2026-12-21T01:12:22+00:00",
-      "link": "https://www.youtube.com/watch?v=AkM_d03VNHs"
-    },
-    {
-      "league": "SOCCER",
-      "title": "MESSI HAT TRICK 🔥 Carlos Tevez sets up Leo's third goal in his farewell match | ESPN FC",
-      "videoId": "IWx2egen6zI",
-      "author": "ESPN FC",
-      "pubDate": "2026-12-21T00:50:34+00:00",
-      "link": "https://www.youtube.com/watch?v=IWx2egen6zI"
-    },
-    {
-      "league": "NFL",
-      "title": "Is Joe Burrow the NFL COMP for CJ Carr?! #nfl #espn",
-      "videoId": "i-E4C6X-d2k",
-      "author": "NFL on ESPN",
-      "pubDate": "2026-12-21T00:15:35+00:00",
-      "link": "https://www.youtube.com/watch?v=i-E4C6X-d2k"
-    },
-    {
-      "league": "NFL",
-      "title": "Is CB Leonard Moore the Jets #1 DRAFT PICK?! #nfl",
-      "videoId": "ib49tLNK2_I",
-      "author": "NFL on ESPN",
-      "pubDate": "2026-12-20T22:00:05+00:00",
-      "link": "https://www.youtube.com/watch?v=ib49tLNK2_I"
-    },
-    {
-      "league": "NFL",
-      "title": "Is Mizzou's Austin Simmons Arm One of a Kind?! #nfl #espn",
-      "videoId": "luLQgP6Uk38",
-      "author": "NFL on ESPN",
-      "pubDate": "2026-12-20T20:30:12+00:00",
-      "link": "https://www.youtube.com/watch?v=luLQgP6Uk38"
-    },
-    {
-      "league": "NFL",
-      "title": "Week 15 LIVE Fantasy Football Q&amp;A | Fantasy Focus Sunday Kickoff",
-      "videoId": "d0fr4sDMGsQ",
-      "author": "NFL on ESPN",
-      "pubDate": "2026-12-20T18:05:21+00:00",
-      "link": "https://www.youtube.com/watch?v=d0fr4sDMGsQ"
     },
     {
       "league": "WNBA",
@@ -6369,14 +6299,6 @@
       "author": "WNBA",
       "pubDate": "2026-12-15T18:30:22+00:00",
       "link": "https://www.youtube.com/watch?v=eIykfNiNJe4"
-    },
-    {
-      "league": "WNBA",
-      "title": "Kiki Iriafen | 2026 WNBA Season Highlights",
-      "videoId": "h2b5G3Dm9Ac",
-      "author": "WNBA",
-      "pubDate": "2026-12-15T17:30:30+00:00",
-      "link": "https://www.youtube.com/watch?v=h2b5G3Dm9Ac"
     }
   ]
 }
