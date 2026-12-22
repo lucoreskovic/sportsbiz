@@ -1,71 +1,81 @@
 {
   "clusters": [
     {
-      "category": "labor",
-      "importance": 7,
-      "leadHeadline": "The Protect College Sports Act protects just about everyone except the athletes",
-      "leadSource": "The Guardian · 9h ago",
-      "leadUrl": "https://www.theguardian.com/sport/2026/dec/21/protect-college-sports-act-ncaa-athletes-rights-pay-transfers",
-      "summary": "Congress passed the Protect College Sports Act with Senate voting 71-27 and House 218-205, granting the NCAA sweeping antitrust protections while locking athletes out of negotiations over their own compensation and rules.",
-      "article": "The Senate voted 71-27 and the House 218-205 to pass the Protect College Sports Act, sending the bill to President Trump's desk. The legislation delivers what the NCAA has sought for years: an exemption to create several rules that limit the earning potential of college athletes.\n\nSchools can spend up to around $48.8 million a year on athletes through revenue sharing and retention money. Athletes are limited to one transfer without penalty while undergraduates, barring exceptions such as their coach leaving or their team being cut. International athletes are capped at 20% of any varsity roster starting July 1, 2029.\n\nBut the core tension remains unresolved. The act authorizes restrictions affecting athletes' compensation and mobility without giving those athletes a corresponding collective-bargaining mechanism through which to negotiate those restrictions. Athletes.org executive director Brandon Copeland said Congress is \"negotiating on their behalf\" rather than with them. The three groups that organize college athletes — the NCPA, Athletes.org, and the United College Athletes Association — all oppose the bill.",
+      "category": "contracts",
+      "importance": 8,
+      "leadHeadline": "Nike Terminates Relationship With Kevin Durant After 19 Years",
+      "leadSource": "Sportico · just now",
+      "leadUrl": "https://www.sportico.com/business/sponsorship/2026/nike-ends-relationship-kevin-durant-1234961294/",
+      "summary": "Nike terminated Kevin Durant's lifetime deal Monday after 19 years, citing his investment in Futures League, a youth circuit competing with Nike's EYBL. Durant called the move heartbreaking.",
+      "article": "Nike ended Kevin Durant's endorsement deal effective immediately on Monday, severing a nearly 20-year partnership that was supposed to last forever.\n\nDurant signed with Nike in 2007 as a rookie and became only the third player to ink a lifetime deal with the company in 2023, joining Michael Jordan and LeBron James. The termination lasted less than four years.\n\nThe company cited Durant's investment and partnership with Futures League, a youth basketball circuit competing directly with Nike's EYBL, as the reason. Nike asked Durant to withdraw from the league, and he refused, prompting Nike's action.\n\nDurant ranks third among highest-paid NBA players this season at $93.9 million, with $50 million from endorsements. He released 19 signature shoes with Nike during the partnership.\n\nDurant responded: \"I'm shocked and saddened that I found out today that Nike was terminating me for an investment in a youth basketball league\". He called the move \"heartbreaking for my family and me\".\n\nLeBron James, who also holds a lifetime deal with Nike, is an investor in Futures League, yet James is reportedly in \"active communication\" with Nike over the situation.",
       "tweets": [
         {
-          "url": "https://twitter.com/RossDellenger/status/2134540584459391349",
-          "html": "<blockquote class=\"twitter-tweet\" align=\"left\" data-dnt=\"true\" data-theme=\"dark\"><p lang=\"en\" dir=\"ltr\">The Protect College Sports Act has sailed thru the U.S. Senate, 71-27, officially PASSING the 119th Congress - a historic and landscape-altering piece of legislation that tethers the federal government to the college sports and grants the NCAA antitrust protection.</p>&mdash; Ross Dellenger (@RossDellenger) <a href=\"https://x.com/RossDellenger/status/2134540584459391349?ref_src=twsrc%5Etfw\">December 20, 2026</a></blockquote>\n\n",
-          "author_name": "Ross Dellenger",
-          "author_url": "https://x.com/RossDellenger",
-          "dateMs": 1797724800000
+          "url": "https://twitter.com/FoxNews/status/2135186058149081365",
+          "html": "<blockquote class=\"twitter-tweet\" align=\"left\" data-dnt=\"true\" data-theme=\"dark\"><p lang=\"en\" dir=\"ltr\">JUST UNDO IT: Nike abruptly terminates its lifetime partnership with NBA superstar Kevin Durant after nearly two decades together.<br><br>“He is no longer a Nike athlete, effective immediately,” the company confirms.<br><br>The Houston Rockets star signed a lifetime deal in 2023, joining an… <a href=\"https://t.co/lWWCUf8XFO\">pic.twitter.com/lWWCUf8XFO</a></p>&mdash; Fox News (@FoxNews) <a href=\"https://x.com/FoxNews/status/2135186058149081365?ref_src=twsrc%5Etfw\">December 22, 2026</a></blockquote>\n\n",
+          "author_name": "Fox News",
+          "author_url": "https://x.com/FoxNews",
+          "dateMs": 1797897600000
         }
       ]
     },
     {
-      "category": "media",
-      "importance": 6,
-      "leadHeadline": "Here's How EA Will Handle MLS' New Calendar in FC CareerMode",
-      "leadSource": "Sportico · 1h ago",
-      "leadUrl": "https://www.sportico.com/business/tech/2026/mls-calendar-ea-sports-fc-career-mode-1234961259/",
-      "summary": "EA Sports faces a development challenge as MLS shifts from calendar-year to wraparound format; the new schedule structure won't appear in FC 25 at launch.",
-      "article": "MLS is weeks away from implementing a structural overhaul that the sport hasn't undertaken in its 30-year history: shifting from a traditional calendar-year format to a wraparound schedule that aligns with global soccer's rhythms. The change affects everything from competition windows to international break timing.\n\nEA Sports' FC CareerMode won't have it. Sportico reported that the new competition calendar won't be reflected in the game at launch, forcing players who want an authentic MLS experience to wait for a patch or update. The delay reflects the complexity of rebuilding the backend infrastructure for a league-wide scheduling system mid-season while game code is finalized.\n\nThis isn't a cosmetic issue. For career-mode players, the schedule determines narrative flow, rest cycles, and injury patterns. A wraparound format fundamentally changes how players rotate through the season and how fatigue accumulates. The gap between the real league and the virtual one will be noticeable for anyone tracking actual MLS dynamics.\n\nEA has historically struggled to keep live-service sports games synchronized with real-world rule changes (relegation formats, playoff structures, etc.). The MLS calendar shift is a larger-scale version of that perpetual problem. The company will likely patch it in, but the initial launch gap underscores how difficult it is to maintain authenticity when sports evolve faster than game updates roll out.",
+      "category": "leagues",
+      "importance": 7,
+      "leadHeadline": "Alysson's double punishes Chelsea before red-card chaos engulfs Aston Villa",
+      "leadSource": "The Guardian · 6h ago",
+      "leadUrl": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
+      "summary": "Aston Villa defeated Chelsea 2-0 behind Alysson's brace while navigating a red-card incident that was later overturned, claiming their fourth consecutive win under Unai Emery. The victory extends Villa's strong run despite the disciplinary chaos.",
+      "article": "Aston Villa rolled past Chelsea 2-0 on Monday, with Alysson scoring twice to secure the Villans' fourth straight win under Unai Emery. The clinical performance showcased Villa's ability to execute in the final third, even as the match descended into red-card controversy in the second half.\n\nJoão Gomes was shown red early in the second half, but the card was later overturned on review, leaving Villa to finish with 11 men despite the initial sending-off. BBC Sport reported that one red card was overturned while another stood, raising questions about the consistency of the officiating.\n\nEmery's side has built momentum this season and continues to press as genuine contenders in the Premier League race. The victory at Stamford Bridge demonstrates their capacity to win away from home against traditional top-six opposition. Chelsea, meanwhile, dropped points at home and faces pressure to regain form heading into the holiday fixture list. The win moves Aston Villa into contention for a top-four finish and validates Emery's tactical approach under pressure.",
       "tweets": []
     },
     {
-      "category": "contracts",
-      "importance": 5,
-      "leadHeadline": "Tiger and Rory's TMRW Sports Valued at $1.2B in Series B Round",
-      "leadSource": "Sportico · 9h ago",
-      "leadUrl": "https://www.sportico.com/business/finance/2026/tmrw-sports-tiger-woods-rory-mcilroy-series-b-valuation-1234961229/",
-      "summary": "TMRW Sports, the Tiger Woods and Rory McIlroy-backed venture, closed a Series B at $1.2 billion valuation, more than double its Series A valuation of $500 million in 2024.",
-      "article": "TMRW Sports, the technology-driven sports venture backed by Tiger Woods and Rory McIlroy, closed a Series B funding round that valued the company at $1.2 billion. The valuation more than doubled the nearly $500 million Series A valuation from 2024, though the size of the Series B investment itself was not disclosed.\n\nTMRW is best known for TGL, its tech-focused team golf league that launched in January 2024 and operates outside the PGA Tour structure. The company has also invested in other sports properties and digital platforms aimed at younger audiences. The Series B round demonstrates continued investor confidence in the Woods-McIlroy model at a time when traditional golf media rights and sponsorship are under pressure from declining broadcast viewership.\n\nThe valuation jump reflects the venture's ability to execute on its core TGL product and expand into adjacent sports media opportunities. However, TGL itself has faced scrutiny over live viewership numbers and integration with established professional golf. The $1.2 billion valuation suggests backers see TGL as a proof-of-concept for a broader portfolio of digital sports content and team-based competition formats.\n\nThis follows Tiger and Rory's earlier moves to invest in and shape professional golf outside the traditional tour structure, positioning themselves not just as players but as media entrepreneurs. The Series B capital will likely fund content production, technology infrastructure, and potential acquisitions or new league ventures.",
+      "category": "labor",
+      "importance": 6,
+      "leadHeadline": "NBA Won't Issue Report in Bucks Cap Circumvention Case",
+      "leadSource": "Front Office Sports · 8h ago",
+      "leadUrl": "https://frontofficesports.com/article/nba-wont-issue-report-milwaukee-bucks-cap-circumvention-gary-trent-jr/",
+      "summary": "The NBA declined to publish a formal report on the Milwaukee Bucks' Gary Trent Jr. contract scandal, a decision that contrasts with its handling of the Los Angeles Clippers punishment in September. The Bucks have already lost draft picks, money, and cap flexibility over the matter.",
+      "article": "The NBA will not issue a public report on its investigation into the Milwaukee Bucks' Gary Trent Jr. contract scandal, Front Office Sports reported, marking a departure from the league's transparency standard. When the Los Angeles Clippers were penalized in September for financial violations, the NBA released a detailed report justifying the punishment.\n\nThe Bucks have already absorbed significant penalties: lost draft picks, reduced cap flexibility, and financial penalties. The absence of a formal published report raises questions about whether the league intends to close the case quietly or is still weighing further action.\n\nDeadspin reported that the scandal could set Milwaukee back for years, as the loss of draft capital and cap room severely constrains the franchise's ability to improve through traditional avenues. The Bucks entered the season as championship contenders alongside Boston and Denver, but the cap restrictions may force them into a narrower path to compete.\n\nThe contrast with the Clippers precedent suggests either that the Bucks case is considered resolved and not requiring public justification, or that the league is handling it with less formality than its previous high-profile violation. Either way, the lack of transparency makes it harder for teams and the public to understand the precise violations and precedent for future cap-circumvention cases.",
+      "tweets": []
+    },
+    {
+      "category": "media",
+      "importance": 6,
+      "leadHeadline": "LeBron Staying With Nike After Durant Breakup Over New League",
+      "leadSource": "Front Office Sports · 4h ago",
+      "leadUrl": "https://frontofficesports.com/article/lebron-staying-with-nike-after-durant-breakup-over-new-league/",
+      "summary": "LeBron James retained his Nike deal while Kevin Durant lost his endorsement partnership, as the two superstars' involvement in a co-founded youth basketball league drove a wedge between Nike and Durant. The move reflects Nike's strategic choice to preserve James's relationship despite his ties to the same project.",
+      "article": "LeBron James has held onto his Nike deal while Kevin Durant lost his endorsement partnership, a stark divergence rooted in the two superstars' involvement with a youth basketball tournament tied to a new league they co-founded together.\n\nNike terminated Durant's nearly 20-year relationship effective immediately, citing the basketball venture as a point of divergence. The company's decision to retain James despite his stake in the same project underscores a strategic calculation: James is older, deeper in his contract portfolio, and perhaps viewed as less likely to shift focus away from the NBA. Durant, 38 and still an active scoring threat, may have been seen as more directly competing with Nike's basketball interests or more likely to prioritize the new venture.\n\nThe split is unusual because both players share ownership of the youth league, yet only Durant was terminated. It suggests Nike's concern centers on how Durant might leverage his platform and marketing power to promote the alternative basketball ecosystem, or that the company views James's involvement as passive or secondary compared to Durant's.\n\nFor Nike, the decision protects its core NBA footwear business from a player-owned rival league. For Durant, it means losing a steady endorsement revenue stream and the brand identity he's carried for two decades. The move raises questions about whether James will face similar pressure if the youth league grows or if Nike simply concluded that retaining basketball's global icon was worth the risk.",
       "tweets": []
     },
     {
       "category": "leagues",
       "importance": 5,
-      "leadHeadline": "NBA Won't Issue Report in Bucks Cap Circumvention Case",
-      "leadSource": "Front Office Sports · 2h ago",
-      "leadUrl": "https://frontofficesports.com/article/nba-wont-issue-report-milwaukee-bucks-cap-circumvention-gary-trent-jr/",
-      "summary": "The NBA will not release a public report documenting its punishment of the Milwaukee Bucks for salary-cap circumvention, breaking from precedent set in the Clippers case.",
-      "article": "The NBA announced it will not issue a public report detailing the Milwaukee Bucks' salary-cap circumvention violations and the resulting penalties, marking a departure from how the league handled a similar case against the Los Angeles Clippers in September.\n\nWhen the Clippers were sanctioned for financial violations, the NBA released a detailed findings document. The Bucks case will not receive the same transparency treatment, though the league has already issued fines and draft-pick forfeitures. Front Office Sports reported the asymmetry raises questions about the league's standard for disclosure in cap-related enforcement.\n\nThe Bucks' violation centered on the structure of Trent Jr.'s contract and how it was classified for cap purposes. The lack of a public report means the specifics of the league's reasoning and the full scope of remedies remain undisclosed to teams, media, and the public.\n\nThis creates a precedent problem. If the NBA applies different disclosure standards depending on franchise or violation severity, it weakens the credibility of the salary cap as a system of fixed rules. Teams and their lawyers use prior enforcement decisions to calibrate their own cap strategies. Opacity in one high-profile case makes that calculus harder for everyone else.\n\nThe decision also comes amid broader tensions around cap enforcement and the league's willingness to police circumvention schemes. The lack of a report suggests either the league wants to avoid setting explicit standards that future violators could challenge, or it's confident enough in the punishment to let the case close quietly.",
+      "leadHeadline": "Roberto Martínez has a chance to write the USMNT's next chapter and rewrite his own legacy",
+      "leadSource": "The Guardian · 10h ago",
+      "leadUrl": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-coach-legacy-analysis",
+      "summary": "Roberto Martínez, the Spanish coach, was appointed to lead the US Men's National Team, bringing World Cup experience and two prior group-stage advances. His task differs from his previous roles with Belgium and Portugal, offering both opportunity and risk to his coaching legacy.",
+      "article": "Roberto Martínez brings World Cup pedigree to the United States Men's National Team. The Spanish coach advanced past the group stage twice in his previous international roles with Belgium and Portugal, positions that offer a credible track record for a USMNT program seeking to elevate its performance.\n\nThe Guardian's Jeff Rueter examined Martínez's appointment as a chance to reshape both the American team's trajectory and his own legacy. His previous positions with Belgian and Portuguese national teams gave him experience managing star-heavy rosters and navigating tournament pressure. The USMNT task, however, differs structurally: the American program operates within a different federation bureaucracy, faces higher domestic expectations, and must balance development of an emerging talent pool with immediate competitive demands.\n\nMartínez's hiring comes with hand-wringing about ambition within US Soccer circles, but his resume addresses key boxes: World Cup participation, group-stage exits transformed into knockout runs, and international tournament experience. He inherits a team that reached the CONCACAF Gold Cup final and aims to perform credibly at the next World Cup cycle.\n\nFor Martínez, the USMNT represents a high-profile opportunity to rehabilitate his image after his tenure with Belgium underwhelmed relative to talent available. Success in the US could cement his status as a elite international coach; failure would add another underperformance to his record. The appointment carries mutual upside and risk.",
+      "tweets": []
+    },
+    {
+      "category": "leagues",
+      "importance": 5,
+      "leadHeadline": "Man City appeal hearing concludes with outcome expected in January",
+      "leadSource": "BBC Sport · 6h ago",
+      "leadUrl": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "Manchester City's appeal hearing against Premier League financial violations concluded on Monday, with a ruling expected by the end of January 2027. The outcome will determine penalties for alleged breaches of financial rules across multiple seasons.",
+      "article": "Manchester City's appeal hearing against an independent commission's verdict of financial rule breaches wrapped up Monday, with the Premier League expected to deliver a ruling by the end of January 2027. The extended timeline signals the complexity of the case and the volume of evidence under review.\n\nCity has contested the original commission's finding that they breached Premier League financial rules, allegedly across multiple seasons. The club argues that its accounting practices and transaction structures complied with league regulations at the time they occurred, and that any apparent violations stem from interpretation differences rather than deliberate circumvention.\n\nThe hearing's conclusion opens a waiting period of roughly six weeks for a decision. If City loses the appeal, the club faces potential points deductions, fines, or other sanctions that could affect its title challenge and long-term competitive standing. If the appeal succeeds, the violations are expunged and City's reputation is partially rehabilitated, though questions about precedent and league enforcement standards would linger.\n\nThe case has become a focal point for Premier League governance and the broader question of how heavily financial rules will be enforced among Europe's richest clubs. The January deadline marks one of the most consequential Premier League decisions in recent years.",
       "tweets": []
     },
     {
       "category": "leagues",
       "importance": 4,
-      "leadHeadline": "Man City appeal hearing concludes with outcome expected in January",
-      "leadSource": "BBC Sport · 1h ago",
-      "leadUrl": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&amp;at_campaign=rss",
-      "summary": "Manchester City's appeal hearing against an independent commission's verdict on Premier League financial-rule breaches concluded, with the final decision expected by end of January.",
-      "article": "Manchester City's appeal hearing concluded this week in what has become the longest and most consequential financial-rules dispute in modern Premier League history. The club challenged an independent commission's finding that it breached financial regulations, and the outcome is now expected by the end of January.\n\nThe hearing itself was described as marathon-length, with both sides presenting arguments over multiple days. City has denied all 115 charges of financial-rule violations spanning a decade. The independent commission previously ruled against City on a subset of counts, though the exact nature and severity of those findings have not been disclosed.\n\nThe appeal process is opaque by design. The Premier League does not release transcripts or detailed reasoning from these hearings, so the public knows little about the specific evidence, the commission's logic, or City's counterarguments. What is clear is that a January ruling will come after months of legal proceedings and expert testimony.\n\nThe stakes are enormous. If City loses its appeal and faces a substantial point deduction, it would reshape the Premier League title race and relegation battle. Points deductions of 9, 10, or more points have been applied in previous violations, though City's case involves different circumstances. A fine or conditional compliance order would be less disruptive but still costly.\n\nThe delay itself is notable. Appeals can drag on when complex financial analysis and league regulations require careful adjudication. A January finish means City will have competed through the winter transfer window and half the season without knowing its punishment, adding uncertainty to recruitment and tactical planning.",
-      "tweets": []
-    },
-    {
-      "category": "media",
-      "importance": 3,
-      "leadHeadline": "How NBA Expansion Could Become a Salary-Cap Escape Hatch",
-      "leadSource": "Deadspin · 3h ago",
-      "leadUrl": "https://deadspin.com/how-nba-expansion-could-become-a-salary-cap-escape-hatch/",
-      "summary": "Adam Silver's expansion plans could offer existing NBA franchises an unconventional solution to salary-cap constraints by allowing them to send players to new teams.",
-      "article": "NBA Commissioner Adam Silver has floated expansion as part of the league's growth strategy, but Deadspin identified an unintended consequence: expansion could function as a salary-cap workaround for existing franchises.\n\nHere's the mechanism. When a league expands, new teams can be stocked through a dispersal draft or direct allocation. If existing teams are allowed to contribute players to the expansion pool, they can effectively move salary off their books without triggering cap penalties. A veteran on a long-term contract could be \"allocated\" to a new franchise, freeing up cap space for the contributing team.\n\nThis isn't new. The NHL used a similar dynamic when it expanded to Vegas in 2017, though with strict limits on the number of players any single team could expose. The NBA would face the same tension: expansion teams need competitive players to be viable, but existing franchises will lobby for the ability to dump expensive contracts onto new ownership.\n\nThe league's current collective bargaining agreement doesn't explicitly address this scenario, leaving room for creative interpretation. If Silver pushes expansion in the next few years, he'll have to decide whether to close this loophole preemptively or allow it as an incentive for owners to approve new franchises.\n\nFor now, it remains a hypothetical. But as teams bump against the second apron and struggle with tax penalties, the incentive to find escape valves grows. Expansion might not be primarily about growth anymore; it could become a de facto cap reset button for established franchises.",
+      "leadHeadline": "Maple Leafs season hits new low with Nylander benching",
+      "leadSource": "Sportsnet · 3h ago",
+      "leadUrl": "",
+      "summary": "The Toronto Maple Leafs benched William Nylander during their final home game before Christmas, a disciplinary move that signals internal tension and desperation as the season spirals. The benching represents a new low in team morale heading into the holiday stretch.",
+      "article": "The Toronto Maple Leafs benched William Nylander during their final home game before the holiday break, a stark disciplinary measure that exposed internal frustration and desperation within the organization. Sportsnet reported that the benching brought a new level of tension to Scotiabank Arena as the Leafs continue to struggle.\n\nNylander, a core member of the Leafs' top-six forward group, is a 60-70 point scorer whose benching suggests either a behavioral issue, a tactical punishment, or a signal from head coach Craig Berube that individual accountability is tightening. The move carries symbolic weight: benching a star-level contributor typically signals that organizational standards have shifted or that the player has violated team protocols.\n\nThe timing, just before the Christmas break, adds another layer of drama to a season that has underperformed expectations. The Leafs entered 2024-25 as Stanley Cup contenders but have faced injury, inconsistency, and lineup shuffles that have kept them from establishing sustained excellence.\n\nFor Nylander, the benching may be a wake-up call or a temporary disciplinary measure. For the Leafs organization, it reflects how close the team is to desperate measures as the season enters its final two-thirds with questions about whether the core group can deliver.",
       "tweets": []
     }
   ],
@@ -2389,110 +2399,73 @@
     ],
     "source": "espn"
   },
-  "deals": [
-    {
-      "type": "acquisition",
-      "parties": "TMRW Sports (Series B investors) ⇄ TMRW Sports",
-      "value_usd": null,
-      "term_years": null,
-      "league": "OTHER",
-      "headline": "TMRW Sports Series B round closes at $1.2B valuation",
-      "storyIndex": 10,
-      "blurb": "Tiger Woods and Rory McIlroy's venture valued at $1.2B in Series B, more than double its $500M Series A valuation from 2024.",
-      "capturedAt": "2026-12-21T22:19:01.746Z"
-    }
-  ],
+  "deals": [],
   "ratings": [],
   "ticket_prices": [],
   "sidebar": [
     {
-      "headline": "Lakers Austin Reaves does something for first time in NBA career",
+      "headline": "JJ Redick on Luka Doncic: He's got such a great heart",
       "source": "NY Post Sports · just now",
-      "article": "Austin Reaves led the Lakers to a perfect week, marking a career milestone in his fourth season with the franchise. The specifics of what Reaves accomplished for the first time were not detailed in the initial report, but the achievement came during a stretch in which Los Angeles posted consecutive wins and improved its playoff positioning. Reaves has been a consistent defensive contributor and secondary scorer for the Lakers this season. His breakout games often coincide with improved team performance, and the perfect week suggests the entire roster was functioning at a higher level. The timing is significant as the Lakers navigate the middle of the season and jockey for seeding in a competitive Western Conference."
+      "article": "JJ Redick praised Luka Doncic's character off the court while acknowledging the Mavericks star's ruthless approach to opponents on the floor. Redick, now with the Lakers, observed that Doncic's on-court demeanor contrasts sharply with his off-court personality. The Mavericks guard signed memorabilia before a game in San Antonio on November 27, illustrating the gap between his competitive fire during play and his personable interactions with fans. Doncic's dual nature—heartless scorcher in games, generous human off the court—defines his emerging superstardom in the league."
     },
     {
-      "headline": "Maple Leafs William Nylander benched for third period vs. Capitals",
-      "source": "Sportsnet · just now",
-      "article": "Toronto Maple Leafs head coach Jim Hiller benched star winger William Nylander for the entire third period during a 3-0 loss to the Washington Capitals, an unprecedented disciplinary move for the 30-year-old veteran. The benching marked a new low in Nylander's tenure with the Leafs and drew sharp reaction from the Hockey Central panel. The decision signals a significant breach between Hiller and one of his most talented players. Nylander has been a mainstay of the Leafs' top six for years, and third-period scratching typically reserves for depth players or injury issues, not established stars. The loss dropped Toronto in the standings and intensified scrutiny on Hiller's leadership and team chemistry."
-    },
-    {
-      "headline": "Alarming Yaxel Lendeborg stat pours cold water on Warriors breakout",
+      "headline": "Nets not slowed by load management in upset win over Blazers",
       "source": "NY Post Sports · just now",
-      "article": "Yaxel Lendeborg's rookie season has followed an uneven trajectory after early Rookie of the Year buzz faded amid inconsistency and growing pains. The Warriors guard has struggled to maintain the form that made him an early-season candidate, and new statistical evidence suggests he may be helping the team more in limited minutes than when inserted into heavy rotation. The underlying numbers indicate a potential fit issue or confidence problem. Lendeborg was drafted with high expectations and started the season strong, but regression is common for young players adjusting to NBA pace and defensive intensity. The Warriors must decide whether to increase his opportunities for development or scale back usage while he refines his game."
+      "article": "The Brooklyn Nets, operating with a reduced roster due to load management, delivered an upset victory over the Portland Trail Blazers behind contributions from reserve-level contributors. The unexpected opportunities for Brooklyn's second unit inspired an A-plus effort that caught the Blazers off guard. The Nets' ability to execute and compete without their full complement of starters demonstrates depth and resilience, even as the team manages long-term player health."
     },
     {
-      "headline": "Is Kentucky Back? Wildcats' December Turnaround Says Yes",
-      "source": "Deadspin · 6h ago",
-      "article": "After a rocky start to the college basketball season, Mark Pope's Kentucky Wildcats appeared headed toward a crisis, with the coach's job security under intense scrutiny. But a December turnaround has shifted the narrative entirely. The Wildcats have won consistently over the past few weeks, restoring confidence in Pope's program and quieting early-season doubters. Kentucky's resurgence suggests the early struggles were growing pains rather than structural failure. The roster appears to be gelling defensively, and the offense has become more efficient in transition. Pope's ability to stabilize and rally the team through a rough patch demonstrates why blue-blood programs trust veteran coaches through early adversity. The question now is whether December improvement holds through SEC play."
+      "headline": "How NBA Expansion Could Become a Salary-Cap Escape Hatch",
+      "source": "Deadspin · 9h ago",
+      "article": "NBA Commissioner Adam Silver's expansion plans could offer a creative solution to the league's salary-cap squeeze, allowing new franchises to absorb players while helping existing clubs relieve cap pressure. Deadspin explored how expansion has historically redistributed talent and financial obligation, and whether Silver's proposal could serve as a pressure valve for teams struggling against the hard cap. The mechanism would shift cost and control to incoming franchises, potentially reshaping competitive balance across the league."
     },
     {
-      "headline": "Self, 17, wins thriller to reach round three",
-      "source": "BBC Sport · 1h ago",
-      "article": "Archie Self, a 17-year-old darts player, defeated Joe Hunt in a tightly contested match to advance to the third round of the PDC World Championship. The youngster's progression through the early rounds of darts' marquee event signals emerging talent in a sport where youth development has traditionally lagged. Self's ability to navigate the pressure and precision required in matchplay at a major tournament suggests he has the temperament for elite competition. His victory puts him among the remaining contenders chasing the world title. The PDC World Championship is one of darts' most demanding stages, and reaching round three as a teenager positions Self as a prospect to monitor throughout the tournament."
+      "headline": "Top U.S. Junior Hockey League Backs Foreign-Athlete Cap in College Sports Bill",
+      "source": "Front Office Sports · 6h ago",
+      "article": "The USHL commissioner told Front Office Sports the league 'stridently' supports college hockey provisions in the Protect College Sports Act, particularly foreign-athlete caps. The position reflects junior hockey's interests in preserving a feeder system into college programs and protecting American player pathways. USHL support signals that junior circuits view the bill as aligned with their recruitment and development model."
     },
     {
-      "headline": "USHL Commissioner Backs Foreign-Athlete Cap in College Sports Bill",
-      "source": "Front Office Sports · 1h ago",
-      "article": "The United States Hockey League commissioner told Front Office Sports the league \"stridently\" supports provisions in the new college sports bill that cap foreign athletes in amateur competition. The USHL's backing adds weight to a contentious debate over how the NCAA should regulate international talent in college programs. The foreign-athlete cap is designed to protect recruitment pipelines for American junior hockey and preserve opportunities for domestic players. Critics argue caps on foreign athletes could limit the competitive quality and international diversity of college programs. The USHL's strong endorsement reflects how junior leagues view college hockey as both a talent source and a competitor for player development. The cap's inclusion in the legislation that awaits Trump's signature suggests it will become part of the NCAA framework going forward."
+      "headline": "Monday Musings: The New Old-Fashioned Way",
+      "source": "Sports Media Watch · 9h ago",
+      "article": "Sports Media Watch examined anxiety around changing traditions in sports and whether efforts to preserve older ways represent a losing battle. The column reflected on how broadcast formats, game schedules, and fan engagement have shifted dramatically in recent years, forcing sports leagues and media to adapt or face irrelevance. The piece raised questions about which traditions hold genuine value and which are merely nostalgic."
+    },
+    {
+      "headline": "Monday Night Hockey on Sportsnet: Canucks vs. Mammoth",
+      "source": "Sportsnet · 2h ago",
+      "article": "Sportsnet's Monday Night Hockey broadcast featured a matchup between the Vancouver Canucks and an opponent. The game continued the network's weekly fixture of primetime hockey coverage, drawing Canadian audiences and casual fans into the holiday stretch of the NHL season."
     }
   ],
   "poll": {
-    "question": "Will Manchester City's Premier League appeal result in a points deduction?",
+    "question": "Will Manchester City's Premier League appeal hearing result in a full exoneration or some level of penalty?",
     "options": [
-      "Yes, 10+ point deduction",
-      "Yes, but fewer than 10 points",
-      "No deduction, fine or probation only",
-      "Appeal upheld, no penalties"
+      "Full exoneration; all charges overturned",
+      "Partial success; some charges upheld, reduced penalties",
+      "Appeal denied; original verdict stands",
+      "New settlement deal before ruling issued"
     ]
   },
   "predictions": [
     {
-      "statement": "President Trump signs the Protect College Sports Act into law within 30 days.",
+      "statement": "Kevin Durant's next signature sneaker deal will come from a non-Nike brand within 12 months.",
       "probability": 72,
-      "rationale": "The bill survived a dramatic legislative process and aligns with Trump's stated support for NCAA autonomy and state-level sports governance. No clear reason for a veto has emerged."
+      "rationale": "Durant remains a bankable star at 38 with global recognition. Adidas, Puma, or a newer brand will aggressively court him to gain foothold in basketball. The Nike split leaves the market open and Durant motivated to maximize value."
     },
     {
-      "statement": "EA Sports patches FC CareerMode with the new MLS wraparound schedule by March 2025.",
-      "probability": 68,
-      "rationale": "Live-service sports games typically address structural competition changes within a season or two. MLS's visibility and EA's resources suggest a mid-cycle update is likely before next season begins."
+      "statement": "Manchester City receives a points deduction of 10 or more from the Premier League ruling in January.",
+      "probability": 58,
+      "rationale": "The extended appeal timeline and multiple alleged violations suggest the original commission found serious breaches. A partial appeal success is likely, but the Premier League typically imposes meaningful penalties to deter future violations. Points deductions are the most visible enforcement tool."
     },
     {
-      "statement": "Manchester City loses its Premier League appeal and receives at least a 9-point deduction.",
-      "probability": 45,
-      "rationale": "The independent commission already ruled against City on some counts, suggesting the evidence met a high bar. Appeals in sports often sustain prior findings, but City's resources and legal team create uncertainty."
+      "statement": "Roberto Martínez's USMNT advances past the group stage in the next World Cup.",
+      "probability": 65,
+      "rationale": "Martínez has done it twice before with weaker squads. The USMNT has young talent and home-field advantage within CONCACAF. His World Cup experience is genuine, though American team performance remains volatile and expectations are mixed."
     },
     {
-      "statement": "TMRW Sports launches a second major sport property or franchise within 18 months using Series B capital.",
-      "probability": 55,
-      "rationale": "TGL is established and generating data, so capital allocation toward expansion is logical. But execution risk in sports ventures remains high, and Woods-McIlroy may consolidate TGL instead of diversifying."
+      "statement": "The Toronto Maple Leafs miss the Stanley Cup Playoffs entirely this season.",
+      "probability": 28,
+      "rationale": "The Leafs remain a top-six caliber team in the Eastern Conference with star power (Matthews, Marner, Nylander). The Nylander benching signals frustration, not imminent collapse. They will likely recover, though a first-round exit is more probable than missing playoffs entirely."
     }
   ],
-  "injuries": [
-    {
-      "player": "Cole Palmer",
-      "team": "Chelsea",
-      "league": "SOCCER",
-      "position": "",
-      "status": "QUESTIONABLE",
-      "injury": "Cold/minor illness",
-      "timeline": "Likely available for second half vs Aston Villa",
-      "source": "The Guardian",
-      "impact": "Palmer missed training earlier in the week but was expected to be fit for the Premier League match, available as a potential second-half substitute.",
-      "storyIndex": 3
-    },
-    {
-      "player": "João Pedro",
-      "team": "Chelsea",
-      "league": "SOCCER",
-      "position": "",
-      "status": "QUESTIONABLE",
-      "injury": "Match fitness concern",
-      "timeline": "Expected to feature gradually",
-      "source": "The Guardian",
-      "impact": "Manager Xabi Alonso indicated Pedro's match fitness remains a question despite availability, suggesting limited minutes or gradual reintegration into the XI.",
-      "storyIndex": 3
-    }
-  ],
+  "injuries": [],
   "picks": [
     {
       "type": "moneyline",
@@ -5926,22 +5899,14 @@
       "_pendingGrade": true
     }
   ],
-  "updatedAt": "2025-04-23T22:45:00Z",
+  "updatedAt": "2026-04-23T18:45:00Z",
   "highlights": [
     {
-      "league": "NBA",
-      "title": "Greatness is measured under the brightest lights 🟣 🟡",
-      "videoId": "oX5rT_5wmRk",
-      "thumbnail": "https://img.youtube.com/vi/oX5rT_5wmRk/mqdefault.jpg",
-      "timeAgo": "2h ago",
-      "isFallback": false
-    },
-    {
       "league": "NFL",
-      "title": "'Joe Brady outcoached Ben Johnson' - Dan O 😳 + Expectations for Will Howard and Steelers | NFL Live",
-      "videoId": "MhB2HsMDc7I",
-      "thumbnail": "https://img.youtube.com/vi/MhB2HsMDc7I/mqdefault.jpg",
-      "timeAgo": "Just now",
+      "title": "Was Tony Gonzalez in a boy band with Peyton Manning? 😂 | ManningCast",
+      "videoId": "JxN8M2w5yaA",
+      "thumbnail": "https://img.youtube.com/vi/JxN8M2w5yaA/mqdefault.jpg",
+      "timeAgo": "1h ago",
       "isFallback": false
     },
     {
@@ -5954,349 +5919,53 @@
     },
     {
       "league": "NHL",
-      "title": "Capitals vs. Maple Leafs | NHL Highlights | Dec 21, 2026",
-      "videoId": "9qw1vOZ_TFI",
-      "thumbnail": "https://img.youtube.com/vi/9qw1vOZ_TFI/mqdefault.jpg",
+      "title": "Blues vs. Panthers | NHL Highlights | Dec 21, 2026",
+      "videoId": "FZuuFkyzDjI",
+      "thumbnail": "https://img.youtube.com/vi/FZuuFkyzDjI/mqdefault.jpg",
       "timeAgo": "Just now",
       "isFallback": false
     },
     {
-      "league": "WNBA",
-      "title": "A golden summer to remember 🥇",
-      "videoId": "lnKaNjEaTnE",
-      "thumbnail": "https://img.youtube.com/vi/lnKaNjEaTnE/mqdefault.jpg",
-      "timeAgo": "4h ago",
-      "isFallback": false
-    },
-    {
       "league": "SOCCER",
-      "title": "Messi and Tevez’s chat before his farewell match 🇦🇷💙 (via adiosapacheoficial/IG_)",
-      "videoId": "4qEDqa5rHXo",
-      "thumbnail": "https://img.youtube.com/vi/4qEDqa5rHXo/mqdefault.jpg",
-      "timeAgo": "1h ago",
+      "title": "Endrick wants to leave Real Madrid 😳 What's next for his future⁉️ | ESPN FC",
+      "videoId": "JKXJEbAxj9w",
+      "thumbnail": "https://img.youtube.com/vi/JKXJEbAxj9w/mqdefault.jpg",
+      "timeAgo": "4d ago",
       "isFallback": false
     }
   ],
   "reels": [
     {
-      "league": "NFL",
-      "title": "'Joe Brady outcoached Ben Johnson' - Dan O 😳 + Expectations for Will Howard and Steelers | NFL Live",
-      "videoId": "MhB2HsMDc7I",
-      "author": "NFL on ESPN",
-      "pubDate": "2026-12-21T22:11:30+00:00",
-      "link": "https://www.youtube.com/watch?v=MhB2HsMDc7I"
-    },
-    {
       "league": "NHL",
-      "title": "Capitals vs. Maple Leafs | NHL Highlights | Dec 21, 2026",
-      "videoId": "9qw1vOZ_TFI",
+      "title": "Blues vs. Panthers | NHL Highlights | Dec 21, 2026",
+      "videoId": "FZuuFkyzDjI",
       "author": "NHL",
-      "pubDate": "2026-12-21T21:52:10+00:00",
-      "link": "https://www.youtube.com/watch?v=9qw1vOZ_TFI"
+      "pubDate": "2026-12-22 03:13:44",
+      "link": "https://www.youtube.com/watch?v=FZuuFkyzDjI"
     },
     {
       "league": "NFL",
-      "title": "Bryce Young, Panthers make LOUD STATEMENT + Lions’ defensive dominance | Move the Sticks",
-      "videoId": "IMYaJCjNYWI",
+      "title": "Was Tony Gonzalez in a boy band with Peyton Manning? 😂 | ManningCast",
+      "videoId": "JxN8M2w5yaA",
       "author": "NFL on ESPN",
-      "pubDate": "2026-12-21T21:41:54+00:00",
-      "link": "https://www.youtube.com/watch?v=IMYaJCjNYWI"
+      "pubDate": "2026-12-22 02:54:51",
+      "link": "https://www.youtube.com/watch?v=JxN8M2w5yaA"
     },
     {
       "league": "SOCCER",
-      "title": "Messi and Tevez’s chat before his farewell match 🇦🇷💙 (via adiosapacheoficial/IG_)",
-      "videoId": "4qEDqa5rHXo",
+      "title": "Endrick wants to leave Real Madrid 😳 What's next for his future⁉️ | ESPN FC",
+      "videoId": "JKXJEbAxj9w",
       "author": "ESPN FC",
-      "pubDate": "2026-12-21T21:33:17+00:00",
-      "link": "https://www.youtube.com/watch?v=4qEDqa5rHXo"
+      "pubDate": "2026-12-18 00:25:32",
+      "link": "https://www.youtube.com/watch?v=JKXJEbAxj9w"
     },
     {
-      "league": "SOCCER",
-      "title": "Messi and Tevez couldn't stop smiling on the ref cam 😂❤️",
-      "videoId": "cE6WajC_lJU",
-      "author": "ESPN FC",
-      "pubDate": "2026-12-21T21:30:20+00:00",
-      "link": "https://www.youtube.com/watch?v=cE6WajC_lJU"
-    },
-    {
-      "league": "NFL",
-      "title": "Which win was more impressive: Broncos' comeback in Vegas or Panthers beating Bengals? 🤔 | NFL Live",
-      "videoId": "urUrUiHvx-U",
-      "author": "NFL on ESPN",
-      "pubDate": "2026-12-21T21:04:16+00:00",
-      "link": "https://www.youtube.com/watch?v=urUrUiHvx-U"
-    },
-    {
-      "league": "NFL",
-      "title": "'Arguably the most resilient team in the NFL' - Dan O on the Lions' win vs. Vikings 🦁 | NFL Live",
-      "videoId": "UQY2QTwqgUw",
-      "author": "NFL on ESPN",
-      "pubDate": "2026-12-21T20:25:51+00:00",
-      "link": "https://www.youtube.com/watch?v=UQY2QTwqgUw"
-    },
-    {
-      "league": "NBA",
-      "title": "Greatness is measured under the brightest lights 🟣 🟡",
-      "videoId": "oX5rT_5wmRk",
-      "author": "NBA",
-      "pubDate": "2026-12-21T20:16:46+00:00",
-      "link": "https://www.youtube.com/watch?v=oX5rT_5wmRk"
-    },
-    {
-      "league": "NBA",
-      "title": "The Night Cooper Flagg Became the Youngest 50-Point Scorer in NBA History",
-      "videoId": "ddD5oVXjMdc",
-      "author": "NBA",
-      "pubDate": "2026-12-21T20:10:12+00:00",
-      "link": "https://www.youtube.com/watch?v=ddD5oVXjMdc"
-    },
-    {
-      "league": "NFL",
-      "title": "Offensive Coordinator Today, NFL Head Coach Tomorrow | Leaguewide",
-      "videoId": "Z24aGNrTIIA",
-      "author": "NFL on ESPN",
-      "pubDate": "2026-12-21T20:10:10+00:00",
-      "link": "https://www.youtube.com/watch?v=Z24aGNrTIIA"
-    },
-    {
-      "league": "NFL",
-      "title": "The Panthers Are a Legitimate Playoff Threat",
-      "videoId": "sf9xJHdahEE",
-      "author": "NFL on ESPN",
-      "pubDate": "2026-12-21T20:00:33+00:00",
-      "link": "https://www.youtube.com/watch?v=sf9xJHdahEE"
-    },
-    {
-      "league": "NHL",
-      "title": "Who's the fastest skater amongst U25 players?",
-      "videoId": "DXHNGGRs3bA",
-      "author": "NHL",
-      "pubDate": "2026-12-21T20:00:17+00:00",
-      "link": "https://www.youtube.com/watch?v=DXHNGGRs3bA"
-    },
-    {
-      "league": "NFL",
-      "title": "NFL Week 15 Takeaways 👉 Leaders of the MVP race, Ravens-Steelers tie &amp; more! | The Pat McAfee Show",
-      "videoId": "2lMSfS40qSo",
-      "author": "NFL on ESPN",
-      "pubDate": "2026-12-21T20:00:11+00:00",
-      "link": "https://www.youtube.com/watch?v=2lMSfS40qSo"
-    },
-    {
-      "league": "NBA",
-      "title": "Cooper Flagg’s Top 20 Career Plays So Far 👀",
-      "videoId": "9NrUyTtQNyA",
-      "author": "NBA",
-      "pubDate": "2026-12-21T19:08:04+00:00",
-      "link": "https://www.youtube.com/watch?v=9NrUyTtQNyA"
-    },
-    {
-      "league": "NFL",
-      "title": "🐴 Broncos survive AGAIN! A 31-30 nail-biter over the Raiders! 😅🏈 #broncoscountry",
-      "videoId": "3exxu9XnFvU",
-      "author": "NFL on ESPN",
-      "pubDate": "2026-12-21T19:00:33+00:00",
-      "link": "https://www.youtube.com/watch?v=3exxu9XnFvU"
-    },
-    {
-      "league": "NHL",
-      "title": "Place au Championnat mondial junior 2027!",
-      "videoId": "tVwXNoZdeAw",
-      "author": "NHL",
-      "pubDate": "2026-12-21T18:30:17+00:00",
-      "link": "https://www.youtube.com/watch?v=tVwXNoZdeAw"
-    },
-    {
-      "league": "NBA",
-      "title": "NBA's TOP Performances of Week 9 | 2026-27 Season",
-      "videoId": "cDtZF1xH_2o",
-      "author": "NBA",
-      "pubDate": "2026-12-21T18:00:32+00:00",
-      "link": "https://www.youtube.com/watch?v=cDtZF1xH_2o"
-    },
-    {
-      "league": "NBA",
-      "title": "These holiday handles 👀🎄 (via yuma.bball11/IG)",
-      "videoId": "9cYQlmCD7NM",
-      "author": "NBA",
-      "pubDate": "2026-12-21T17:59:22+00:00",
-      "link": "https://www.youtube.com/watch?v=9cYQlmCD7NM"
-    },
-    {
-      "league": "NBA",
-      "title": "This little Steph fan is too funny 😭",
-      "videoId": "gOcRQjwoRtU",
-      "author": "NBA",
-      "pubDate": "2026-12-21T17:59:04+00:00",
-      "link": "https://www.youtube.com/watch?v=gOcRQjwoRtU"
-    },
-    {
-      "league": "NBA",
-      "title": "He had to make sure we saw it with the celly 😂",
-      "videoId": "Pz5K_YLa1Lg",
-      "author": "NBA",
-      "pubDate": "2026-12-21T17:58:49+00:00",
-      "link": "https://www.youtube.com/watch?v=Pz5K_YLa1Lg"
-    },
-    {
-      "league": "WNBA",
-      "title": "A golden summer to remember 🥇",
-      "videoId": "lnKaNjEaTnE",
-      "author": "WNBA",
-      "pubDate": "2026-12-21T17:52:06+00:00",
-      "link": "https://www.youtube.com/watch?v=lnKaNjEaTnE"
-    },
-    {
-      "league": "NBA",
-      "title": "A new No. 1 leads the way in John Schuhmann’s Power Rankings 👀",
-      "videoId": "Ctby5LzfJBM",
-      "author": "NBA",
-      "pubDate": "2026-12-21T17:28:39+00:00",
-      "link": "https://www.youtube.com/watch?v=Ctby5LzfJBM"
-    },
-    {
-      "league": "NHL",
-      "title": "Don't Drop the Puck! NHL Stars Test Their Skills",
-      "videoId": "jlK4yAMsAA8",
-      "author": "NHL",
-      "pubDate": "2026-12-21T17:00:29+00:00",
-      "link": "https://www.youtube.com/watch?v=jlK4yAMsAA8"
-    },
-    {
-      "league": "NHL",
-      "title": "When the Ref Gives You a Lift! 😂",
-      "videoId": "cTE1y_09aBs",
-      "author": "NHL",
-      "pubDate": "2026-12-21T16:00:27+00:00",
-      "link": "https://www.youtube.com/watch?v=cTE1y_09aBs"
-    },
-    {
-      "league": "SOCCER",
-      "title": "The most memorable goal for Carlos Tevez 😂 | ESPN FC",
-      "videoId": "PTbYdyFBFbg",
-      "author": "ESPN FC",
-      "pubDate": "2026-12-21T15:43:14+00:00",
-      "link": "https://www.youtube.com/watch?v=PTbYdyFBFbg"
-    },
-    {
-      "league": "SOCCER",
-      "title": "Jules Kounde is 28 years old &amp; can’t keep up with the Barca youngsters 😂 (via Jules Kounde/Snapchat)",
-      "videoId": "-X5cFI0F8hs",
-      "author": "ESPN FC",
-      "pubDate": "2026-12-21T15:00:19+00:00",
-      "link": "https://www.youtube.com/watch?v=-X5cFI0F8hs"
-    },
-    {
-      "league": "SOCCER",
-      "title": "Carlos Tevez’s STAR-STUDDED farewell: Lionel Messi, Rio Ferdinand and… | ESPN FC",
-      "videoId": "00bs0r8RBWI",
-      "author": "ESPN FC",
-      "pubDate": "2026-12-21T14:55:52+00:00",
-      "link": "https://www.youtube.com/watch?v=00bs0r8RBWI"
-    },
-    {
-      "league": "NHL",
-      "title": "When Your Job Fights Back! 💀",
-      "videoId": "4TElO3oAXz0",
-      "author": "NHL",
-      "pubDate": "2026-12-21T14:30:35+00:00",
-      "link": "https://www.youtube.com/watch?v=4TElO3oAXz0"
-    },
-    {
-      "league": "SOCCER",
-      "title": "🤣🤣🤣",
-      "videoId": "GhCv9CKNgDE",
-      "author": "ESPN FC",
-      "pubDate": "2026-12-21T14:07:40+00:00",
-      "link": "https://www.youtube.com/watch?v=GhCv9CKNgDE"
-    },
-    {
-      "league": "SOCCER",
-      "title": "Carlos Tevez's farewell video 🇦🇷",
-      "videoId": "_L6-bqfFYGk",
-      "author": "ESPN FC",
-      "pubDate": "2026-12-21T14:07:19+00:00",
-      "link": "https://www.youtube.com/watch?v=_L6-bqfFYGk"
-    },
-    {
-      "league": "SOCCER",
-      "title": "Took Martín Palermo three tries to score on Gianluigi Buffon 😭",
-      "videoId": "uG2G-2fKj5Q",
-      "author": "ESPN FC",
-      "pubDate": "2026-12-21T14:07:15+00:00",
-      "link": "https://www.youtube.com/watch?v=uG2G-2fKj5Q"
-    },
-    {
-      "league": "NHL",
-      "title": "The Sights and Sounds of the 2026 NHL Global Series",
-      "videoId": "SiomAYJIVLc",
-      "author": "NHL",
-      "pubDate": "2026-12-21T14:00:39+00:00",
-      "link": "https://www.youtube.com/watch?v=SiomAYJIVLc"
-    },
-    {
-      "league": "NHL",
-      "title": "MacKinnon Is BACK for the Comeback! 🔥",
-      "videoId": "VS8LYERZ9rc",
-      "author": "NHL",
-      "pubDate": "2026-12-21T04:46:24+00:00",
-      "link": "https://www.youtube.com/watch?v=VS8LYERZ9rc"
-    },
-    {
-      "league": "WNBA",
-      "title": "&quot;Season 30 brought the action AND the fun 🤣🤣🤣",
-      "videoId": "EoWjjLcWv94",
-      "author": "WNBA",
-      "pubDate": "2026-12-20T17:00:04+00:00",
-      "link": "https://www.youtube.com/watch?v=EoWjjLcWv94"
-    },
-    {
-      "league": "WNBA",
-      "title": "The wait was finally over 🙌",
-      "videoId": "4eKdTHG68Yc",
-      "author": "WNBA",
-      "pubDate": "2026-12-19T17:07:56+00:00",
-      "link": "https://www.youtube.com/watch?v=4eKdTHG68Yc"
-    },
-    {
-      "league": "WNBA",
-      "title": "Inspired by the Bay, designed for the stars 🌉⭐",
-      "videoId": "UElAHwAihmk",
-      "author": "WNBA",
-      "pubDate": "2026-12-17T19:58:23+00:00",
-      "link": "https://www.youtube.com/watch?v=UElAHwAihmk"
-    },
-    {
-      "league": "WNBA",
-      "title": "The mics were ON and the personalities were out 🤣",
-      "videoId": "TTnS2bqnoJw",
-      "author": "WNBA",
-      "pubDate": "2026-12-17T17:00:38+00:00",
-      "link": "https://www.youtube.com/watch?v=TTnS2bqnoJw"
-    },
-    {
-      "league": "WNBA",
-      "title": "10 MADE THREES. WNBA HISTORY. 🔥",
-      "videoId": "FrwSjI2Ileo",
-      "author": "WNBA",
-      "pubDate": "2026-12-16T17:10:39+00:00",
-      "link": "https://www.youtube.com/watch?v=FrwSjI2Ileo"
-    },
-    {
-      "league": "WNBA",
-      "title": "Shakira Austin | 2026 WNBA Season Highlights",
-      "videoId": "Y913KwwpIyw",
-      "author": "WNBA",
-      "pubDate": "2026-12-15T19:30:08+00:00",
-      "link": "https://www.youtube.com/watch?v=Y913KwwpIyw"
-    },
-    {
-      "league": "WNBA",
-      "title": "Sonia Citron | 2026 WNBA Season Highlights",
-      "videoId": "eIykfNiNJe4",
-      "author": "WNBA",
-      "pubDate": "2026-12-15T18:30:22+00:00",
-      "link": "https://www.youtube.com/watch?v=eIykfNiNJe4"
+      "league": "MLB",
+      "title": "MLB Players vs Cricket Stars (MLBx Mumbai ft. Deepak Chahar and Radha Yadav)",
+      "videoId": "KI8TazY9YVw",
+      "author": "MLB",
+      "pubDate": "2026-12-01T01:00:10+00:00",
+      "link": "https://www.youtube.com/watch?v=KI8TazY9YVw"
     }
   ]
 }
