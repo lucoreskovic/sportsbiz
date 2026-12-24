@@ -1,81 +1,73 @@
 {
   "clusters": [
     {
-      "category": "media",
+      "category": "contracts",
       "importance": 7,
+      "leadHeadline": "Bronny James opens up on Christmas Day matchup against LeBron James",
+      "leadSource": "NY Post Sports · 1h ago",
+      "leadUrl": "https://nypost.com/2026/12/24/sports/bronny-james-opens-up-on-christmas-day-matchup-against-lebron-james/",
+      "summary": "Bronny James tried to downplay his Christmas matchup against his father LeBron, saying it's \"probably not the right circumstance\" given his limited role with the Lakers. The historic father-son NBA opponent game tips off Friday at 5 p.m. ET.",
+      "article": "Bronny James, averaging 2.7 minutes per game on the Lakers bench, struck a measured tone about facing his father for the first time as an NBA opponent on Christmas Day. \"It's another game we got to just lock in on our game plan and try to come out with a win,\" he said.\n\nWhen pressed about whether the matchup felt like a backyard pickup game magnified to an NBA stage, Bronny acknowledged the strangeness. \"Yeah. It's probably not the right circumstance in my situation at the moment, but it could feel like that.\" He ruled out any father-son trash talk: \"Not that type of relationship.\"\n\nThe 22-year-old will face his dad in a 76ers-Lakers matchup Friday at Crypto.com Arena. LeBron, now on his fourth team, will make his first appearance in Los Angeles since joining Philadelphia this summer. He's pushing for his 21st Christmas Day game. The Lakers sit 23-7 in the West. The 76ers are 19-11 in the East. For the first time in NBA history, a father and son will compete as opponents on the court.",
+      "tweets": []
+    },
+    {
+      "category": "media",
+      "importance": 6,
       "leadHeadline": "DAZN reportedly exploring potential sale",
-      "leadSource": "Sports Media Watch · 4h ago",
+      "leadSource": "Sports Media Watch · 11h ago",
       "leadUrl": "https://www.sportsmediawatch.com/2026/12/dazn-report-potential-sale/",
-      "summary": "DAZN is exploring a sale alongside mergers, partnerships, and an IPO as the sports streamer posted a $979.7 million loss in 2025 despite $3.8 billion in revenue.",
-      "article": "DAZN, led by billionaire Len Blavatnik, is exploring strategic options that could include a sale of the business, Reuters reported Tuesday. The options could include a merger as well as partnerships, with the rationale for a deal being to consolidate DAZN with other platforms. The company is also still considering an initial public offering.\n\nDespite revenue increasing 22.2 percent to $3.8 billion in 2025, DAZN Sports Media Group reported losses of $979.7 million, up from $914.1 million the previous year. The company has held discussions with Disney regarding a potential commercial partnership, although nothing is imminent.\n\nBlavatnik, who controls DAZN through his investment vehicle Access Industries, has provided more than $7 billion in funding to the enterprise. DAZN was valued at £16 billion when it acquired sports platform Everpass in August to access the US market. There is no certainty DAZN will pursue a transaction. DAZN said it will not be commenting publicly on market speculation.",
-      "tweets": [
-        {
-          "url": "https://twitter.com/awfulannouncing/status/2135817497194475633",
-          "html": "<blockquote class=\"twitter-tweet\" align=\"left\" data-dnt=\"true\" data-theme=\"dark\"><p lang=\"en\" dir=\"ltr\">DAZN reportedly exploring sale, strategic partnerships as streamer accumulates losses <a href=\"https://t.co/jzsmaMkfFf\">https://t.co/jzsmaMkfFf</a></p>&mdash; Awful Announcing (@awfulannouncing) <a href=\"https://x.com/awfulannouncing/status/2135817497194475633?ref_src=twsrc%5Etfw\">December 23, 2026</a></blockquote>\n\n",
-          "author_name": "Awful Announcing",
-          "author_url": "https://x.com/awfulannouncing",
-          "dateMs": 1797984000000
-        }
-      ]
+      "summary": "DAZN is exploring a strategic sale, according to Reuters reporting, as the global sports streaming company weighs its future amid competitive pressure. The company has expanded US operations through regional direct-to-consumer streaming deals.",
+      "article": "DAZN is exploring a potential sale as one of several strategic options for its future, according to reporting from Reuters. The global sports streaming company, which has built significant operations in the United States through regional direct-to-consumer streaming agreements, now faces questions about its path forward in an increasingly crowded sports media landscape.\n\nThe exploration represents a critical juncture for a platform that disrupted sports broadcasting globally. DAZN's model of offering sports content direct to consumers at lower price points challenged traditional broadcasters and cable operators for over a decade. In the US, the company has negotiated regional streaming rights that positioned it as an alternative to incumbent media partners.\n\nNo timeline or preferred buyers have been reported. The sale exploration comes as sports streaming continues to consolidate around major tech companies and legacy media conglomerates. Amazon Prime Video, Apple TV+, and Netflix have all secured significant sports rights packages in recent years, while traditional broadcasters have invested heavily in streaming infrastructure.\n\nDAZN's valuation and the pool of potential acquirers remain unclear. Any transaction would reshape regional sports distribution in the US and internationally, where DAZN operates in multiple markets. The company did not immediately respond to requests for comment on the Reuters report.",
+      "tweets": []
     },
     {
       "category": "labor",
       "importance": 6,
-      "leadHeadline": "How the Protect College Sports Act Could Reshape Coach Contracts",
-      "leadSource": "Front Office Sports · 4h ago",
-      "leadUrl": "https://frontofficesports.com/article/how-pcsa-could-reshape-coach-contracts/",
-      "summary": "Pending legislation would limit coach buyouts to one year's salary, significantly reducing financial exposure for universities when firing coaching staff. The bill aims to reshape the economics of college sports employment.",
-      "article": "The Protect College Sports Act would cap coach buyouts at one year's salary, a dramatic restriction on the financial terms that have come to dominate college athletics employment. Universities have spent billions in recent years on coaching terminations, with notable examples including Texas paying Tom Herman roughly $67 million and other flagship programs incurring nine-figure separation costs. A one-year salary cap would reshape the risk calculus for athletic directors and boards of trustees evaluating coaching hires, potentially making short-term contracts more attractive and reducing the long-term financial commitments that lock programs into expensive multiyear deals. The bill reflects growing frustration among lawmakers and university administrators about the escalating cost of coaching talent and the misalignment between educational budgets and athletics spending. Beyond buyout language, the legislation also addresses name, image and likeness restrictions and other governance questions that have emerged since the NCAA's loss of enforcement power in antitrust litigation. The measure faces uncertain passage but signals political appetite for intervention in college sports labor dynamics at a moment when coaching salaries have become a central point of contention for university budgets.",
+      "leadHeadline": "Baseball wants to be the NFL. It should be careful what it wishes for",
+      "leadSource": "The Guardian · 1d ago",
+      "leadUrl": "https://www.theguardian.com/sport/2026/dec/23/mlb-lockout-salary-cap-baseball-owners-nfl-labor",
+      "summary": "Howard Bryant examines MLB's envy of the NFL's economic model and weakened union, tracing the tension back to the 1994 strike and owner Bud Selig's era. The column argues owners remain baseball's central problem.",
+      "article": "Baseball's owners have long coveted the NFL's formula: massive television revenue, a weakened players union, and minimal public scrutiny of labor practices. Howard Bryant's column in The Guardian traces this dynamic back to 1994, when the players' strike cost baseball an entire postseason and proved to owners, in Bud Selig's view, that they were the sport's core problem.\n\nSelig, serving as interim commissioner from 1992 to 1998 after owners ousted Fay Vincent, believed owners themselves were baseball's greatest liability. That belief shaped decades of labor strategy. The NFL, by contrast, has successfully maintained a subordinate union position, locking in long-term labor peace through CBAs that skew heavily in management's favor. The result: stable television contracts, predictable revenue, and minimal player leverage.\n\nBaseball has attempted the same playbook. Owners have imposed lockouts, delayed seasons, and refused to negotiate in good faith—tactics modeled on NFL precedent. The difference: baseball's union still retains muscle the NFL players lost. The 1994 strike scarred the sport with fan distrust that persists 30 years later. The NFL absorbed its own labor battles with minimal reputational damage.\n\nBryant's argument cuts deeper than contract mechanics. The owners' envy of the NFL model isn't just economic. It's about control—the ability to dictate terms without pushback, public or otherwise. Baseball's owners should be careful what they wish for. The NFL's model works for owners, but it built a sport more brittle than baseball's traditional foundation.",
       "tweets": []
     },
     {
       "category": "contracts",
       "importance": 5,
-      "leadHeadline": "'Lost' NIL Suits Typically Lose. NC State Legends Bucked the Trend",
-      "leadSource": "Sportico · 11h ago",
-      "leadUrl": "https://www.sportico.com/law/analysis/2026/nc-state-lost-nil-court-ruling-1234961580/",
-      "summary": "The North Carolina Supreme Court ruled in favor of 1983 NC State men's basketball players in a name, image and likeness suit, bucking a trend of losses in similar disputes brought by college athletes seeking compensation for past commercial use.",
-      "article": "The North Carolina Supreme Court last Friday ruled in favor of members of the 1983 NC State men's basketball team in what has traditionally been an uphill legal battle. So-called lost-NIL lawsuits, in which former college athletes seek damages for unauthorized use of their names, images and likenesses before NIL rights became a legal entitlement under NCAA rules, had been consistently dismissed or ruled against plaintiffs. Prior cases involving former Michigan football players Denard Robinson, Braylon Edwards, Michael Martin and Shawn Crable, among others, resulted in losses for the athletes. The NC State ruling represents a significant departure from that pattern and could embolden other former athletes to pursue similar claims. The court's reasoning appears to rest on novel legal grounds that distinguish the case from earlier dismissals, though specifics of the ruling's scope remain unclear. If the decision stands and proves applicable to other venues, it could expose universities and licensing partners to material liability for decades of commercial use of athlete likenesses predating the NIL era. The ruling underscores ongoing tension between historic athlete compensation models and evolving legal standards around commercialization of personal rights.",
+      "leadHeadline": "LeBron James Exits New Youth League, Recommits to Nike",
+      "leadSource": "Front Office Sports · 6h ago",
+      "leadUrl": "https://frontofficesports.com/article/lebron-james-exits-new-youth-league-recommits-to-nike/",
+      "summary": "LeBron James is leaving a new youth league venture and renewing his commitment to Nike after the company ended Kevin Durant's lifetime deal. The move signals shifting priorities in athlete-brand relationships.",
+      "article": "LeBron James has exited a new youth league project and recommitted to Nike, the latest signal of consolidation among athlete entrepreneurs and their brand partnerships. The move comes as Nike made headlines this week by terminating Kevin Durant's lifetime deal, a contract Durant signed in 2015 as one of the most lucrative athlete endorsement agreements ever.\n\nLeBron's exit from the youth league project remains unclear in its specifics. The venture had been positioned as part of a broader athlete ownership wave in youth and amateur sports. His recommitment to Nike, however, appears to be a strategic realignment: rather than split equity and energy across multiple ventures, LeBron has chosen to deepen his primary brand partnership.\n\nThe Durant news underscores the shifting landscape. Lifetime deals, once considered the gold standard of athlete compensation, have become negotiating points for brands seeking flexibility. Nike's termination of Durant's agreement signals that even the most iconic endorsement relationships are subject to renegotiation when business priorities change.\n\nFor LeBron, now in the latter stages of his career, the Nike commitment represents stability and focused brand capital. At 39, he remains one of the most marketable athletes in sports. The move also reflects broader trends: athlete-owned leagues and platforms have struggled to gain traction against established media partners. The pivot away from the youth league and toward a traditional endorsement relationship represents a retreat from the entrepreneur-first positioning that dominated athlete business talk five years ago.",
+      "tweets": []
+    },
+    {
+      "category": "leagues",
+      "importance": 5,
+      "leadHeadline": "Vegas NBA Expansion Team Will Be Bad, Thanks to Salary Cap Rules",
+      "leadSource": "Sportico · 17h ago",
+      "leadUrl": "https://www.sportico.com/leagues/basketball/2026/nba-expansion-las-vegas-seattle-team-salary-cap-1234961585/",
+      "summary": "The NBA's new Las Vegas expansion team, set to begin play in 2029-30, faces structural salary cap constraints that will delay competitive contention. Expansion teams operate at two-thirds cap under the current CBA.",
+      "article": "The NBA's newest franchise, an expansion team headed to Las Vegas for the 2029-30 season, will face significant competitive disadvantages in its early years due to salary cap restrictions embedded in the 2023 collective bargaining agreement. Sportico reports that expansion teams are permitted to operate at only two-thirds of the standard salary cap, a deliberate constraint designed to prevent new entrants from disrupting the competitive balance.\n\nThe rule means the Vegas expansion team will enter the league at a $50 million-plus disadvantage annually compared to established franchises. For context, the 2023-24 salary cap was $136.1 million, making the expansion team's effective cap roughly $91 million. That gap compounds across roster construction: they cannot spend to full capacity on free agents, cannot match veteran contract offers, and must build through draft picks and younger talent on rookie deals.\n\nThe expansion draft, while providing a base roster, will draw from other teams' surplus talent—not their stars. Established franchises will protect their best players, leaving second-tier veterans and role players for Las Vegas. The combination of cap restrictions and an unproven talent pool suggests a multi-year rebuilding timeline.\n\nHistorically, expansion teams have struggled. The 2004 Charlotte Bobcats won 18 games in their first season. The Vegas Golden Knights bucked that trend in the NHL by winning the Stanley Cup in their third year, but hockey's expansion draft rules differed significantly from basketball's. Without a dramatic salary cap adjustment or unexpected breakout development, the Vegas NBA team could spend its first half-decade in rebuilding mode, delaying the competitive window the ownership group and league hope to create.",
       "tweets": []
     },
     {
       "category": "media",
       "importance": 5,
       "leadHeadline": "Womens volleyball title game nears high, still shy of Nebraska loss",
-      "leadSource": "Sports Media Watch · 22h ago",
+      "leadSource": "Sports Media Watch · 1d ago",
       "leadUrl": "https://www.sportsmediawatch.com/2026/12/college-volleyball-viewership-national-championship-audience/",
-      "summary": "The Pittsburgh-Louisville NCAA women's volleyball national championship averaged 1.63 million viewers on ABC, nearly matching recent highs but falling short of Nebraska's regional final loss from the prior week.",
-      "article": "Sunday's Pittsburgh-Louisville NCAA women's volleyball national championship averaged 1.63 million viewers on ABC, approaching record territory for the sport but finishing slightly below the audience that tuned in for Nebraska's regional final loss the prior week. The result reflects sustained interest in women's college volleyball, a sport that has experienced measurable growth in viewership and engagement over the past three seasons. The national title match drew a younger and more female-skewing demographic than typical championship events, with notable crossover appeal beyond traditional sports audiences. The near-peak performance underscores the commercial viability of women's college sports properties, a category that has attracted new media investment and sponsorship commitments from advertisers previously focused on men's events. ABC's decision to give the match prime placement and marketing support appears to have paid off, though network officials will note that the Nebraska regional final slightly outperformed it, suggesting regional interest can rival national championship appeal in driving viewership. The numbers provide fresh ammunition for advocates pushing conferences and networks to invest more substantially in women's sports production and distribution.",
+      "summary": "The NCAA women's volleyball national championship between Pittsburgh and Louisville averaged 1.63 million viewers on ABC, approaching but not matching Nebraska's regional finals loss the previous week. The title game commanded strong viewership for college volleyball.",
+      "article": "The NCAA Division I women's volleyball national championship between Pittsburgh and Louisville drew 1.63 million average viewers on ABC, strong numbers for the sport that nonetheless fell short of the previous week's regional final that featured Nebraska. The comparison highlights the competitive draw of perennial power Nebraska against the allure of a national title game.\n\nNebraska's regional loss garnered higher viewership despite being a semifinal, not a final. The discrepancy reflects the Cornhuskers' cultural status in women's college volleyball—a program with five national championships and a fan base that has sustained consistent interest across decades. When Nebraska plays, volleyball audiences nationally respond.\n\nPittsburgh and Louisville, while strong programs, lack Nebraska's generational brand recognition among casual viewers. The championship still delivered healthy numbers: 1.63 million is robust for cable or broadcast college sports outside football and basketball. It represents meaningful revenue for the network and sustainable interest in women's volleyball as a television product.\n\nThe rating suggests a ceiling for women's college volleyball viewership outside Nebraska contexts. Championship games, the sport's highest-stakes moments, attract strong but not explosive numbers. Regional play featuring historic powers pushes higher. For broadcasters, the data reinforces the value of scheduling Nebraska whenever possible and the difficulty of building audience for women's volleyball beyond its traditional power programs and geographic strongholds.",
       "tweets": []
     },
     {
       "category": "media",
       "importance": 4,
-      "leadHeadline": "Van Gerwen through but seeds tumble at Ally Pally",
-      "leadSource": "BBC Sport · 5h ago",
-      "leadUrl": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo?at_medium=RSS&amp;at_campaign=rss",
-      "summary": "Three-time PDC World Championship winner Michael van Gerwen advanced to the last 32 at the Alexandra Palace, while several seeded players suffered shock eliminations in an upset-heavy first round.",
-      "article": "Michael van Gerwen produced a clinical display to reach the PDC World Championship last 32, maintaining his status as one of the tournament's most dangerous performers at Ally Pally. The three-time champion's advance contrasted sharply with the fortunes of several higher-seeded players who fell to upset defeats in the first round. Van Gerwen's consistency at the sport's marquee winter event has made him a consistent finals threat, and his early-round victory signals another deep run is likely. The Alexandra Palace crowd, traditionally one of darts' most engaged audiences, fueled competitive matches across multiple tables, with the momentum shifts between rounds reflecting the volatility that defines professional darts. The tournament's first-round upsets underscore darts' unpredictability: form entering the event matters less than the arc of a single match, and seeding provides only marginal advantage in a sport where any player can find hot throwing for two sets.",
-      "tweets": []
-    },
-    {
-      "category": "media",
-      "importance": 4,
-      "leadHeadline": "ManningCast Is at Its Best When Focused on Football",
-      "leadSource": "Front Office Sports · 4h ago",
-      "leadUrl": "https://frontofficesports.com/article/manningcast-at-best-when-focused-on-football/",
-      "summary": "Monday's Chief-Patriots ManningCast demonstrated why the broadcast works best when Peyton and Eli Manning anchor their commentary in real-time X-and-O analysis and sideline narratives rather than broader entertainment tangents.",
-      "article": "The ManningCast format succeeds most when Peyton and Eli Manning ground their analysis in live football: formations, play-calling decisions, sideline moments, the specific pressures a defense is showing on third down. Monday's Chiefs-Patriots broadcast exemplified the approach, with the brothers leveraging their combined quarterback expertise to contextualize why a play worked or failed in ways studio analysts cannot. The appeal of the alternate broadcast rests entirely on this football specificity. When the Mannings drift toward celebrity guests and entertainment segments, the telecast loses its structural advantage: ESPN already has a dozen shows featuring famous athletes talking to famous people. What it doesn't have is two elite former quarterbacks calling a game in real time and explaining the quarterback's vantage point, the safety rotation, the pressure look. Monday's edition stayed true to that formula, delivering analytical depth that validated the broadcast's existence as something distinct from the flagship broadcast. The ManningCast continues to draw significant viewership, particularly among cord-cutting younger audiences, and its positioning as a straight-football alternative product gives ESPN a differentiator in an increasingly fragmented media landscape.",
-      "tweets": []
-    },
-    {
-      "category": "contracts",
-      "importance": 3,
-      "leadHeadline": "LeBron James clears air on status with Nike after Kevin Durants shock divorce",
-      "leadSource": "NY Post Sports · just now",
-      "leadUrl": "https://nypost.com/2026/12/23/sports/lebron-james-clears-air-on-status-with-nike-after-kevin-durant-divorce/",
-      "summary": "LeBron James addressed reports regarding his contract status with Nike following Kevin Durant's unexpected termination of his longtime endorsement relationship with the apparel giant.",
-      "article": "LeBron James provided clarity on his Nike status after Kevin Durant's shock split from the apparel company raised questions about other marquee athlete deals with the Swoosh. James, a four-time NBA MVP with one of the longest-running athlete endorsements in sports history, confirmed he remains in a partnership with Nike. Durant's exit marked a significant defection from Nike's basketball roster, depriving the company of one of its core NBA ambassadors and signaling potential renegotiation pressure across the sport's elite tier. James' confirmation that his relationship with Nike remains intact provides stability for the brand at a moment when athlete endorsement portfolios are in flux. The specifics of James' current deal terms were not disclosed, though his continued association offers Nike a cornerstone NBA presence as it navigates a broader reckoning around athlete compensation and category competitiveness from newer brands.",
+      "leadHeadline": "USWNT star Sophia Wilson to leave Portland Thorns after seven NWSL seasons",
+      "leadSource": "The Guardian · 7h ago",
+      "leadUrl": "https://www.theguardian.com/football/2026/dec/23/sophia-wilson-portland-thorns-departure-nwsl-uswnt",
+      "summary": "Forward Sophia Wilson, an Olympic champion and 2022 NWSL MVP, will depart Portland after seven seasons with the club. San Diego, Angel City, and Denver are among potential destinations.",
+      "article": "Sophia Wilson, a US international and 2022 NWSL MVP, will not return to the Portland Thorns for the 2027 season after seven years with the club. Her contract expires December 31, making her free to explore other options in one of the most significant NWSL free agency moves of the offseason.\n\nWilson's departure marks the end of a historic run with Portland. The forward won a league title with the Thorns in 2022, the same year she earned MVP honors. As an Olympic gold medalist, she represents one of the highest-profile US women's players currently in the league. Her exit opens her to multiple suitors, with San Diego FC, Angel City FC, and Colorado expected among the clubs pursuing her.\n\nPortland's loss is significant. Wilson ranks as the club's second-highest all-time goalscorer, a marker of her seven-year consistency. The Thorns have built recent success around her and other veteran USWNT players. Her departure signals either a strategic reset by Portland or Wilson's desire for a new challenge after a long tenure.\n\nThe timing matters for the NWSL offseason cycle. High-profile free agents like Wilson reshape the competitive landscape for smaller markets and newer franchises seeking marquee talent. San Diego, Angel City, and Denver have all invested in roster talent in recent seasons and can offer new opportunities or longer-term security. Wilson's choice will ripple through NWSL roster construction and suggest which clubs are actively building rosters for championship runs.",
       "tweets": []
     }
   ],
@@ -2402,104 +2394,92 @@
   "deals": [],
   "ratings": [
     {
-      "event": "Pittsburgh vs Louisville NCAA Women's Volleyball Championship",
+      "event": "Pittsburgh vs Louisville NCAA Womens Volleyball Championship",
       "network": "ABC",
       "viewers_m": 1.63,
       "peak_viewers_m": null,
       "league": "OTHER",
       "storyIndex": 17,
-      "context": "National championship nearly reached viewership high but fell short of Nebraska regional final from prior week.",
-      "capturedAt": "2026-12-24T02:59:04.123Z"
+      "context": "Title game viewership strong but below prior week Nebraska regional final, underscoring historic power's draw.",
+      "capturedAt": "2026-12-24T09:54:02.708Z"
     }
   ],
   "ticket_prices": [],
   "sidebar": [
     {
-      "headline": "Ollie Robinson: England stronger without Stokes in bowling lineup",
-      "source": "The Guardian · 12h ago",
-      "article": "Ollie Robinson, who ascended to No. 1 in the Test bowling rankings Wednesday, reflected on England's cricket strategy in comments that credit the absence of Ben Stokes in the bowling rotation. Robinson noted that the team previously operated with only three specialist seamers alongside Stokes, forcing the squad to overextend its resources. His comments suggest structural relief with Stokes removed from bowling duties, allowing the remaining seamers to manage workload more effectively. The assessment underscores ongoing debates in cricket about player management and rotation strategy in Test cricket's demanding format, particularly as England manages veteran performers across multiple formats."
-    },
-    {
-      "headline": "UCLA Re-Signs Nico Iamaleava for 2027, but Is He the Right QB?",
-      "source": "Deadspin · 7h ago",
-      "article": "UCLA secured quarterback Nico Iamaleava's commitment to return for the 2027 season, but his injury recovery status and the Bruins' postseason aspirations raise questions about whether he remains the optimal long-term solution at the position. Iamaleava's choice to stay rather than enter the portal signals confidence in his health trajectory and UCLA's offensive scheme, though observers note the timing of his return during an active portal window means the program likely scouted alternatives before finalizing his retention. The Bruins' playoff positioning hinges partly on quarterback stability and Iamaleava's ability to execute in higher-leverage games."
+      "headline": "ManningCast Is at Its Best When Focused on Football",
+      "source": "Front Office Sports · 11h ago",
+      "article": "Monday's Chief-Patriots altcast demonstrated why the ManningCast works. Peyton and Eli Manning's strength isn't celebrity guests or manufactured drama. It's real-time football analysis delivered by two former elite quarterbacks who understand play design, leverage, and decision-making. When the show leans into film study and football specifics, it separates from every other broadcast booth. The Monday broadcast showcased that focus: analysis of Patriots defensive alignment, Chiefs audible reads, and line-of-scrimmage adjustments that only quarterbacks can adequately dissect. The show's weakest segments come when it pivots to personality or celebrity. Those moments feel forced against the brothers' natural competence. The lesson for ESPN and other broadcasters: talent-driven analysis, owned by people who actually understand the game, outperforms gimmick-driven programming. The ManningCast's future depends on doubling down on what works."
     },
     {
       "headline": "Jake Paul vs. Cedric Doumbe Bet Pick: Can Paul Avoid Another Boxing Disaster?",
-      "source": "Deadspin · 5h ago",
-      "article": "Jake Paul faces Cedric Doumbe on Christmas Eve with retirement reportedly on the line, raising stakes for the polarizing YouTube star-turned-boxer. The bout pits Paul against a legitimate combat sports competitor in a matchup that bookmakers view as genuinely competitive, a sharp contrast to some of Paul's earlier celebrity-boxing encounters. Deadspin's analysis examines whether Paul's recent training regimen and opponent selection suggest a commitment to legitimate boxing or continued pursuit of spectacle-first matchmaking."
+      "source": "Deadspin · 12h ago",
+      "article": "Jake Paul faces Cedric Doumbe on Christmas Eve with retirement on the line, a strange framing for a boxer whose retirement threat has become routine. Paul's record in legitimate boxing remains poor. Doumbe brings actual fight experience and technical skill that Paul has struggled against before. The odds reflect Paul's celebrity draw more than his actual ability. Retirement stakes sound dramatic but carry minimal weight given Paul's pattern of announcing exits then returning. For bettors, the question remains simple: does Paul's size and visibility overcome Doumbe's technical advantage? History suggests it won't. Deadspin's analysis leans toward Doumbe as the play, grounded in fight film rather than Paul's social media following. The bout draws viewers despite Paul's modest win record because his name and the retirement angle create narrative. The actual contest appears competitive in Doumbe's favor."
     },
     {
-      "headline": "Tommy DeVito's Agent Addresses Patriots Drama Head-On",
-      "source": "NY Post Sports · just now",
-      "article": "Sean Stellato, the agent for Patriots quarterback Tommy DeVito, issued a direct statement denying any tension between his client and the organization. Stellato's intervention came amid swirling speculation about contract negotiations and roster positioning as New England approaches the offseason. His emphatic framing suggests confidence in DeVito's standing with the franchise and an effort to quell narrative drift that could complicate future discussions between agent and team."
+      "headline": "Three players to watch on every team at the 2027 World Junior Championship",
+      "source": "Sportsnet · 17h ago",
+      "article": "As puck-drop approaches for the 2027 World Junior Championship, the annual showcase of elite young talent renews its traditional role as a early indicator of NHL-ready prospects. Sam Cosentino breaks down three players to monitor on each of the 10 competing teams, a framework that reveals which organizations have done strongest development work in the pipeline. The WJC remains one of hockey's most competitive tournaments despite its youth focus. Nations take it seriously, deploy their best young players, and showcase talent to NHL scouts in real time. The three-per-team breakdown allows for nuanced scouting beyond just the obvious top picks. Second-line players often separate themselves here, revealing who has the compete level and decision-making to advance. For teams tracking future trade assets or depth prospects, the WJC is essential viewing."
     },
     {
-      "headline": "Premier League: Iraola Dismisses Bayern Links for Ngumoha",
-      "source": "The Guardian · 4h ago",
-      "article": "Liverpool head coach Arne Slot dismissed speculation linking young prospect Rio Ngumoha to Bayern Munich, characterizing the teenager as being 'in a really good place' at Anfield. The statement reflects Slot's confidence in the academy prospect's development pathway and his value to the club's future. Bayern's reported interest signals Ngumoha's emergence as a talent capable of attracting elite European suitors, though Liverpool's public stance emphasizes retention and long-term integration."
+      "headline": "UCLA Re-Signs Nico Iamaleava, but Is He the Right QB for 2027?",
+      "source": "Deadspin · 14h ago",
+      "article": "UCLA has secured Nico Iamaleava's return for 2027, but his injury recovery and the Bruins' playoff ambitions raise legitimate questions about his readiness for a championship window. Iamaleava's talent is established; his durability is the concern. The Bruins invested in a roster built to compete for a title this season and next. If Iamaleava's injury lingers or affects performance, that investment stalls. Deadspin's analysis questions whether UCLA should have explored alternative QB options while Iamaleava rehabilitated. The commitment feels optimistic given the unknowns around his recovery timeline. For the Bruins' 2027 season, everything hinges on health. If Iamaleava returns to full strength, the defense and supporting cast give UCLA legitimate playoff potential. If he's limited, the roster talent goes partially unrealized."
     },
     {
-      "headline": "West Brom's 'Great Escape' Hero Russell Hoult Dies at 54",
-      "source": "BBC Sport · 6h ago",
-      "article": "West Bromwich Albion confirmed the death of former goalkeeper Russell Hoult, who starred in the club's storied 'great escape' season at age 54. Hoult's legacy in English football rests on his performances during West Brom's improbable relegation fight and survival, a moment that defined the club's modern identity. The loss marks the passing of a figure central to Albion supporters' collective memory and the sport's broader fabric."
+      "headline": "Van Gerwen through but seeds tumble at Ally Pally",
+      "source": "BBC Sport · 12h ago",
+      "article": "Michael van Gerwen, a three-time PDC World Championship winner, produced a clinical display to advance to the last 32 at the Ally Pally, but seeds tumbled elsewhere on the board. The tournament saw major upsets early, suggesting the field is more open than seeding suggested. Van Gerwen's consistency and experience have kept him competitive despite younger challengers raising their level. His path through the opening rounds reflects his technical mastery under pressure. Other top seeds fell to lower-ranked opponents who capitalized on big-moment execution and crowd energy. The PDC World Championship remains one of sports' most volatile tournaments outside team sports. Single-elimination, sudden-death frames, and intense crowd atmosphere create conditions where experience and clutch performance separate the eventual champion from early exits."
+    },
+    {
+      "headline": "San Diego State vs. UNLV Hawaii Bowl odds, picks, parlay: Former Mountain West rivals clash on Christmas Eve",
+      "source": "CBS Sports · 3h ago",
+      "article": "San Diego State and UNLV meet on Christmas Eve in the Hawaii Bowl as former Mountain West rivals, with the Aztecs expected to be short-handed due to opt-outs. Jackson Arnold leads the Rebels in an matchup where roster attrition may play a deciding factor. CBS Sports breaks down the odds, spread, and pick for the game, analyzing how injuries and player departures skew the competitive balance. Bowl games have become secondary concerns for many players, particularly those projected as NFL draft picks who may choose to sit out. That dynamic shifts the quality gap between teams. UNLV's ability to field a healthier roster gives them an advantage despite San Diego State's historical pedigree. The analysis suggests the Rebels as the value play if injury reports hold as expected."
     }
   ],
   "poll": {
-    "question": "Will DAZN's sale significantly reshape the sports streaming landscape?",
+    "question": "Which storyline will have the bigger offseason impact: LeBron-Bronny Christmas Day matchup or Vegas NBA expansion team salary cap challenges?",
     "options": [
-      "Yes, a sale to a tech giant or media conglomerate forces immediate consolidation",
-      "Somewhat, but DAZN's niche positioning limits broader market impact",
-      "No, the market is already consolidating and DAZN's exit just accelerates it",
-      "Unclear until a buyer emerges and integration strategy is announced"
+      "The father-son Christmas Day game redefines NBA storylines for years",
+      "Vegas salary cap restrictions reshape expansion team thinking league-wide",
+      "DAZN sale exploration signals major sports media consolidation",
+      "Sophia Wilson free agency rebalances NWSL competitive landscape"
     ]
   },
   "predictions": [
     {
-      "statement": "The Protect College Sports Act coach buyout cap (one year's salary) will pass in some form by mid-2027.",
-      "probability": 62,
-      "rationale": "Bipartisan frustration over multi-million-dollar buyouts is genuine, and university budgets facing pressure create natural allies for cost-control legislation. However, negotiation will likely result in compromises (perhaps 1.5 years or indexed caps) rather than a hard one-year ceiling."
-    },
-    {
-      "statement": "DAZN completes a sale within 24 months at a valuation below $3 billion.",
-      "probability": 55,
-      "rationale": "The company's global footprint and regional content assets have strategic value, but profitability questions and crowded competition from Netflix, Amazon, and ESPN Plus constrain buyer appetite. A tech firm or second-tier media player is likelier than a primary bidder."
-    },
-    {
-      "statement": "NCAA women's volleyball will average above 1.5 million viewers for the 2027 national championship.",
-      "probability": 71,
-      "rationale": "Growth trajectory is clear and media investment is increasing. Network confidence in the property should sustain momentum, particularly with ABC/ESPN committed to prime-time placement and cross-platform promotion."
-    },
-    {
-      "statement": "LeBron James extends his Nike deal before free agency in 2028.",
+      "statement": "The Vegas NBA expansion team will post a losing record in its first three seasons before reaching .500.",
       "probability": 78,
-      "rationale": "His longevity and consistent relevance across demographics make him invaluable to Nike despite recent upheaval. A preventive extension avoids the Durant scenario and locks in one of the sport's biggest ambassadors during a moment of competitive pressure from newer brands."
+      "rationale": "Salary cap restrictions at two-thirds league average create structural competitive disadvantage. Expansion draft historically yields second-tier talent. Historical precedent: Charlotte Bobcats won 18 games in year one. Golden Knights are hockey outlier, not rule."
+    },
+    {
+      "statement": "DAZN completes a sale within 18 months to a tech or legacy media company.",
+      "probability": 62,
+      "rationale": "Strategic exploration signals serious intent, not exploratory process. Regional sports streaming fragmentation requires consolidation. Amazon, Apple, Netflix all actively seeking content. DAZN's US operations valuable to any buyer seeking sports rights diversification."
+    },
+    {
+      "statement": "Sophia Wilson signs with Angel City FC before free agency period closes.",
+      "probability": 55,
+      "rationale": "Angel City has demonstrated spending power and pursuit of USWNT talent. San Diego and Colorado also credible, but Angel City's brand platform and market positioning make them attractive to players. Wilson's MVP status and goal-scoring record command top-tier offers."
+    },
+    {
+      "statement": "MLB lockout or labor disruption occurs before 2027 season due to CBA deadlock.",
+      "probability": 44,
+      "rationale": "Owners have shown willingness to impose lockouts; union retains leverage from 1994 strike trauma. Fundamental disagreements on salary floor and revenue sharing remain unresolved. No imminent negotiation signaled. History suggests owners will push confrontation over compromise."
     }
   ],
   "injuries": [
     {
-      "player": "Nico Iamaleava",
-      "team": "UCLA Bruins",
-      "league": "OTHER",
-      "position": "QB",
-      "status": "RETURNING",
-      "injury": "Injury recovery (specific injury not stated)",
-      "timeline": "Available for 2027 season",
-      "source": "Deadspin",
-      "impact": "UCLA's postseason aspirations hinge on his recovery trajectory and performance in higher-leverage games.",
-      "storyIndex": 16
-    },
-    {
-      "player": "Ben Stokes",
-      "team": "England Cricket",
-      "league": "OTHER",
-      "position": "Bowler",
-      "status": "DAY_TO_DAY",
-      "injury": "Workload management (removed from bowling rotation)",
-      "timeline": null,
-      "source": "The Guardian",
-      "impact": "England now operates with better workload distribution for three specialist seamers, reducing overextension in Test cricket's demanding format.",
-      "storyIndex": 3
+      "player": "Luka Doncic",
+      "team": "Dallas Mavericks",
+      "league": "NBA",
+      "position": "SF",
+      "status": "QUESTIONABLE",
+      "injury": "Leg injury",
+      "timeline": "Game-time decision",
+      "source": "NY Post Sports",
+      "impact": "Doncic clutching leg during recent game. Mavericks' offensive system disrupted without primary ball-handler; rotation must adjust to backup point guard.",
+      "storyIndex": 11
     }
   ],
   "picks": [
@@ -5935,41 +5915,377 @@
       "_pendingGrade": true
     }
   ],
-  "updatedAt": "2026-04-23T14:30:00Z",
+  "updatedAt": "2024-12-24T14:32:00Z",
   "highlights": [
     {
+      "league": "NBA",
+      "title": "NBA's Nightly Recap | December 23, 2026",
+      "videoId": "kvCo_uhSAeo",
+      "thumbnail": "https://img.youtube.com/vi/kvCo_uhSAeo/mqdefault.jpg",
+      "timeAgo": "Just now",
+      "isFallback": false
+    },
+    {
       "league": "NFL",
-      "title": "Was Tony Gonzalez in a boy band with Peyton Manning? 😂 | ManningCast",
-      "videoId": "JxN8M2w5yaA",
-      "thumbnail": "https://img.youtube.com/vi/JxN8M2w5yaA/mqdefault.jpg",
-      "timeAgo": "2d ago",
+      "title": "How NFL teams will navigate scouting Brendan Sorsby | Move the Sticks",
+      "videoId": "i0pxHQG6yI4",
+      "thumbnail": "https://img.youtube.com/vi/i0pxHQG6yI4/mqdefault.jpg",
+      "timeAgo": "10h ago",
+      "isFallback": false
+    },
+    {
+      "league": "MLB",
+      "title": "MLB Players vs Cricket Stars (MLBx Mumbai ft. Deepak Chahar and Radha Yadav)",
+      "videoId": "KI8TazY9YVw",
+      "thumbnail": "https://img.youtube.com/vi/KI8TazY9YVw/mqdefault.jpg",
+      "timeAgo": "23d ago",
+      "isFallback": false
+    },
+    {
+      "league": "NHL",
+      "title": "Marner LABELS the post! 😖",
+      "videoId": "9TfDgRPI3_Q",
+      "thumbnail": "https://img.youtube.com/vi/9TfDgRPI3_Q/mqdefault.jpg",
+      "timeAgo": "12h ago",
+      "isFallback": false
+    },
+    {
+      "league": "WNBA",
+      "title": "Making memories and making history in year ONE 👏",
+      "videoId": "Yqr0rgmGOIM",
+      "thumbnail": "https://img.youtube.com/vi/Yqr0rgmGOIM/mqdefault.jpg",
+      "timeAgo": "17h ago",
       "isFallback": false
     },
     {
       "league": "SOCCER",
-      "title": "Should Real Madrid SELL Vini Jr.? 😳 + Arsenal and Chelsea outlooks | ESPN FC",
-      "videoId": "lxEc_TQ8Fks",
-      "thumbnail": "https://img.youtube.com/vi/lxEc_TQ8Fks/mqdefault.jpg",
-      "timeAgo": "1d ago",
+      "title": "What to expect from Man United and Man City for the rest of the season | ESPN FC",
+      "videoId": "KtYof-pDwu8",
+      "thumbnail": "https://img.youtube.com/vi/KtYof-pDwu8/mqdefault.jpg",
+      "timeAgo": "11h ago",
       "isFallback": false
     }
   ],
   "reels": [
     {
-      "league": "SOCCER",
-      "title": "Should Real Madrid SELL Vini Jr.? 😳 + Arsenal and Chelsea outlooks | ESPN FC",
-      "videoId": "lxEc_TQ8Fks",
-      "author": "ESPN FC",
-      "pubDate": "2026-12-22 23:34:42",
-      "link": "https://www.youtube.com/watch?v=lxEc_TQ8Fks"
+      "league": "NBA",
+      "title": "NBA's Nightly Recap | December 23, 2026",
+      "videoId": "kvCo_uhSAeo",
+      "author": "NBA",
+      "pubDate": "2026-12-24T09:36:23+00:00",
+      "link": "https://www.youtube.com/watch?v=kvCo_uhSAeo"
+    },
+    {
+      "league": "NBA",
+      "title": "NBA's Top 10 Plays of the Night | December 23, 2026",
+      "videoId": "z02duggh2zQ",
+      "author": "NBA",
+      "pubDate": "2026-12-24T07:17:04+00:00",
+      "link": "https://www.youtube.com/watch?v=z02duggh2zQ"
+    },
+    {
+      "league": "NBA",
+      "title": "The Celtics Are ROLLING ☘️ | 10-Game Win Streak Highlights 🔥",
+      "videoId": "6-AtpTMOmNs",
+      "author": "NBA",
+      "pubDate": "2026-12-24T07:14:36+00:00",
+      "link": "https://www.youtube.com/watch?v=6-AtpTMOmNs"
+    },
+    {
+      "league": "NBA",
+      "title": "Kevin Durant, Alperen Sengun &amp; Amen Thompson PUT ON A SHOW | December 23, 2026",
+      "videoId": "pK1x94H5xkw",
+      "author": "NBA",
+      "pubDate": "2026-12-24T06:42:54+00:00",
+      "link": "https://www.youtube.com/watch?v=pK1x94H5xkw"
+    },
+    {
+      "league": "NBA",
+      "title": "Cooper Flagg BECOMES THE YOUNGEST PLAYER EVER to Record 35+ PTS &amp; 15+ AST | December 23, 2026",
+      "videoId": "ZegesaEAi0Y",
+      "author": "NBA",
+      "pubDate": "2026-12-24T06:38:24+00:00",
+      "link": "https://www.youtube.com/watch?v=ZegesaEAi0Y"
+    },
+    {
+      "league": "NBA",
+      "title": "Jamal Murray PUTS ON A MASTERCLASS with 39 PTS, 7 AST &amp; 8 3PM | December 23, 2026",
+      "videoId": "dDgiE_23UTQ",
+      "author": "NBA",
+      "pubDate": "2026-12-24T06:32:22+00:00",
+      "link": "https://www.youtube.com/watch?v=dDgiE_23UTQ"
+    },
+    {
+      "league": "NBA",
+      "title": "WARRIORS at CLIPPERS | FULL GAME HIGHLIGHTS | December 23, 2026",
+      "videoId": "5nzFeW3CKwE",
+      "author": "NBA",
+      "pubDate": "2026-12-24T06:28:12+00:00",
+      "link": "https://www.youtube.com/watch?v=5nzFeW3CKwE"
+    },
+    {
+      "league": "NBA",
+      "title": "EXTENDED: TRAIL BLAZERS at CELTICS | FULL GAME HIGHLIGHTS | December 23, 2026",
+      "videoId": "IFmEDMx3QWI",
+      "author": "NBA",
+      "pubDate": "2026-12-24T06:05:47+00:00",
+      "link": "https://www.youtube.com/watch?v=IFmEDMx3QWI"
     },
     {
       "league": "NFL",
-      "title": "Was Tony Gonzalez in a boy band with Peyton Manning? 😂 | ManningCast",
-      "videoId": "JxN8M2w5yaA",
+      "title": "How NFL teams will navigate scouting Brendan Sorsby | Move the Sticks",
+      "videoId": "i0pxHQG6yI4",
       "author": "NFL on ESPN",
-      "pubDate": "2026-12-22 02:54:51",
-      "link": "https://www.youtube.com/watch?v=JxN8M2w5yaA"
+      "pubDate": "2026-12-24T00:00:24+00:00",
+      "link": "https://www.youtube.com/watch?v=i0pxHQG6yI4"
+    },
+    {
+      "league": "NFL",
+      "title": "Has Khalil Shakir Emerged as a Fantasy WR2? #nfl",
+      "videoId": "21tswB06KmA",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-23T23:35:40+00:00",
+      "link": "https://www.youtube.com/watch?v=21tswB06KmA"
+    },
+    {
+      "league": "SOCCER",
+      "title": "What to expect from Man United and Man City for the rest of the season | ESPN FC",
+      "videoId": "KtYof-pDwu8",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-23T22:47:12+00:00",
+      "link": "https://www.youtube.com/watch?v=KtYof-pDwu8"
+    },
+    {
+      "league": "SOCCER",
+      "title": "Is Haaland the missing piece for this dominant Barcelona team? 👀 | ESPN FC",
+      "videoId": "FJp4MqmRFO4",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-23T22:36:28+00:00",
+      "link": "https://www.youtube.com/watch?v=FJp4MqmRFO4"
+    },
+    {
+      "league": "SOCCER",
+      "title": "Nico O'Reilly commits to Man City despite relegation threat | ESPN FC",
+      "videoId": "aDydXNayG3c",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-23T22:31:33+00:00",
+      "link": "https://www.youtube.com/watch?v=aDydXNayG3c"
+    },
+    {
+      "league": "SOCCER",
+      "title": "If both Man City &amp; Man United are relegated, who gets back in the PL first? | ESPN FC Extra Time",
+      "videoId": "odWBv_G7V74",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-23T22:30:59+00:00",
+      "link": "https://www.youtube.com/watch?v=odWBv_G7V74"
+    },
+    {
+      "league": "SOCCER",
+      "title": "Could Rio Ngumoha leave Liverpool for FC Bayern?  | ESPN FC",
+      "videoId": "oQllXgVGcQg",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-23T22:16:02+00:00",
+      "link": "https://www.youtube.com/watch?v=oQllXgVGcQg"
+    },
+    {
+      "league": "SOCCER",
+      "title": "Man United fans planning another protest before Sunday’s match 👀 + January transfer window | ESPN FC",
+      "videoId": "WxiOOTS8Xdw",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-23T22:08:31+00:00",
+      "link": "https://www.youtube.com/watch?v=WxiOOTS8Xdw"
+    },
+    {
+      "league": "NFL",
+      "title": "Drew Mestemaker: From Backup To 2027’s QB1",
+      "videoId": "iB150y9gjxI",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-23T22:00:37+00:00",
+      "link": "https://www.youtube.com/watch?v=iB150y9gjxI"
+    },
+    {
+      "league": "NHL",
+      "title": "Marner LABELS the post! 😖",
+      "videoId": "9TfDgRPI3_Q",
+      "author": "NHL",
+      "pubDate": "2026-12-23T22:00:28+00:00",
+      "link": "https://www.youtube.com/watch?v=9TfDgRPI3_Q"
+    },
+    {
+      "league": "NFL",
+      "title": "Should Cam Coleman Stay in College ANOTHER Year?! #nfl",
+      "videoId": "Dl8Twuel1Mc",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-23T22:00:26+00:00",
+      "link": "https://www.youtube.com/watch?v=Dl8Twuel1Mc"
+    },
+    {
+      "league": "NFL",
+      "title": "Is the Packers’ season on the line in Christmas matchup vs. Bears? 👀 Week 16 preview | NFL Live",
+      "videoId": "bm8zJGc--Bw",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-23T21:58:20+00:00",
+      "link": "https://www.youtube.com/watch?v=bm8zJGc--Bw"
+    },
+    {
+      "league": "SOCCER",
+      "title": "A for effort 😭 (via @realmadrid/IG)",
+      "videoId": "Ei-IYZqQ7_8",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-23T21:24:41+00:00",
+      "link": "https://www.youtube.com/watch?v=Ei-IYZqQ7_8"
+    },
+    {
+      "league": "NFL",
+      "title": "‘NO QUIT in him’ 😤 How Bo Nix KEEPS delivering comeback wins | Move the Sticks",
+      "videoId": "fdMWOPS3WLI",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-23T21:00:00+00:00",
+      "link": "https://www.youtube.com/watch?v=fdMWOPS3WLI"
+    },
+    {
+      "league": "NFL",
+      "title": "Week 16 previews: Packers-Bears, Bills-Broncos, 49ers-Chiefs &amp; more | Big Day with Peter Schrager",
+      "videoId": "2LdSpCs0KVY",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-23T20:28:23+00:00",
+      "link": "https://www.youtube.com/watch?v=2LdSpCs0KVY"
+    },
+    {
+      "league": "NHL",
+      "title": "Batted with the KNOB and the BLOCKER! 🤯",
+      "videoId": "xeRZxeauIXA",
+      "author": "NHL",
+      "pubDate": "2026-12-23T20:00:18+00:00",
+      "link": "https://www.youtube.com/watch?v=xeRZxeauIXA"
+    },
+    {
+      "league": "NFL",
+      "title": "The BEST Lineup Decisions to WIN Your Week 16 Playoff Matchup! | ESPN Fantasy",
+      "videoId": "xnNZZtCMOFs",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-23T19:49:22+00:00",
+      "link": "https://www.youtube.com/watch?v=xnNZZtCMOFs"
+    },
+    {
+      "league": "NHL",
+      "title": "Top NHL Saves of Week 12",
+      "videoId": "WjgegJHy3nc",
+      "author": "NHL",
+      "pubDate": "2026-12-23T19:00:02+00:00",
+      "link": "https://www.youtube.com/watch?v=WjgegJHy3nc"
+    },
+    {
+      "league": "NHL",
+      "title": "Sent him flying into the BENCH 💣",
+      "videoId": "DQx5C4Uks6k",
+      "author": "NHL",
+      "pubDate": "2026-12-23T18:00:21+00:00",
+      "link": "https://www.youtube.com/watch?v=DQx5C4Uks6k"
+    },
+    {
+      "league": "WNBA",
+      "title": "Making memories and making history in year ONE 👏",
+      "videoId": "Yqr0rgmGOIM",
+      "author": "WNBA",
+      "pubDate": "2026-12-23T17:00:16+00:00",
+      "link": "https://www.youtube.com/watch?v=Yqr0rgmGOIM"
+    },
+    {
+      "league": "SOCCER",
+      "title": "Ousmane Dembele getting some love outside Villa park 🤣 (via @mz.paid/TT)",
+      "videoId": "Qn2MYnTpcsI",
+      "author": "ESPN FC",
+      "pubDate": "2026-12-23T15:00:18+00:00",
+      "link": "https://www.youtube.com/watch?v=Qn2MYnTpcsI"
+    },
+    {
+      "league": "NHL",
+      "title": "Behind-the-scenes with MacKinnon, Keller | Road to the NHL Winter Classic | Episode 3",
+      "videoId": "R34Q2WI5mZE",
+      "author": "NHL",
+      "pubDate": "2026-12-23T15:00:13+00:00",
+      "link": "https://www.youtube.com/watch?v=R34Q2WI5mZE"
+    },
+    {
+      "league": "NHL",
+      "title": "Superstitious, Super Teammates",
+      "videoId": "7GeU5kYW7SM",
+      "author": "NHL",
+      "pubDate": "2026-12-23T14:00:13+00:00",
+      "link": "https://www.youtube.com/watch?v=7GeU5kYW7SM"
+    },
+    {
+      "league": "NHL",
+      "title": "Sharks vs. Kraken | NHL Highlights | Dec 22, 2026",
+      "videoId": "7tCOknuoBOk",
+      "author": "NHL",
+      "pubDate": "2026-12-23T05:44:38+00:00",
+      "link": "https://www.youtube.com/watch?v=7tCOknuoBOk"
+    },
+    {
+      "league": "NHL",
+      "title": "Golden Knights vs. Ducks | NHL Highlights | Dec 22, 2026",
+      "videoId": "wyD864u2v2M",
+      "author": "NHL",
+      "pubDate": "2026-12-23T05:32:06+00:00",
+      "link": "https://www.youtube.com/watch?v=wyD864u2v2M"
+    },
+    {
+      "league": "WNBA",
+      "title": "The 5x MVP club has ONE member 🖐️",
+      "videoId": "HzEhN4dsiaI",
+      "author": "WNBA",
+      "pubDate": "2026-12-22T17:00:35+00:00",
+      "link": "https://www.youtube.com/watch?v=HzEhN4dsiaI"
+    },
+    {
+      "league": "WNBA",
+      "title": "A golden summer to remember 🥇",
+      "videoId": "lnKaNjEaTnE",
+      "author": "WNBA",
+      "pubDate": "2026-12-21T17:52:06+00:00",
+      "link": "https://www.youtube.com/watch?v=lnKaNjEaTnE"
+    },
+    {
+      "league": "WNBA",
+      "title": "&quot;Season 30 brought the action AND the fun 🤣🤣🤣",
+      "videoId": "EoWjjLcWv94",
+      "author": "WNBA",
+      "pubDate": "2026-12-20T17:00:04+00:00",
+      "link": "https://www.youtube.com/watch?v=EoWjjLcWv94"
+    },
+    {
+      "league": "WNBA",
+      "title": "The wait was finally over 🙌",
+      "videoId": "4eKdTHG68Yc",
+      "author": "WNBA",
+      "pubDate": "2026-12-19T17:07:56+00:00",
+      "link": "https://www.youtube.com/watch?v=4eKdTHG68Yc"
+    },
+    {
+      "league": "WNBA",
+      "title": "Inspired by the Bay, designed for the stars 🌉⭐",
+      "videoId": "UElAHwAihmk",
+      "author": "WNBA",
+      "pubDate": "2026-12-17T19:58:23+00:00",
+      "link": "https://www.youtube.com/watch?v=UElAHwAihmk"
+    },
+    {
+      "league": "WNBA",
+      "title": "The mics were ON and the personalities were out 🤣",
+      "videoId": "TTnS2bqnoJw",
+      "author": "WNBA",
+      "pubDate": "2026-12-17T17:00:38+00:00",
+      "link": "https://www.youtube.com/watch?v=TTnS2bqnoJw"
+    },
+    {
+      "league": "WNBA",
+      "title": "10 MADE THREES. WNBA HISTORY. 🔥",
+      "videoId": "FrwSjI2Ileo",
+      "author": "WNBA",
+      "pubDate": "2026-12-16T17:10:39+00:00",
+      "link": "https://www.youtube.com/watch?v=FrwSjI2Ileo"
     }
   ]
 }
