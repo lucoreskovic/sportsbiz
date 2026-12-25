@@ -1,63 +1,73 @@
 {
   "clusters": [
     {
-      "category": "revenue",
+      "category": "media",
       "importance": 8,
-      "leadHeadline": "Lakers Sued by Charter Over $200M Annual TV Deal",
-      "leadSource": "Front Office Sports · 3h ago",
-      "leadUrl": "https://frontofficesports.com/article/lakers-sued-by-charter-over-200m-annual-tv-deal/",
-      "summary": "Charter Communications and three affiliated companies sued the Lakers over a $200 million annual broadcasting deal a week after the team said it must pay the remainder of its contract.",
-      "article": "Charter filed suit Wednesday in U.S. District Court for the Central District of California, seeking a judge declare it has \"no obligation or liability\" to the Lakers. The cable operator said Dec. 14 it would shut down Spectrum SportsNet and would not honor the remainder of its 20-year deal that runs until 2032.\n\nLakers president Lon Rosen responded Dec. 15 with a letter that said the proposal to broadcast games while stopping all payments amounted to \"theft.\" Rosen wrote: \"Under the plain terms of the rights agreement, Charter remains fully responsible for all payments due under that agreement. The Lakers expect full performance and full payment.\"\n\nIncoming Lakers owners Joshua Kushner and Bob Iger responded in a letter, saying Spectrum SportsNet is obligated to fulfill the deal signed in 2011 with Time Warner Cable, which Charter bought in 2015. Charter has sought to renegotiate and explored selling the channel, citing financial losses due to declining cable TV subscribers in Los Angeles.\n\nCharter's legal argument: the Lakers cannot force SportsNet to continue operating, and neither Charter nor its affiliated companies can be held contractually responsible for a contract that obligates SportsNet alone. The Lakers declined further comment on the lawsuit.",
-      "tweets": []
-    },
-    {
-      "category": "contracts",
-      "importance": 7,
-      "leadHeadline": "Jaylen Brown's Anta Deal Adds to NBA Sneaker Shake-Up",
-      "leadSource": "Front Office Sports · 1h ago",
-      "leadUrl": "https://frontofficesports.com/article/jaylen-browns-anta-deal-adds-to-nba-sneaker-shake-up/",
-      "summary": "Jaylen Brown signed with Chinese apparel brand Anta, departing Nike after publicly criticizing the company. The move signals growing defection of NBA stars from Nike to international competitors.",
-      "article": "Jaylen Brown has exited his Nike relationship and signed with Anta, the Chinese apparel brand that has steadily built a roster of NBA talent and international basketball endorsements. Brown's departure from Nike comes after he publicly leveled criticism at the company in recent years, signaling both personal friction and a broader industry shift away from Nike's historical dominance in basketball apparel.\n\nAnta has accelerated its NBA footprint over the past two seasons, securing deals with multiple rotation players and role players as Nike's exclusive hold on star athletes has eroded. The move by Brown, a perennial All-Star and All-NBA candidate, represents a material gain for Anta's US visibility and validates its strategy of offering competitive terms to players dissatisfied with Nike's negotiation approach or product direction.\n\nBrown's departure also reflects deeper frustration within the league over Nike's control of basketball aesthetics and revenue allocation. Where shoe deals once conferred automatic prestige and marketing reach, the proliferation of streaming and social media has diluted that advantage, allowing brands like Anta and other competitors to pitch direct access to fans without requiring a Nike marketing machine.\n\nThe shift doesn't threaten Nike's overall NBA footprint, but it signals that superstar loyalty is no longer assumed and that international brands have closed the gap on marketing and financial terms enough to compete for A-tier talent.",
+      "leadHeadline": "NFL viewership remains at record pace entering Christmas slate",
+      "leadSource": "Sports Media Watch · 2h ago",
+      "leadUrl": "https://www.sportsmediawatch.com/2026/12/nfl-viewership-record-pace-entering-christmas/",
+      "summary": "Through Week 15, the NFL averaged 19.2 million viewers per window, up 3% from last year and the highest on record for this point of the season, heading into a Christmas slate featuring Texans-Eagles on Prime Video and Netflix's doubleheader.",
+      "article": "The NFL regular season was averaging 19.2 million viewers per window through Week 15, up 3% from last year (18.7M) and the highest average on record at this point of the season. The season-to-date average has been the highest on record for four-straight weeks, dating back to the Thanksgiving-fueled Week 12.\n\nLast week, the league had its most-watched Week 15 on record with an average of 19.4 million, up 14% from last year (17.1M), when the average was impacted by both FOX and CBS airing competing doubleheaders. CBS topped the week with the Rams-Cowboys drawing 26.89 million viewers, marking the largest Week 15 audience on any network since 2017.\n\nWith three weeks left in the regular season, the league now faces its holiday push. The Philadelphia Eagles will host the Houston Texans on Thursday, Dec. 24, to kick things off. Then, on Friday, Dec. 25, there will be a tripleheader: Green Bay Packers at Chicago Bears, Buffalo Bills at Denver Broncos and Los Angeles Rams at Seattle Seahawks. Texans-Eagles will exclusively stream on Prime Video, while the first two games on Christmas Day will exclusively stream on Netflix.",
       "tweets": []
     },
     {
       "category": "media",
+      "importance": 7,
+      "leadHeadline": "Mike McDaniel to Join Netflix's Christmas Day NFL Coverage",
+      "leadSource": "Front Office Sports · 6h ago",
+      "leadUrl": "https://frontofficesports.com/article/mike-mcdaniel-to-join-netflixs-christmas-day-nfl-coverage/",
+      "summary": "Fired Chargers coach Mike McDaniel will serve as analyst for Netflix's Christmas Day NFL broadcast, adding high-profile talent to the streaming platform's holiday slate.",
+      "article": "Mike McDaniel, fired by the Los Angeles Chargers earlier this month, will debut as an on-air analyst for Netflix's Christmas Day NFL coverage. The move places a prominent offensive mind directly on the streaming platform's biggest sports event of the year, the day Netflix launches its first-ever live NFL broadcast.\n\nMcDaniel's hire underscores Netflix's commitment to deep talent recruitment for its nascent sports portfolio. The streamer has aggressively pursued live sports rights over the past 18 months, and Christmas Day NFL was a marquee acquisition. Pairing a recently departed NFL head coach with established broadcast talent signals that Netflix intends to operate at the network-level standard for commentary depth.\n\nFor McDaniel personally, it's a immediate pivot. Fired mid-season from a franchise that underperformed relative to preseason expectations, he moves into a high-visibility role with no coaching duties, the kind of soft landing that keeps a coach visible and paid while exploring his next opportunity. Network analyst roles have historically been stepping stones back to head coaching.\n\nThe Netflix broadcast itself carries weight beyond McDaniel. The platform is testing whether live NFL can drive sustained viewer acquisition and engagement on a streaming-only platform. If Christmas games track above 15 million concurrent viewers, Netflix will likely bid aggressively in the next NFL media rights cycle.",
+      "tweets": []
+    },
+    {
+      "category": "revenue",
+      "importance": 7,
+      "leadHeadline": "What's a $3 Billion TV Sports Deal Worth if Nobody Has to Pay?",
+      "leadSource": "Sportico · 9h ago",
+      "leadUrl": "https://www.sportico.com/law/analysis/2026/charter-lakers-lawsuit-legal-business-implications-1234961696/",
+      "summary": "Charter Communications sued the Los Angeles Lakers over a $200 million annual TV deal, alleging the franchise wrongfully terminated the contract while shielding its corporate parent from financial liability.",
+      "article": "Charter Communications and three affiliated companies filed suit against the Los Angeles Lakers this week, challenging the termination of a media contract reportedly valued at $200 million annually. At stake is whether a sports franchise can unilaterally walk away from a long-term television agreement while insulating its parent company from damages.\n\nThe dispute centers on structural liability. Charter claims it entered into binding obligations with the Lakers organization and cannot be held accountable for breach while the team itself escapes financial consequence. The lawsuit argues that the Lakers either breached contractual terms or misrepresented conditions under which the deal could be terminated.\n\nThis case will resonate far beyond Los Angeles. Franchise valuations increasingly depend on media rights flexibility. Teams have grown accustomed to renegotiating or walking away from local broadcasting deals when better offers emerge or when in-market conditions change. Charter's lawsuit tests whether cable companies retain enforceable recourse when that happens.\n\nThe $200 million annual figure is substantial but not unprecedented in major-market local TV rights. What makes this case noteworthy is the precedent it sets. If Charter prevails, teams lose leverage to exit underperforming media contracts. If the Lakers win, it establishes that franchise media deals carry fewer protections than league-wide TV packages, which are enforced through collective bargaining structures.\n\nFull terms of the original agreement aren't public. What's clear is that sports media contracts are increasingly contested terrain as streaming disrupts traditional broadcast economics.",
+      "tweets": []
+    },
+    {
+      "category": "contracts",
       "importance": 6,
-      "leadHeadline": "DAZN reportedly exploring potential sale",
-      "leadSource": "Sports Media Watch · 22h ago",
-      "leadUrl": "https://www.sportsmediawatch.com/2026/12/dazn-report-potential-sale/",
-      "summary": "Global sports streaming platform DAZN is exploring a sale as a strategic option, per Reuters reporting. The company has expanded US operations via regional direct-to-consumer offerings.",
-      "article": "DAZN, the global sports streaming platform, is exploring a potential sale as one of its strategic options moving forward, according to reporting by Reuters. The company, which has bolstered its US presence by inking regional direct-to-consumer streaming deals in recent years, has enlisted advisors to evaluate its options as it navigates a competitive and capital-intensive streaming landscape.\n\nDAZN's exploration comes amid industry-wide consolidation pressure in sports media. Streaming platforms have burned significant cash acquiring and retaining sports rights, and profitability remains elusive for most. DAZN holds regional soccer rights in the United States and has built a broader international sports portfolio spanning combat sports, motorsports, and other verticals.\n\nA sale would signal either a strategic investor seeking a sports-heavy streaming footprint or an existing media conglomerate consolidating redundant platforms. The company's US regional strategy, which sidesteps direct competition with ESPN and other national broadcasters, makes it an acquisition target for companies seeking niche sports audiences without the overhead of competing for mainstream sports tentpoles.\n\nNo timeline or expected valuation has been reported, and DAZN may ultimately remain independent. But the exploration underscores the financial pressures facing even well-capitalized streaming sports operators in a market where content rights costs continue to rise and churn remains a persistent challenge.",
+      "leadHeadline": "Jaylen Brown's Anta Deal Adds to NBA Sneaker Shake-Up",
+      "leadSource": "Front Office Sports · 8h ago",
+      "leadUrl": "https://frontofficesports.com/article/jaylen-browns-anta-deal-adds-to-nba-sneaker-shake-up/",
+      "summary": "Jaylen Brown signed with Chinese apparel brand Anta, continuing a shift in the NBA sneaker market away from Nike's traditional dominance. Brown has publicly criticized Nike.",
+      "article": "Jaylen Brown has signed an apparel deal with Anta, the Chinese sportswear company, deepening a trend of NBA stars defecting from Nike to competitors.\n\nBrown's move is not isolated. The past 18 months have seen a marked reshuffling of basketball apparel partnerships, with established stars either negotiating away from Nike or choosing alternatives at contract renewal. Brown's public criticism of Nike prior to the Anta signing signals that this is not a neutral market decision but a deliberate competitive play.\n\nAnta has invested heavily in NBA visibility. The brand has pursued tier-one athletes through aggressive offers, betting that apparel loyalty among young consumers follows player endorsements more than it once did. Nike's historical lock on basketball talent has weakened, in part because Nike's offer structures have stagnated while challengers like Anta have entered the market with fresh capital.\n\nThe broader sneaker category, though, is struggling. Industry observers noted that 2026 saw no breakout lifestyle sneaker hit the mass market, a rarity. Dick's Sporting Goods and Foot Locker reported that the sneaker category is experiencing a \"hangover\" heading into 2027. Brown's Anta deal thus occurs against a backdrop of softening category demand, suggesting the shoe wars are being fought over shrinking total revenue rather than expansion.\n\nFor Brown and other NBA talent, the pitch is simple: Anta pays comparable or better money than Nike, with less institutional friction.",
       "tweets": []
     },
     {
       "category": "media",
       "importance": 5,
-      "leadHeadline": "Shoeless Year: Why There Was No Hit Sneaker in 2026",
-      "leadSource": "Sportico · 10h ago",
-      "leadUrl": "https://www.sportico.com/business/commerce/2026/sneaker-trends-2026-no-mainstream-shoe-1234961288/",
-      "summary": "The lifestyle sneaker market experienced a slowdown in 2025–2026, with no breakout hit shoe emerging as Dick's Sporting Goods and industry observers noted a category \"hangover.\" The dearth follows years of record sneaker sales.",
-      "article": "The sneaker industry recorded an unusual year in 2026: no mass-market hit shoe emerged. Dick's Sporting Goods, which operates both its eponymous chain and Foot Locker, explicitly cited a \"hangover\" in the lifestyle sneaker category when discussing its year-end results. The absence of a breakout model is noteworthy in an industry accustomed to cycles of viral drops and must-have releases.\n\nThe stagnation follows several years of elevated sneaker consumption driven by pandemic-era demand, celebrity endorsements, and limited-edition strategies that created artificial scarcity. Brands including Nike, Adidas, and Puma invested heavily in lifestyle sneaker lines banking on sustained momentum. That momentum has stalled. Foot Locker's inventory challenges and Dick's inventory reset suggest retailers hold excess stock and consumer demand has softened.\n\nThe slowdown has ripple effects on apparel partnerships and athlete endorsement strategies. If lifestyle sneakers no longer command the same retail space or sell-through, brands will adjust spending on signature shoes and collaborations. This creates openings for emerging competitors like Anta and On, which have built alternative performance and lifestyle franchises without relying solely on the blockbuster-drop model.\n\nRetailers and brands are repositioning for 2027, banking on renewed consumer interest or accepting a lower baseline for category performance. For athletes and brands dependent on sneaker revenue, the hangover is a sober reminder that category growth isn't guaranteed.",
+      "leadHeadline": "NBA on Christmas Day: One key storyline for each game",
+      "leadSource": "Sportsnet · 12h ago",
+      "leadUrl": "",
+      "summary": "The NBA has loaded its Christmas Day slate with top MVP candidates, a Finals rematch, and a marquee Kings return. Sportsnet previews the holiday competition.",
+      "article": "The NBA will showcase its MVP contenders and marquee storylines on Christmas Day, with the league stacking games across Thursday and Friday to capitalize on holiday viewership.\n\nSportsnet reports that the slate includes a Finals rematch, top MVP candidates in head-to-head matchups, and a notable return for the Kings. The specifics of which teams and players feature in which games weren't detailed in available reports, but the strategic placement of premium talent on Christmas indicates the league's confidence in sustained holiday viewing numbers.\n\nThis follows Netflix's expansion into live NBA coverage and the NFL's push to dominate the Christmas broadcast window. The NBA, which has traditionally owned the holiday, is reinforcing that positioning by building a schedule around recognizable star power and unresolved narratives from the season.\n\nChristmas basketball has become a revenue event. The games command premium advertising rates, drive merchandise sales, and generate sustained social-media engagement across the holiday weekend. For the NBA, the holiday slate is not an afterthought but a cornerstone of the annual calendar.",
       "tweets": []
     },
     {
-      "category": "labor",
+      "category": "media",
       "importance": 4,
-      "leadHeadline": "Aikman's Criticism of NFL Officials Didn't Violate 'Brady Rules'",
-      "leadSource": "Front Office Sports · 2h ago",
-      "leadUrl": "https://frontofficesports.com/article/aikmans-criticism-of-nfl-officials-didnt-violate-brady-rules/",
-      "summary": "An NFL source confirmed that Troy Aikman's public criticism of officials did not violate the league's policies on broadcaster commentary regarding referees. The \"Brady Rules\" restrict what on-air talent can say about officiating.",
-      "article": "Troy Aikman's recent criticism of NFL officials did not violate the league's guidelines governing broadcaster commentary on refereeing decisions, according to a source who spoke with Front Office Sports. The NFL maintains standing policies informally referred to as the \"Brady Rules,\" which restrict what broadcasters can say about officials and officiating calls during on-air coverage.\n\nAikman, who broadcasts games for Fox, has been an outspoken analyst of refereeing decisions and their impact on game outcomes. The league's confirmation that his remarks fell within acceptable parameters suggests either that Aikman's language stayed within defined bounds or that the NFL determined his commentary qualified as legitimate analytical discussion rather than violation of the policies.\n\nThe \"Brady Rules\" emerged years ago as the NFL attempted to manage broadcaster criticism of officials without imposing outright censorship. They allow analysts to discuss officiating philosophy and decision-making while discouraging personal attacks on referees or inflammatory commentary that could undermine institutional trust in the officiating crew.\n\nAikman's clear from any sanction, the incident underscores the ongoing tension between the league's interest in protecting referee authority and broadcasters' role as independent analysts. As Fox's lead NFL analyst, Aikman carries particular weight in shaping public perception of officiating, making the boundary between criticism and violation a live question for the network and league.",
+      "leadHeadline": "Who will be football's winners and losers in 2027?",
+      "leadSource": "BBC Sport · 4h ago",
+      "leadUrl": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "BBC Sport published predictions for winners and losers across the Premier League, WSL, Europe, and the Women's World Cup heading into 2027.",
+      "article": "BBC Sport released its annual predictions for the upcoming season, identifying likely winners and losers across major football competitions including the Premier League, the Women's Super League, European competitions, and the Women's World Cup.\n\nThe predictions framework allows the outlet to establish benchmarks for the season ahead. By publishing these calls now, early in the calendar year and with significant portions of the season remaining, BBC creates accountability for analysis and provides readers with a roadmap to track narrative development.\n\nSuch predictions pieces are standard year-end or year-opening fare in sports media, particularly in soccer, where the Premier League and European competitions run across calendar boundaries. They serve readers as discussion primers and generate engagement around player and team futures.",
       "tweets": []
     },
     {
-      "category": "leagues",
+      "category": "media",
       "importance": 3,
-      "leadHeadline": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
-      "leadSource": "BBC Sport · 4h ago",
-      "leadUrl": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&amp;at_campaign=rss",
-      "summary": "Brazilian striker Richarlison will depart Tottenham and join Turkish club Trabzonspor on a deal worth up to £10 million starting January 1. The move ends a four-year stint at Spurs.",
-      "article": "Richarlison, the Brazilian striker, is leaving Tottenham Hotspur to join Turkish Super Lig club Trabzonspor in a deal worth up to £10 million, effective January 1. The transfer concludes a four-year tenure at Spurs that produced 24 goals across all competitions but was marked by recurring injury issues and competition for playing time.\n\nRicharlison arrived at Tottenham from Everton in 2022 as a high-profile attacking signing, but injuries have limited his availability and consistency. His departure allows Spurs to clear wages and create squad depth flexibility heading into the second half of the season. For Trabzonspor, the signing brings a proven Premier League striker with international pedigree, though at an age and injury profile that suggests a move to a secondary European league rather than a step up.\n\nThe £10 million fee is modest by modern standards, reflecting both the player's injury history and limited remaining contract value at Tottenham. Richarlison will join a Trabzonspor squad competing in a league with higher wages but lower overall competition than the Premier League, a common trajectory for players seeking regular minutes after European struggles.",
+      "leadHeadline": "Shoeless Year: Why There Was No Hit Sneaker in 2026",
+      "leadSource": "Sportico · 15h ago",
+      "leadUrl": "https://www.sportico.com/business/commerce/2026/sneaker-trends-2026-no-mainstream-shoe-1234961288/",
+      "summary": "The sneaker industry saw no mass-market breakout shoe in 2026, with Dick's and Foot Locker reporting the lifestyle category is experiencing a 'hangover' into 2027.",
+      "article": "Sportico examined an unusual void in the sneaker market: 2026 produced no mass-market hit shoe, a rarity in the lifestyle footwear category. The absence matters because sneaker culture has historically driven youth fashion and athlete endorsement revenue.\n\nDick's Sporting Goods, which operates both its eponymous chain and Foot Locker, attributed the category slowdown to a \"hangover\" entering 2027. That framing suggests oversaturation from prior years or a simple consumer pullback on discretionary footwear spending.\n\nFor athletes like Jaylen Brown and others pursuing apparel deals, this backdrop is relevant context. Shoe deals remain lucrative, but they're being negotiated in a category experiencing reduced consumer appetite. That shifts negotiating leverage toward the athlete, since exclusivity and visibility matter more when overall volume is soft.",
       "tweets": []
     }
   ],
@@ -2381,109 +2391,84 @@
     ],
     "source": "espn"
   },
-  "deals": [
+  "deals": [],
+  "ratings": [
     {
-      "type": "apparel",
-      "parties": "Jaylen Brown ⇄ Anta",
-      "value_usd": null,
-      "term_years": null,
-      "league": "NBA",
-      "headline": "Jaylen Brown signs with Anta, departs Nike partnership",
-      "storyIndex": 0,
-      "blurb": "NBA All-Star Jaylen Brown exited Nike and signed with Chinese apparel brand Anta after publicly criticizing Nike.",
-      "capturedAt": "2026-12-24T20:24:15.952Z"
-    },
-    {
-      "type": "acquisition",
-      "parties": "Trabzonspor ⇄ Richarlison",
-      "value_usd": 12625000,
-      "term_years": null,
-      "league": "SOCCER",
-      "headline": "Richarlison joins Trabzonspor from Tottenham for £10M",
-      "storyIndex": 13,
-      "blurb": "Brazilian striker Richarlison transfers to Turkish Super Lig club Trabzonspor for up to £10 million, ending four-year Tottenham stint.",
-      "capturedAt": "2026-12-24T20:24:15.952Z"
+      "event": "NFL Regular Season through Week 15",
+      "network": "broadcast/cable/streaming combined",
+      "viewers_m": 19.2,
+      "peak_viewers_m": null,
+      "league": "NFL",
+      "storyIndex": 8,
+      "context": "Up 3% from 18.7M last year; highest regular-season average on record heading into Week 16.",
+      "capturedAt": "2026-12-25T02:51:57.070Z"
     }
   ],
-  "ratings": [],
   "ticket_prices": [],
   "sidebar": [
     {
-      "headline": "What's a $3 Billion TV Sports Deal Worth if Nobody Has to Pay?",
-      "source": "Sportico · 2h ago",
-      "article": "The Charter lawsuit against the Lakers isn't just contract dispute noise. It's a structural reckoning for regional sports networks. If a major cable operator can prove that subscriber losses justify an exit, the precedent ripples across every regional sports deal still in force. SportsNet's Lakers contract, worth $200 million annually through 2032, now faces a court test of whether \"long-term\" actually means long-term when the cable model erodes. The case will take months, but the outcome could force networks and operators to renegotiate every similar agreement in the market. For the Lakers, it's a revenue threat. For regional sports as a business model, it's an existential question."
+      "headline": "Premier League: 10 things to look out for this weekend",
+      "source": "The Guardian · 7h ago",
+      "article": "Hull host Liverpool with history favoring the home side, while Manchester United seek to launch their relegation escape. Aston Villa face Leeds in a Champions League qualification battle that echoes the late 1990s when both clubs were climbing the table. Leeds currently lead the form table, sitting fifth vs. Villa's seventh place. The matchup carries stakes beyond the immediate points: a win for either team chips away at the crowded middle tier fighting for European qualification."
     },
     {
-      "headline": "Jaylen Brown's move to Anta signals broader shift in NBA sneaker deals",
-      "source": "Front Office Sports · 1h ago",
-      "article": "Jaylen Brown's departure from Nike to Anta isn't a one-off. It represents a tide change in how NBA players evaluate apparel partnerships. Where Nike once commanded automatic loyalty through marketing reach and prestige, international competitors have closed the gap enough to poach A-tier talent. Brown's public criticism of Nike preceded the move, signaling that frustration with the company's negotiation posture and creative control runs deep. For Anta, the signing validates its US expansion strategy. For Nike, it's a warning that star loyalty is conditional and that athlete autonomy in apparel partnerships has shifted materially."
-    },
-    {
-      "headline": "Shoeless Year: Why There Was No Hit Sneaker in 2026",
-      "source": "Sportico · 10h ago",
-      "article": "Dick's Sporting Goods didn't mince words: the lifestyle sneaker category is in a \"hangover.\" No breakout hit shoe emerged in 2026, a rare drought in an industry accustomed to viral drops and limited-edition cycles. The absence signals that pandemic-era demand surge has cooled and that the scarcity-based business model has exhausted its run. Retailers hold excess inventory, brands are recalibrating spend, and emerging competitors like Anta and On are building alternative narratives that don't rely on the blockbuster drop. For 2027, the question is whether consumer interest rebounds or whether the category accepts a lower baseline for performance."
-    },
-    {
-      "headline": "DAZN exploring sale as streaming sports consolidation pressure mounts",
-      "source": "Sports Media Watch · 22h ago",
-      "article": "DAZN is exploring a sale as a strategic option, per Reuters, signaling the capital-intensive nature of building a standalone sports streaming platform. The company has built US regional soccer rights and international sports verticals, but profitability remains elusive across the streaming sports sector. A sale would likely land DAZN with a larger media conglomerate seeking niche sports audiences or existing sports streamers consolidating redundancy. The move underscores how even well-capitalized operators struggle against rising rights costs and persistent churn in the streaming market."
-    },
-    {
-      "headline": "Troy Aikman's NFL officiating criticism cleared by league",
-      "source": "Front Office Sports · 2h ago",
-      "article": "Troy Aikman's recent public criticism of NFL officials didn't breach the league's \"Brady Rules\" on broadcaster commentary, per an NFL source. The guidelines restrict what on-air talent can say about refereeing, but Aikman's remarks stayed within acceptable analytical bounds. The clearance highlights an ongoing tension between the league's desire to protect referee authority and broadcasters' role as independent analysts. As Fox's lead NFL analyst, Aikman carries significant weight in shaping public perception of officiating, making the boundary between legitimate criticism and violation a persistent question for the network and league."
-    },
-    {
-      "headline": "Richarlison departs Tottenham for Turkish Super Lig move",
+      "headline": "Briton Cameron outpoints Mayer in enthralling title rematch",
       "source": "BBC Sport · 4h ago",
-      "article": "Richarlison, the Brazilian striker, is exiting Tottenham to join Trabzonspor for up to £10 million, effective January 1. The move ends a four-year Spurs tenure marked by injury setbacks and competition for playing time. At 27, Richarlison's transfer to Turkey represents a lateral move to a league with higher wages but lower competition, a common trajectory for Premier League players seeking regular minutes. For Tottenham, the sale clears wages and creates squad flexibility. For Trabzonspor, it's a proven striker signing that boosts immediate attacking depth."
+      "article": "Chantelle Cameron of Great Britain retained her unified light-middleweight world titles by outpointing American rival Mikaela Mayer in Dubai. The rematch proved enthralling, with Cameron defending her belts against a fighter she had previously defeated. The contest underscores the depth of the light-middleweight division and Cameron's ability to navigate high-stakes rematches."
+    },
+    {
+      "headline": "One dinner changed everything for Giants Malik Nabers-J.J. McCarthy connection",
+      "source": "NY Post Sports · 1h ago",
+      "article": "New York Giants receiver Malik Nabers and quarterback J.J. McCarthy deepened their on-field connection after a private dinner sparked chemistry. The two were observed in deep conversation after Thursday's practice, suggesting the kind of off-field bonding that often precedes improved quarterback-receiver timing. Such relationships can stabilize a young quarterback's performance and elevate receiver production."
+    },
+    {
+      "headline": "The NHL Has Plenty of Reasons to Celebrate This Holiday Season",
+      "source": "Deadspin · 3h ago",
+      "article": "While the Toronto Maple Leafs bring their fans down, the NHL has plenty to celebrate. Connor McDavid's brilliance, Matthew Schaefer's breakout play, and several rising teams offer reasons for optimism heading into the stretch run. The league is experiencing a talent refresh that makes the postseason race more competitive than in recent years."
+    },
+    {
+      "headline": "Jake Paul vs. KSI Is the Only Fight That Makes Sense Now",
+      "source": "Deadspin · 3h ago",
+      "article": "After another knockout loss, Jake Paul should exit serious boxing and pursue the long-awaited showdown against KSI. The fight makes commercial sense, draws both fighters' fanbases, and places Paul back in the exhibition-level boxing where his brand thrives. Continuing to pursue credible heavyweight opposition has only damaged Paul's standing in serious boxing circles."
+    },
+    {
+      "headline": "DAZN reportedly exploring potential sale",
+      "source": "Sports Media Watch · 1d ago",
+      "article": "Global sports streaming company DAZN is exploring a sale as one of its strategic options moving forward, per Reuters. The company has bolstered its U.S. operations through regional direct-to-consumer streaming investments but faces pressure to demonstrate profitability. A sale would reshape the sports streaming landscape and test investor appetite for standalone sports media platforms."
     }
   ],
   "poll": {
-    "question": "Which factor poses the biggest threat to regional sports networks in 2027?",
+    "question": "Which NFL Christmas Day broadcaster will draw the larger audience?",
     "options": [
-      "Cable operators using subscriber losses to exit long-term deals",
-      "Cord-cutting eroding affiliate fee revenue further",
-      "Streaming platforms undercutting regional rights prices",
-      "Competition for local sports audience attention from fantasy and betting apps"
+      "Netflix (McDaniel and original broadcast team)",
+      "Traditional network broadcast (CBS/FOX)",
+      "Both will perform roughly equally",
+      "Hard to predict without seeing the matchups"
     ]
   },
   "predictions": [
     {
-      "statement": "Charter's lawsuit against the Lakers reaches a settlement within 18 months that reduces the annual TV deal value by 15–25 percent.",
+      "statement": "NFL viewership will exceed 20M average for the playoffs, the first time in history.",
       "probability": 62,
-      "rationale": "Full litigation is costly for both parties. Charter has leverage (subscriber data), and SportsNet has inventory risk. A middle-ground settlement reduces future fight-outs over similar regional deals. Early resolution benefits both sides more than a years-long court battle."
+      "rationale": "The 19.2M regular-season average through Week 15 is already the highest on record. Playoff games typically spike 15-20% over regular-season baselines. A 20M+ average would require only a 4-5% playoff bump, which is conservative given historical trends."
     },
     {
-      "statement": "By end of 2027, at least two more NBA stars sign with non-Nike apparel brands following Jaylen Brown's move to Anta.",
+      "statement": "Charter Communications will prevail in the Lakers media rights lawsuit or reach a settlement favorable to the cable company.",
+      "probability": 55,
+      "rationale": "Media rights litigation historically favors the platform provider when franchise liability clauses are strong. However, the Lakers' corporate structure and valuation give them leverage to settle. The uncertainty stems from limited public information on the original contract terms."
+    },
+    {
+      "statement": "Anta will sign at least one more top-10 NBA player to an apparel deal in the next 12 months.",
       "probability": 71,
-      "rationale": "Brown's departure signals Nike's negotiating position has weakened and that international brands have closed the competitive gap. Athletes routinely follow peer moves in apparel, especially when accompanied by public friction with the incumbent. Anta and On have capital and ambition to accelerate poaching."
+      "rationale": "Jaylen Brown's move signals Anta's willingness to pay premium rates and challenge Nike's hegemony. The sneaker category downturn means total apparel spending is shifting rather than expanding, making star player acquisitions competitive. Anta has shown capital and strategic intent."
     },
     {
-      "statement": "The lifestyle sneaker category records flat-to-declining revenue in 2027 compared to 2026.",
-      "probability": 54,
-      "rationale": "Dick's explicit \"hangover\" language and absence of a 2026 breakout hit suggest genuine category softness, not just inventory correction. Consumer demand resets take 12–18 months to reverse. Some recovery is possible if brands execute compelling drops, but odds favor continued pressure through mid-2027."
-    },
-    {
-      "statement": "DAZN completes a sale or majority stake acquisition by end of 2027.",
+      "statement": "Netflix's Christmas Day NFL broadcast will average above 15M concurrent viewers.",
       "probability": 48,
-      "rationale": "Strategic exploration often leads to sale, but streaming sports buyers are few and valuations are contested. DAZN may remain independent if asking price is too high or if management believes profitability improves with time. The company has enough cash runway to wait, lowering urgency to sell quickly."
+      "rationale": "Netflix has never aired live NFL before, so viewership is a live experiment. Holiday viewership tends to be strong, but streaming platforms typically fragment audiences compared to traditional broadcast. McDaniel's hiring suggests Netflix expects strong performance, but converting cable viewers to streaming-only remains uncertain."
     }
   ],
-  "injuries": [
-    {
-      "player": "Ajay Mitchell",
-      "team": "Oklahoma City Thunder",
-      "league": "NBA",
-      "position": "G",
-      "status": "OUT",
-      "injury": "Knee ligament damage",
-      "timeline": "Out for season",
-      "source": "The Guardian",
-      "impact": "Loss of Mitchell removes a rotation guard from OKC's pace-and-space system and compounds the team's injury attrition.",
-      "storyIndex": 3
-    }
-  ],
+  "injuries": [],
   "picks": [
     {
       "type": "moneyline",
@@ -5917,22 +5902,14 @@
       "_pendingGrade": true
     }
   ],
-  "updatedAt": "2026-04-23T18:45:00Z",
+  "updatedAt": "2026-04-23T14:30:00Z",
   "highlights": [
     {
-      "league": "NBA",
-      "title": "LeBron vs KD EPIC 2012 Finals Rematch On Christmas Day | NBA Classic Game",
-      "videoId": "ozLXtSGQJ5I",
-      "thumbnail": "https://img.youtube.com/vi/ozLXtSGQJ5I/mqdefault.jpg",
-      "timeAgo": "1h ago",
-      "isFallback": false
-    },
-    {
       "league": "NFL",
-      "title": "‘Pure hatred’ 🍿 Courtney Cronin on Packers-Bears rivalry and what to expect on Christmas | Big Day",
-      "videoId": "P_memHmsG6k",
-      "thumbnail": "https://img.youtube.com/vi/P_memHmsG6k/mqdefault.jpg",
-      "timeAgo": "1h ago",
+      "title": "Who's in? Who's out? 🔍 Herm Edwards evaluates AFC &amp; NFC + Bo Nix's Christmas surprise | SportsCenter",
+      "videoId": "lCpcRcrXmeM",
+      "thumbnail": "https://img.youtube.com/vi/lCpcRcrXmeM/mqdefault.jpg",
+      "timeAgo": "2h ago",
       "isFallback": false
     },
     {
@@ -5945,18 +5922,10 @@
     },
     {
       "league": "NHL",
-      "title": "Santa's got FIREPOWER 💥",
-      "videoId": "GlPEGcRZ8uo",
-      "thumbnail": "https://img.youtube.com/vi/GlPEGcRZ8uo/mqdefault.jpg",
-      "timeAgo": "2h ago",
-      "isFallback": false
-    },
-    {
-      "league": "WNBA",
-      "title": "Year TWO ended with a championship 🏆💜",
-      "videoId": "VMip6gZOvQ4",
-      "thumbnail": "https://img.youtube.com/vi/VMip6gZOvQ4/mqdefault.jpg",
-      "timeAgo": "3h ago",
+      "title": "CMJ: Le Canada gagnera-t-il l'or?",
+      "videoId": "mpt-9L7kfLc",
+      "thumbnail": "https://img.youtube.com/vi/mpt-9L7kfLc/mqdefault.jpg",
+      "timeAgo": "7h ago",
       "isFallback": false
     },
     {
@@ -5964,11 +5933,35 @@
       "title": "Premier League weekend preview 🍿 + VAR controversies | ESPN FC",
       "videoId": "0Ktwu5jWLwc",
       "thumbnail": "https://img.youtube.com/vi/0Ktwu5jWLwc/mqdefault.jpg",
-      "timeAgo": "2h ago",
+      "timeAgo": "9h ago",
       "isFallback": false
     }
   ],
   "reels": [
+    {
+      "league": "NFL",
+      "title": "Who's in? Who's out? 🔍 Herm Edwards evaluates AFC &amp; NFC + Bo Nix's Christmas surprise | SportsCenter",
+      "videoId": "lCpcRcrXmeM",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-25T00:48:37+00:00",
+      "link": "https://www.youtube.com/watch?v=lCpcRcrXmeM"
+    },
+    {
+      "league": "NFL",
+      "title": "TOP priorities for the Miami Dolphins entering 2027 | Move the Sticks",
+      "videoId": "1GT8653PFGg",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-24T21:00:32+00:00",
+      "link": "https://www.youtube.com/watch?v=1GT8653PFGg"
+    },
+    {
+      "league": "NHL",
+      "title": "CMJ: Le Canada gagnera-t-il l'or?",
+      "videoId": "mpt-9L7kfLc",
+      "author": "NHL",
+      "pubDate": "2026-12-24T20:00:35+00:00",
+      "link": "https://www.youtube.com/watch?v=mpt-9L7kfLc"
+    },
     {
       "league": "NFL",
       "title": "‘Pure hatred’ 🍿 Courtney Cronin on Packers-Bears rivalry and what to expect on Christmas | Big Day",
@@ -5976,14 +5969,6 @@
       "author": "NFL on ESPN",
       "pubDate": "2026-12-24T19:34:05+00:00",
       "link": "https://www.youtube.com/watch?v=P_memHmsG6k"
-    },
-    {
-      "league": "NBA",
-      "title": "LeBron vs KD EPIC 2012 Finals Rematch On Christmas Day | NBA Classic Game",
-      "videoId": "ozLXtSGQJ5I",
-      "author": "NBA",
-      "pubDate": "2026-12-24T19:00:40+00:00",
-      "link": "https://www.youtube.com/watch?v=ozLXtSGQJ5I"
     },
     {
       "league": "NFL",
@@ -6000,14 +5985,6 @@
       "author": "NFL on ESPN",
       "pubDate": "2026-12-24T18:30:30+00:00",
       "link": "https://www.youtube.com/watch?v=Yf63x0AdyNw"
-    },
-    {
-      "league": "NBA",
-      "title": "Cooper Flagg rises into the top five of Shaun Powell’s Kia NBA MVP Ladder!",
-      "videoId": "n6RtRlmjUqA",
-      "author": "NBA",
-      "pubDate": "2026-12-24T18:06:58+00:00",
-      "link": "https://www.youtube.com/watch?v=n6RtRlmjUqA"
     },
     {
       "league": "NHL",
@@ -6027,59 +6004,11 @@
     },
     {
       "league": "SOCCER",
-      "title": "Vinicius Junior linked with Arsenal 👀 Does he fit Arteta’s style of play? | ESPN FC",
+      "title": "‘This would be perfect for Arsenal’ 👀 Stevie on the possibility of Vini Jr. going on loan | ESPN FC",
       "videoId": "NjKMuyujcp0",
       "author": "ESPN FC",
       "pubDate": "2026-12-24T17:58:01+00:00",
       "link": "https://www.youtube.com/watch?v=NjKMuyujcp0"
-    },
-    {
-      "league": "NBA",
-      "title": "He couldn’t believe his uncle got him Spurs tickets for Christmas! 🥲🎄 (via getevenwithsteven/TT)",
-      "videoId": "ixPJ82-4iCc",
-      "author": "NBA",
-      "pubDate": "2026-12-24T17:49:45+00:00",
-      "link": "https://www.youtube.com/watch?v=ixPJ82-4iCc"
-    },
-    {
-      "league": "NBA",
-      "title": "Nothing better than hearing this after you shoot 😮‍💨 (via pat.puente/IG)",
-      "videoId": "YycCLOWVuOM",
-      "author": "NBA",
-      "pubDate": "2026-12-24T17:48:20+00:00",
-      "link": "https://www.youtube.com/watch?v=YycCLOWVuOM"
-    },
-    {
-      "league": "NBA",
-      "title": "On The Nice List 🎁 (via _beautiful_ambitions_/IG)",
-      "videoId": "5tpklhlYqBU",
-      "author": "NBA",
-      "pubDate": "2026-12-24T17:47:41+00:00",
-      "link": "https://www.youtube.com/watch?v=5tpklhlYqBU"
-    },
-    {
-      "league": "NBA",
-      "title": "&quot;...I’m like man, I’m going to do that one day.” 🥹",
-      "videoId": "WzifIySGj_M",
-      "author": "NBA",
-      "pubDate": "2026-12-24T17:47:05+00:00",
-      "link": "https://www.youtube.com/watch?v=WzifIySGj_M"
-    },
-    {
-      "league": "NBA",
-      "title": "Amen Thompson’s reaction to the huge Jae’Sean Tate dunk 😭",
-      "videoId": "-kp-w-yPzAo",
-      "author": "NBA",
-      "pubDate": "2026-12-24T17:46:03+00:00",
-      "link": "https://www.youtube.com/watch?v=-kp-w-yPzAo"
-    },
-    {
-      "league": "NBA",
-      "title": "A Kobe Christmas classic from 2007 😭",
-      "videoId": "PLUl5QJ_DPg",
-      "author": "NBA",
-      "pubDate": "2026-12-24T17:45:21+00:00",
-      "link": "https://www.youtube.com/watch?v=PLUl5QJ_DPg"
     },
     {
       "league": "NFL",
@@ -6130,36 +6059,12 @@
       "link": "https://www.youtube.com/watch?v=DbGDAJQP-tE"
     },
     {
-      "league": "WNBA",
-      "title": "Year TWO ended with a championship 🏆💜",
-      "videoId": "VMip6gZOvQ4",
-      "author": "WNBA",
-      "pubDate": "2026-12-24T17:00:03+00:00",
-      "link": "https://www.youtube.com/watch?v=VMip6gZOvQ4"
-    },
-    {
-      "league": "NFL",
-      "title": "Can the Chiefs fix their struggles? + Christmas Day matchup previews 🏈 | First Take",
-      "videoId": "6tKcyp7jHuE",
-      "author": "NFL on ESPN",
-      "pubDate": "2026-12-24T16:59:28+00:00",
-      "link": "https://www.youtube.com/watch?v=6tKcyp7jHuE"
-    },
-    {
       "league": "SOCCER",
       "title": "REACTION: Pro Ref chief says Gyokeres’ handball vs. Man City should have been a penalty | ESPN FC",
       "videoId": "3gtbpinwR7g",
       "author": "ESPN FC",
       "pubDate": "2026-12-24T16:50:06+00:00",
       "link": "https://www.youtube.com/watch?v=3gtbpinwR7g"
-    },
-    {
-      "league": "NFL",
-      "title": "Who will have a bigger impact in Packers vs. Bears: Micah Parsons or Jeffery Simmons? | First Take",
-      "videoId": "gzg7so1OgZs",
-      "author": "NFL on ESPN",
-      "pubDate": "2026-12-24T16:47:53+00:00",
-      "link": "https://www.youtube.com/watch?v=gzg7so1OgZs"
     },
     {
       "league": "SOCCER",
@@ -6226,68 +6131,12 @@
       "link": "https://www.youtube.com/watch?v=9TfDgRPI3_Q"
     },
     {
-      "league": "NHL",
-      "title": "Batted with the KNOB and the BLOCKER! 🤯",
-      "videoId": "xeRZxeauIXA",
-      "author": "NHL",
-      "pubDate": "2026-12-23T20:00:18+00:00",
-      "link": "https://www.youtube.com/watch?v=xeRZxeauIXA"
-    },
-    {
-      "league": "WNBA",
-      "title": "Making memories and making history in year ONE 👏",
-      "videoId": "Yqr0rgmGOIM",
-      "author": "WNBA",
-      "pubDate": "2026-12-23T17:00:16+00:00",
-      "link": "https://www.youtube.com/watch?v=Yqr0rgmGOIM"
-    },
-    {
-      "league": "WNBA",
-      "title": "The 5x MVP club has ONE member 🖐️",
-      "videoId": "HzEhN4dsiaI",
-      "author": "WNBA",
-      "pubDate": "2026-12-22T17:00:35+00:00",
-      "link": "https://www.youtube.com/watch?v=HzEhN4dsiaI"
-    },
-    {
-      "league": "WNBA",
-      "title": "A golden summer to remember 🥇",
-      "videoId": "lnKaNjEaTnE",
-      "author": "WNBA",
-      "pubDate": "2026-12-21T17:52:06+00:00",
-      "link": "https://www.youtube.com/watch?v=lnKaNjEaTnE"
-    },
-    {
-      "league": "WNBA",
-      "title": "&quot;Season 30 brought the action AND the fun 🤣🤣🤣",
-      "videoId": "EoWjjLcWv94",
-      "author": "WNBA",
-      "pubDate": "2026-12-20T17:00:04+00:00",
-      "link": "https://www.youtube.com/watch?v=EoWjjLcWv94"
-    },
-    {
-      "league": "WNBA",
-      "title": "The wait was finally over 🙌",
-      "videoId": "4eKdTHG68Yc",
-      "author": "WNBA",
-      "pubDate": "2026-12-19T17:07:56+00:00",
-      "link": "https://www.youtube.com/watch?v=4eKdTHG68Yc"
-    },
-    {
-      "league": "WNBA",
-      "title": "Inspired by the Bay, designed for the stars 🌉⭐",
-      "videoId": "UElAHwAihmk",
-      "author": "WNBA",
-      "pubDate": "2026-12-17T19:58:23+00:00",
-      "link": "https://www.youtube.com/watch?v=UElAHwAihmk"
-    },
-    {
-      "league": "WNBA",
-      "title": "The mics were ON and the personalities were out 🤣",
-      "videoId": "TTnS2bqnoJw",
-      "author": "WNBA",
-      "pubDate": "2026-12-17T17:00:38+00:00",
-      "link": "https://www.youtube.com/watch?v=TTnS2bqnoJw"
+      "league": "MLB",
+      "title": "MLB Players vs Cricket Stars (MLBx Mumbai ft. Deepak Chahar and Radha Yadav)",
+      "videoId": "KI8TazY9YVw",
+      "author": "MLB",
+      "pubDate": "2026-12-01T01:00:10+00:00",
+      "link": "https://www.youtube.com/watch?v=KI8TazY9YVw"
     }
   ]
 }
