@@ -1,73 +1,71 @@
 {
   "clusters": [
     {
-      "category": "leagues",
+      "category": "labor",
+      "importance": 8,
+      "leadHeadline": "Lightning suspending Kucherov after interaction with head coach Cooper",
+      "leadSource": "Sportsnet · 2h ago",
+      "leadUrl": "",
+      "summary": "Nikita Kucherov suspended indefinitely without pay after a bench confrontation with Jon Cooper during Tuesday's 5-4 shootout loss to Nashville, with the Lightning now seeking a trade for the Hart Trophy-winning winger.",
+      "article": "The Tampa Bay Lightning suspended Nikita Kucherov indefinitely Wednesday after a heated bench exchange with head coach Jon Cooper during Tuesday night's 5-4 shootout loss to the Nashville Predators. The incident occurred as Kucherov sat out the shootout rotation, extending a season-long absence from tiebreaker situations.\n\n\"Nikita Kucherov's recent behaviour has fallen short of the standards our organization has established,\" GM Julien BriseBois said in a statement. \"He has been suspended without pay and instructed to remain away from the team until a suitable trade can be arranged.\"\n\nKucherov, 33, has 13 goals and 42 points in 33 games this season while playing on an expiring contract. He requested a trade in November after negotiations on an extension stalled. The 2026 Hart Trophy winner was the Lightning's leading scorer before the suspension cut him from the roster.\n\nCooper has not participated in the shootout this season, citing confidence and recent performance. The confrontation marks an escalation in tensions that have simmered since Kucherov went public with his trade request three weeks ago. Multiple sources confirmed the suspension to Sportsnet's Elliotte Friedman.",
+      "tweets": [
+        {
+          "url": "https://twitter.com/FriedgeHNIC/status/2138374905175662724",
+          "html": "<blockquote class=\"twitter-tweet\" align=\"left\" data-dnt=\"true\" data-theme=\"dark\"><p lang=\"en\" dir=\"ltr\">There is a developing story out of Tampa Bay.<br><br>According to multiple sources, the Lightning are suspending Nikita Kucherov following last night’s interaction with head coach Jon Cooper during the shootout against Nashville.<br><br>Waiting for full details, but it is possible Kucherov…</p>&mdash; Elliotte Friedman (@FriedgeHNIC) <a href=\"https://x.com/FriedgeHNIC/status/2138374905175662724?ref_src=twsrc%5Etfw\">December 30, 2026</a></blockquote>\n\n",
+          "author_name": "Elliotte Friedman",
+          "author_url": "https://x.com/FriedgeHNIC",
+          "dateMs": 1798588800000
+        }
+      ]
+    },
+    {
+      "category": "contracts",
       "importance": 7,
-      "leadHeadline": "Utah vs. Miami Playoff Showdown Pits Contrasting NILRebels",
-      "leadSource": "Sportico · 1h ago",
-      "leadUrl": "https://www.sportico.com/leagues/college-sports/2026/utah-miami-college-football-playoff-nil-history-1234961861/",
-      "summary": "No. 2 Utah brings a 13-0 record and $18-22M NIL roster to the Fiesta Bowl Wednesday against 7-seed Miami, whose $44-50M collective dwarfs the Utes' budget yet made them playoff favorites.",
-      "article": "No. 2 Utah faces 7-seed Miami in the Fiesta Bowl, kicking off Wednesday at 7:30 p.m. ET. The matchup pits starkly different financial blueprints against each other. Utah finished the 2026 regular season 13–0, and the Utes are undefeated in the regular season for the first time since 2008. All that with an estimated $18-22 million NIL roster budget. Miami, meanwhile, spent an estimated $44-50 million on its roster, anchored by quarterback Darian Mensah, who rewarded the massive investment with a Heisman finalist season. The spending gap—nearly 2.5 times Utah's total—underscores how the modern playoff era treats cash. Yet despite Utah's undefeated record and higher seed, Miami enters as a slight favorite. The winner advances to the semifinals.",
+      "leadHeadline": "Klint Kubiak offers three-word sign of optimism on Maxx Crosby's return",
+      "leadSource": "NY Post Sports · just now",
+      "leadUrl": "https://nypost.com/2026/12/30/sports/raiders-klint-kubiak-optimistic-maxx-crosby-return/",
+      "summary": "Raiders coach Klint Kubiak signaled optimism on Maxx Crosby's availability, saying 'Yes, I do' when asked about the defensive end's chances of returning. Crosby has been a linchpin of Las Vegas's defense this season.",
+      "article": "Las Vegas Raiders coach Klint Kubiak offered an encouraging update on Maxx Crosby's status Wednesday, responding with a simple affirmative when asked about the defensive end's likelihood of returning to the field. Crosby is a foundational piece of the Raiders' pass rush and has been critical to their defensive performance. The brief but optimistic assessment from Kubiak suggests the team expects Crosby to be available sooner rather than later, though no specific timeline was provided. Crosby's return would be a boost to a Raiders defensive unit that has relied heavily on his edge-rushing ability throughout the season. The team has been cautious with injuries, and Kubiak's measured confidence indicates internal optimism about recovery and availability for upcoming contests.",
+      "tweets": []
+    },
+    {
+      "category": "media",
+      "importance": 7,
+      "leadHeadline": "Netflix Streams Sports Live, so Why a Delay for Saudi Tennis Slam?",
+      "leadSource": "Sportico · 2h ago",
+      "leadUrl": "https://www.sportico.com/leagues/tennis/2026/netflix-live-sports-streaming-delay-six-kings-saudi-arabia-1234961866/",
+      "summary": "Netflix's feed of the Six Kings Slam tennis final in Riyadh has experienced persistent delays, with viewers watching up to five minutes behind live action. The streaming platform has not publicly explained the technical issues affecting the event.",
+      "article": "Netflix's live stream of the Six Kings Slam tennis final from Riyadh has suffered consistent delays throughout the tournament, with fans watching upward of five minutes behind play, Sportico reported Wednesday. When Lorenzo Musetti won the opening game of the final, Netflix viewers didn't see it in real time. The streaming platform has not publicly addressed the lag or its causes. While technical challenges are possible in international sports broadcasting, particularly from Saudi Arabia, the delays raise questions about Netflix's preparedness for live tennis coverage. This is a critical moment for the streaming giant as it ramps up sports offerings globally, and performance issues on a marquee event undermine confidence in its ability to execute live sports at scale. The delays affect the viewing experience for a premium audience and complicate Netflix's pitch as a sports broadcaster going forward.",
       "tweets": []
     },
     {
       "category": "media",
       "importance": 6,
-      "leadHeadline": "The NBA is Becoming a Playground for Private Capital",
-      "leadSource": "Front Office Sports · 2h ago",
-      "leadUrl": "https://frontofficesports.com/article/nba-becoming-playground-private-capital/",
-      "summary": "Private equity and alternative capital sources are increasingly shaping NBA team ownership and operations, raising questions about when institutional money will reach a saturation point in the league.",
-      "article": "The NBA's ownership landscape is shifting as private capital from hedge funds, family offices, and alternative investment vehicles flows into team stakes and operational control. Front Office Sports reports that the question animating league observers is straightforward: when does the influx of non-traditional ownership capital hit a ceiling?\n\nThis follows record team valuations in 2026. The Seattle Seahawks (NFL) sold for $9.612 billion in August under Vinod Khosla's family control, 59% higher than Josh Harris' group paid for the Washington Commanders in 2023. Similar momentum has swept the NBA, where ownership turnover and capital infusions have accelerated.\n\nPrivate capital has traditionally approached sports ownership cautiously, viewing teams as illiquid, operationally complex assets with limited exit paths. That calculus has shifted. Rising team valuations, media rights deal momentum, and expanded playoff revenue have made ownership stakes more attractive to institutional investors who view sports franchises as diversified holdings within larger portfolios.\n\nThe structural question is not whether private capital will continue entering the NBA, but how much of the league's ownership base can absorb alternative capital before governance, operational culture, and competitive balance face material pressure. The traditional model of billionaire owner-operators exercising direct control is becoming one option among several.\n\nWhat happens when private equity becomes the majority stakeholder class remains uncharted territory for the league.",
+      "leadHeadline": "ESPN Faces Blowback After Cutting Away From Pop-Tarts Bowl 'Snackrifice'",
+      "leadSource": "Front Office Sports · 1h ago",
+      "leadUrl": "https://frontofficesports.com/article/espn-faces-blowback-cutting-pop-tarts-bowl-snackrifice/",
+      "summary": "ESPN drew criticism for cutting away from the Pop-Tarts Bowl during the game's branded 'Snackrifice' segment, prompting a Change.org petition calling for the network to stop airing the game. The incident highlights ongoing tension around branded college football content.",
+      "article": "ESPN faced viewer backlash after cutting away from the Pop-Tarts Bowl during a branded segment called the 'Snackrifice,' according to Front Office Sports. The move prompted a Change.org petition demanding the network cease broadcasting the game entirely. The Pop-Tarts Bowl partnership exemplifies the growing tension between college football's need for sponsorship revenue and viewer expectations for uninterrupted game coverage. Branded moments designed to highlight sponsor activations have become more frequent in college sports, and the blowback suggests a threshold has been crossed for some audiences. ESPN's decision to cut away likely reflected either production issues or editorial judgment about the segment's value, but the negative reaction underscores how heavily scrutinized every broadcast decision has become. For bowl games competing for viewership, losing audience trust through perceived overcommercialization is a genuine risk as fans increasingly have alternative entertainment options.",
       "tweets": []
     },
     {
       "category": "labor",
       "importance": 5,
-      "leadHeadline": "MLB Lockout: A Legal Deadline and $300M in Potential Bonuses Loom",
-      "leadSource": "Front Office Sports · 2h ago",
-      "leadUrl": "https://frontofficesports.com/article/mlb-lockout-a-legal-deadline-and-300m-in-potential-bonuses-loom/",
-      "summary": "Two critical dates in baseball's ongoing work stoppage are approaching, with $300 million in potential performance bonuses at stake as a legal deadline nears.",
-      "article": "Major League Baseball's lockout has entered a phase defined by concrete legal and financial deadlines. Front Office Sports reports that two key dates are looming, and $300 million in potential performance bonuses hang in the balance.\n\nThe specific mechanics of the bonus structure and the legal calendar are not fully detailed in available reports, but the presence of a $300 million pool tied to a deadline signals that owner-player negotiations have entered a phase where individual player compensation claims and team incentive structures are becoming central to resolution talks.\n\nMLB lockouts typically hinge on collective bargaining issues: minimum salaries, revenue sharing, arbitration eligibility, and free agency thresholds. The emergence of a specific bonus deadline suggests the league and the union may be negotiating around how existing contractual obligations and incentive structures interact with any new CBA framework.\n\nThe legal deadline indicates that absent a resolution, there may be arbitration, court intervention, or automatic triggering of penalty clauses that could reshape negotiating leverage for both sides.\n\nNo new CBA has been announced, and the work stoppage remains unresolved.",
+      "leadHeadline": "Packers Zaire Franklin issued fine for tackle that hurt Bears Kyle Monangai",
+      "leadSource": "CBS Sports · just now",
+      "leadUrl": "https://www.cbssports.com/nfl/news/packers-zaire-franklin-issued-fine-tackle-bears-kyle-monangai/",
+      "summary": "Green Bay linebacker Zaire Franklin was fined for a tackle that caused Chicago running back Kyle Monangai to suffer a sprained MCL. The hit prompted debate over whether the contact crossed the line into dirty play.",
+      "article": "The NFL fined Green Bay Packers linebacker Zaire Franklin for a tackle that injured Chicago Bears running back Kyle Monangai, who suffered a sprained MCL on the play. The hit drew scrutiny from some observers who questioned whether Franklin's technique violated the league's player safety standards. Monangai's injury removes a contributor from Chicago's backfield during a critical stretch of the season. The fine represents the NFL's judgment on the tackle, though the debate over its severity persisted among analysts and fans. For Franklin, the penalty adds to the cumulative cost of aggressive defensive play in an era of heightened safety enforcement. For the Bears, the loss of Monangai's availability complicates their offensive game plan heading forward.",
       "tweets": []
     },
     {
-      "category": "leagues",
-      "importance": 4,
-      "leadHeadline": "That's what we needed: Maple Leafs soar in Gerard Gallant's debut",
-      "leadSource": "Sportsnet · 10h ago",
-      "leadUrl": "",
-      "summary": "New Toronto Maple Leafs coach Gerard Gallant delivered an immediate impact in his debut behind the bench Tuesday, with the team's performance visibly different from recent games.",
-      "article": "Gerard Gallant had minimal time to prepare for his first game as Toronto Maple Leafs head coach. He arrived just in time for puck drop on Tuesday. His presence alone, Sportsnet reports, was enough to produce a noticeable shift in the team's performance.\n\nGallant, returning to the NHL coaching ranks after his tenure with the Vegas Golden Knights and New York Rangers, brings a reputation for defensive structure and player accountability. The Leafs, struggling through the season's first half, showed marked improvement in pace, discipline, and execution in Gallant's opener.\n\nThe team's response to a new coach in the first game is partly novelty and energy, partly the product of simplified systems and expectations reset. Whether the Gallant effect sustains depends on consistent application of his coaching philosophy and roster buy-in over a longer sample.\n\nToronto remains in rebuilding mode after years of playoff disappointment. Gallant's hire signals the organization's commitment to turning the season around and establishing a foundation for playoff contention.",
-      "tweets": []
-    },
-    {
-      "category": "media",
-      "importance": 3,
-      "leadHeadline": "32 Sports Media Rising Stars of 2026",
-      "leadSource": "Front Office Sports · 5h ago",
-      "leadUrl": "https://frontofficesports.com/article/32-rising-stars-sports-media/",
-      "summary": "Front Office Sports spotlights 32 emerging sports media personalities across network booths, local newsrooms, and creator platforms.",
-      "article": "Front Office Sports has compiled a list of 32 rising stars in sports media, recognizing emerging talent across traditional broadcasters, local news operations, and digital creator platforms. The group reflects the diversification of sports media careers beyond the established network hierarchy.\n\nThe list spans on-air talent, behind-the-scenes producers, and digital personalities building audiences independently. It underscores the expansion of sports journalism and commentary pathways: network positions remain prestigious, but streaming platforms, Substack, YouTube, and TikTok have created alternative routes to influence and income.\n\nThe 2026 cohort also reflects ongoing audience fragmentation. Younger viewers increasingly consume sports media through clips, podcast clips, and creator feeds rather than linear broadcasts. Networks and leagues are investing in personalities who can bridge those spaces.\n\nThe list serves as a snapshot of the talent pipeline in sports media, highlighting individuals who are building sustainable careers outside the traditional ESPN-network-local-news pyramid.",
-      "tweets": []
-    },
-    {
-      "category": "media",
-      "importance": 2,
-      "leadHeadline": "A Three-Act Radio Play: L.A.s Crowded Sports Talk Scene",
-      "leadSource": "Sports Media Watch · 2h ago",
-      "leadUrl": "https://www.sportsmediawatch.com/2026/12/los-angeles-audio-radio-local-national-stations-2026/",
-      "summary": "Los Angeles sports radio is navigating a crowded marketplace, with longstanding criticism of local fan engagement coexisting with expanded media options and formats.",
-      "article": "Sports Media Watch examines the dynamics of Los Angeles sports radio, a market historically criticized for inconsistent fan engagement and sparse attendance at major events. Upper-level seats at Dodger Stadium remain empty, and Lakers games routinely feature late arrivals despite star-studded rosters, feeding the narrative that L.A. fandom is casual by default.\n\nYet the radio landscape is crowded, with multiple stations competing for sports talk audience share and time slots. The article frames the scene as a three-act structure, examining how the market's lay-back reputation coexists with active media competition.\n\nThe dynamics reflect a broader pattern in major media markets: the same city can sustain multiple sports radio voices while simultaneously displaying uneven fan attendance and engagement at live events. Media consumption and ticket-buying behavior follow different patterns.\n\nL.A.'s sports talk scene remains a bellwether for how markets balance traditional local radio loyalty, national streaming alternatives, and regional sports networks in real time.",
-      "tweets": []
-    },
-    {
-      "category": "media",
-      "importance": 1,
-      "leadHeadline": "Ruthless Anderson books spot in 11th quarter-final",
-      "leadSource": "BBC Sport · 1h ago",
-      "leadUrl": "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o?at_medium=RSS&amp;at_campaign=rss",
-      "summary": "Two-time PDC World Darts Championship champion Gary Anderson advanced to his 11th quarter-final with a decisive win over Daryl Gurney.",
-      "article": "Gary Anderson, a two-time PDC World Darts Championship champion, booked his place in an 11th quarter-final at the event with a comfortable victory over Daryl Gurney at the Alexandra Palace. Anderson's consistency at the sport's premier tournament underscores his longevity at the elite level of professional darts.",
+      "category": "revenue",
+      "importance": 5,
+      "leadHeadline": "Malik Beasley Faces $1.7M Lawsuit Over Unpaid Loans",
+      "leadSource": "Front Office Sports · 1h ago",
+      "leadUrl": "https://frontofficesports.com/article/malik-beasley-1-million-lawsuit-over-unpaid-loans-minnesota/",
+      "summary": "NBA player Malik Beasley is being sued for $1.7 million over alleged defaults on loans related to a Minnesota property. The lawsuit highlights ongoing financial disputes involving professional athletes and real estate obligations.",
+      "article": "Malik Beasley, an NBA player, faces a $1.7 million lawsuit alleging he defaulted on loans tied to a Minnesota property, according to Front Office Sports. The suit represents a financial dispute between the player and lenders over real estate obligations. Such legal actions involving athletes and property debt are not uncommon, though a $1.7 million claim is substantial enough to draw attention. The lawsuit could complicate Beasley's off-court finances and may distract from his on-court performance as the season continues. Resolution will depend on the specific terms of the loan agreements and whether Beasley's legal team contests the allegations. For now, the case underscores the financial complexities athletes navigate beyond their contracts.",
       "tweets": []
     }
   ],
@@ -2396,103 +2394,91 @@
   "ticket_prices": [],
   "sidebar": [
     {
-      "headline": "UFC legend Ronda Rousey reveals she's pregnant with third child",
+      "headline": "Loughnane breaks McCoy's record for most winners in a year",
+      "source": "BBC Sport · 1h ago",
+      "article": "British jockey Billy Loughnane set a new record for winners in a calendar year, reaching 307 to surpass AP McCoy's previous mark of 306. Loughnane's achievement caps a remarkable season in flat racing and cements his status as one of the sport's most prolific riders. The record reflects both his skill in the saddle and the volume of rides he's taken throughout the year. McCoy's previous record had stood for years, and breaking it represents a significant milestone in British racing history. Loughnane's consistency across the season demonstrates the sustained excellence required to reach such a benchmark in a sport where every winner counts."
+    },
+    {
+      "headline": "Draymond Green's 'forever losers' dig at Warriors fans surfaces after trade",
       "source": "NY Post Sports · just now",
-      "article": "Former MMA star Ronda Rousey announced on Instagram that she is expecting her third child with husband Travis Browne, revealing the baby will be a boy. Rousey, a pioneering figure in women's MMA and professional wrestling, stepped back from active competition years ago but remains a prominent voice in combat sports and entertainment circles. The announcement marks a personal milestone for the retired athlete and former WWE star."
+      "article": "A video surfaced on Instagram showing Draymond Green in conversation with a Warriors fan who expressed frustration about the team's relocation from Oakland to San Francisco. The fan's comment about the move prompted Green to respond, with his remarks characterizing the fan base in unflattering terms. The video circulated after Green's trade from Golden State, adding a fresh layer to the already-contentious nature of his departure. Green spent over a decade with the Warriors and was a cornerstone of their championship runs, making his comments about the fan base particularly notable. The exchange underscores ongoing tension between the franchise's move out of Oakland and long-time supporters who felt abandoned when the team relocated."
     },
     {
-      "headline": "Cox-Smith job swap went wrong and Bedingham seized his chance: Test match takeaways",
-      "source": "The Guardian · 3h ago",
-      "article": "England's Test cricket squad is grappling with ongoing questions about wicketkeeper selection after Jamie Smith encountered difficulties against South Africa. Smith, who assumed the gloves after a keeper ahead of him fell ill, was forced to bat at three and struggled against KG—a scenario reminiscent of Scott Boland's experience against Australia. The series underscores South Africa's versatility and fighting spirit as the teams continue their Test engagement."
+      "headline": "First impressions: For a night, Maple Leafs looked like what we expected this year",
+      "source": "Sportsnet · 2h ago",
+      "article": "Under interim coach Gerard Gallant, the Toronto Maple Leafs displayed the level of effort and intensity fans have been waiting to see all season, playing a strong game against the Ducks. Gallant's arrival appears to have signaled a fresh approach to the locker room and bench management. The Leafs showed defensive structure and offensive commitment in a way that had been inconsistent under previous leadership. How much of the performance was a one-game spike versus a sustainable shift remains unclear, but the display offered hope that the team's talent can be better directed and deployed. The next few games will be crucial in determining whether Gallant's impact is real or merely honeymoon-phase enthusiasm."
     },
     {
-      "headline": "'We'll see if I come back' - Smith's uncertain future",
-      "source": "BBC Sport · 3h ago",
-      "article": "Former Australia captain Steve Smith expressed uncertainty about his future at the Melbourne Cricket Ground after rain prevented New Zealand from sealing a series victory. Smith's statement, delivered with characteristic measured tone, leaves his availability for future matches at the MCG open-ended. The delay in the result adds another chapter to an already complex international cricket calendar."
+      "headline": "Penn State vs. Kentucky prediction, pick, odds, spread: Nittany Lions, Wildcats meet in Music City Bowl",
+      "source": "CBS Sports · just now",
+      "article": "Penn State and Kentucky meet in the Music City Bowl with the Nittany Lions significantly hampered by the absence of several key starters. Will Stein's Wildcats have an opportunity to cap an impressive debut season with a bowl victory. Penn State enters the matchup in transition mode with key contributors unavailable, potentially giving Kentucky a genuine path to an upset win. The gap between full-strength Penn State and the depleted roster taking the field Thursday could prove decisive. Kentucky's debut season under Stein has exceeded expectations, and a bowl win would validate the program's turnaround."
+    },
+    {
+      "headline": "Anthony Davis Trade Winners and Losers: Warriors, Wizards and More",
+      "source": "Deadspin · 1h ago",
+      "article": "The trade sending Anthony Davis between teams has created clear beneficiaries and losers across the NBA landscape. The Warriors and Wizards are positioned to gain from the swap, while other franchises face diminished championship odds or roster complications. Davis's movement represents a significant shift in the competitive balance of the league. The Warriors gain either a star addition or salary relief depending on the trade structure, while the Wizards acquire either a cornerstone piece or valuable assets. Other franchises must recalculate their postseason expectations based on how the trade reshapes the Eastern and Western Conferences."
     },
     {
       "headline": "Europe's wanted men: 10 transfer targets to keep an eye on in the January window",
-      "source": "The Guardian · 5h ago",
-      "article": "The January transfer window in Europe's top five leagues is heating up, with a 24-year-old forward who has hit 30 goals this season emerging as a prime target. The player, who made no secret of his interest in moving to England before Christmas, described the Premier League as a spectacular offering and expressed openness to a move. Feyenoord's youngest captain also features on a list of players drawing serious interest from elite clubs across the continent."
-    },
-    {
-      "headline": "Q and A: Canucks GM Ryan Johnson looking beyond losses to measure progress",
-      "source": "Sportsnet · 18h ago",
-      "article": "Vancouver Canucks GM Ryan Johnson discussed the team's rebuilding struggles in an interview with Iain MacIntyre, acknowledging that the first full season of the rebuild has been more challenging than anticipated. With just eight wins at the midway point, Johnson outlined how the organization is measuring progress beyond the win-loss column. The Canucks' slow start has tested the patience of fans and front office alike as the team navigates a multi-year construction project."
-    },
-    {
-      "headline": "Outgoing WNBA commissioner: Leagues media rights not undervalued",
-      "source": "Sports Media Watch · 14h ago",
-      "article": "Departing WNBA commissioner Cathy Engelbert pushes back against suggestions that the league has been short-changed by its media rights deals. In an interview with The Athletic, Engelbert disputed the narrative that the WNBA's broadcast agreements undervalue the product. Her comments come as the league continues negotiations for the next media rights cycle, an issue of paramount importance to revenue growth."
+      "source": "The Guardian · 8h ago",
+      "article": "Europe's top five leagues are preparing for a busy January transfer window, with several in-demand players drawing serious interest from multiple clubs. A 24-year-old forward who has scored 30 goals this season headlines the list of targets. The forward publicly expressed interest in the Premier League before the holidays, calling it a spectacular league and signaling openness to a move. Feyenoord's youngest captain also features among the most-tracked prospects. The January window historically sees significant movement among teams chasing league titles or seeking late-season reinforcement, and the caliber of available talent suggests a competitive market for top talent."
     }
   ],
   "poll": {
-    "question": "Which factor will most shape the 2026 College Football Playoff outcome?",
+    "question": "Will Nikita Kucherov's suspension signal a major shift in Tampa Bay's locker-room chemistry this season?",
     "options": [
-      "NIL investment and roster depth",
-      "Coaching changes and system implementation",
-      "Injury availability and health timing",
-      "Transfer portal acquisitions and roster turnover"
+      "Yes, this is the beginning of a bigger organizational rift",
+      "No, it's a one-off disciplinary action with no lasting impact",
+      "Too early to tell, need to see the team's next few games",
+      "It depends on how long the suspension lasts"
     ]
   },
   "predictions": [
     {
-      "statement": "Private equity ownership in the NBA reaches 40% of franchises within three years as institutional capital continues to reshape league governance.",
-      "probability": 62,
-      "rationale": "Record team valuations and rising media rights have made NBA stakes more attractive to hedge funds and family offices. The liquidity constraints that once deterred alternative capital are easing as the league matures and exit opportunities expand. Expect continued inflow but regulatory pushback from commissioners concerned about governance standardization."
+      "statement": "Netflix will address its streaming delay issues before the next major sports event it broadcasts live.",
+      "probability": 72,
+      "rationale": "Public backlash on live sports performance is immediate and unforgiving. Netflix has the resources to diagnose and fix technical issues quickly, and broadcasting credibility is essential to its sports strategy. Expect rapid remediation."
     },
     {
-      "statement": "Utah reaches the College Football Playoff semifinals after Wednesday's win over Miami, buoyed by their undefeated regular season and roster continuity.",
-      "probability": 58,
-      "rationale": "Utah's unprecedented undefeated season in program history carries momentum into the playoffs. Miami, while a strong program, is facing a Utah team that has executed consistently and refined its NIL-funded roster construction. Upsets happen, but Utah's body of work suggests they enter as slight favorites."
+      "statement": "Maxx Crosby plays in the Raiders' next game.",
+      "probability": 68,
+      "rationale": "Kubiak's optimistic three-word response suggests internal confidence about recovery. Coaches rarely offer public encouragement unless medical staff has signaled clear progress. The cautious optimism points to near-term availability."
     },
     {
-      "statement": "MLB resolves its lockout within two weeks, with the $300M bonus pool serving as a catalyst for a framework agreement.",
-      "probability": 48,
-      "rationale": "The specific legal deadline and $300M in performance bonuses suggest negotiations have entered the final phase. Neither side benefits from extended work stoppage as Opening Day approaches. However, previous lockouts have dragged longer than expected; resolution is probable but not guaranteed within the two-week window."
-    },
-    {
-      "statement": "Gerard Gallant's impact on the Maple Leafs sustains through the season, producing a playoff berth after the team's slow start.",
+      "statement": "The Lightning's season performance declines measurably after Kucherov's suspension.",
       "probability": 55,
-      "rationale": "Gallant's hire signals organizational commitment and his systems are proven in Vegas and New York. The Leafs' eight wins at midseason are concerning, but a fresh coach with authority often produces 15-20 point improvements in the second half. Playoff contention remains within reach if Gallant's structure takes hold."
+      "rationale": "Losing a top-tier scorer always hurts, but the locker-room friction may hurt more. If the suspension signals deeper issues, the team's focus and cohesion could suffer beyond just offensive production."
+    },
+    {
+      "statement": "Kentucky beats Penn State in the Music City Bowl.",
+      "probability": 44,
+      "rationale": "Will Stein's debut season has been a success and Kentucky enters without the roster attrition plaguing Penn State. The matchup heavily favors Kentucky's availability and momentum, though Penn State's talent is still superior if healthy."
     }
   ],
   "injuries": [
     {
-      "player": "Jamie Smith",
-      "team": "England",
-      "league": "SOCCER",
-      "position": "GK",
-      "status": "QUESTIONABLE",
-      "injury": "Struggled against South Africa, job security questioned after wicketkeeper role exchange",
-      "timeline": null,
-      "source": "The Guardian",
-      "impact": "England's Test cricket squad faces ongoing questions about wicketkeeper selection and depth; Smith's confidence and future availability remain uncertain.",
-      "storyIndex": 3
+      "player": "Maxx Crosby",
+      "team": "Las Vegas Raiders",
+      "league": "NFL",
+      "position": "DE",
+      "status": "RETURNING",
+      "injury": "Not specified",
+      "timeline": "Expected to return imminently",
+      "source": "Klint Kubiak, Raiders coach",
+      "impact": "Return of cornerstone pass rusher would bolster Raiders' edge rush and defensive line productivity.",
+      "storyIndex": 2
     },
     {
-      "player": "Steve Smith",
-      "team": "Australia",
-      "league": "SOCCER",
-      "position": "",
-      "status": "DAY_TO_DAY",
-      "injury": "Availability for Melbourne Cricket Ground fixtures unclear",
-      "timeline": null,
-      "source": "BBC Sport",
-      "impact": "Former Australia captain's uncertain future at the MCG creates depth and leadership questions for future Test series.",
-      "storyIndex": 12
-    },
-    {
-      "player": "Diógenes Vinicius",
-      "team": "Santos FC",
-      "league": "SOCCER",
-      "position": "GK",
+      "player": "Kyle Monangai",
+      "team": "Chicago Bears",
+      "league": "NFL",
+      "position": "RB",
       "status": "OUT",
-      "injury": "Fatal boating accident",
-      "timeline": null,
-      "source": "NY Post Sports",
-      "impact": "Santos FC loses its goalkeeper and faces significant organizational and roster disruption following the tragic incident.",
-      "storyIndex": 10
+      "injury": "Sprained MCL",
+      "timeline": "Out at least short-term",
+      "source": "CBS Sports",
+      "impact": "Loss removes a contributor from Bears' backfield during critical stretch of season.",
+      "storyIndex": 14
     }
   ],
   "picks": [
@@ -5928,21 +5914,21 @@
       "_pendingGrade": true
     }
   ],
-  "updatedAt": "2026-04-23T18:47:00Z",
+  "updatedAt": "2026-04-23T16:45:00Z",
   "highlights": [
     {
       "league": "NBA",
-      "title": "No.1 pick AJ Dybantsa gets to No. 2 in the last Kia Rookie Ladder of 2026!",
-      "videoId": "vkoQ27_1cTM",
-      "thumbnail": "https://img.youtube.com/vi/vkoQ27_1cTM/mqdefault.jpg",
-      "timeAgo": "1h ago",
+      "title": "TOP 10 HANDLES OF 2026 🍿",
+      "videoId": "tFPtmBs9w0o",
+      "thumbnail": "https://img.youtube.com/vi/tFPtmBs9w0o/mqdefault.jpg",
+      "timeAgo": "3h ago",
       "isFallback": false
     },
     {
       "league": "NFL",
-      "title": "🚨 Is Derek Henry the PROBLEM for the Ravens' Offense? 🤔",
-      "videoId": "YkhBxReYBXA",
-      "thumbnail": "https://img.youtube.com/vi/YkhBxReYBXA/mqdefault.jpg",
+      "title": "Contender Kryptonites: Why the 49ers Don't Want to Face the Seahawks | The Bill Barnwell Show",
+      "videoId": "vLsUDAxh4rY",
+      "thumbnail": "https://img.youtube.com/vi/vLsUDAxh4rY/mqdefault.jpg",
       "timeAgo": "Just now",
       "isFallback": false
     },
@@ -5956,18 +5942,18 @@
     },
     {
       "league": "NHL",
-      "title": "Top NHL Saves of Week 13",
-      "videoId": "LQVuP8oTV8w",
-      "thumbnail": "https://img.youtube.com/vi/LQVuP8oTV8w/mqdefault.jpg",
-      "timeAgo": "1h ago",
+      "title": "Vincent Trocheck, Anders Lee blind rank Winter Classic Jerseys 😰",
+      "videoId": "BrX2rlPALXM",
+      "thumbnail": "https://img.youtube.com/vi/BrX2rlPALXM/mqdefault.jpg",
+      "timeAgo": "2h ago",
       "isFallback": false
     },
     {
       "league": "WNBA",
-      "title": "A’ja and Logan were one of our favorite crossovers of 2026 🥹❤️",
-      "videoId": "1wz0Ai4lc1Y",
-      "thumbnail": "https://img.youtube.com/vi/1wz0Ai4lc1Y/mqdefault.jpg",
-      "timeAgo": "1h ago",
+      "title": "One thing about Angel and Latto, they’re going to have a TIME 😂",
+      "videoId": "3J3M0hwT7ac",
+      "thumbnail": "https://img.youtube.com/vi/3J3M0hwT7ac/mqdefault.jpg",
+      "timeAgo": "2h ago",
       "isFallback": false
     },
     {
@@ -5975,11 +5961,67 @@
       "title": "Heated debate over Rio Ngumoha’s situation at Liverpool 😭",
       "videoId": "O8JWJCf44F8",
       "thumbnail": "https://img.youtube.com/vi/O8JWJCf44F8/mqdefault.jpg",
-      "timeAgo": "3h ago",
+      "timeAgo": "6h ago",
       "isFallback": false
     }
   ],
   "reels": [
+    {
+      "league": "NFL",
+      "title": "Contender Kryptonites: Why the 49ers Don't Want to Face the Seahawks | The Bill Barnwell Show",
+      "videoId": "vLsUDAxh4rY",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-30T20:54:00+00:00",
+      "link": "https://www.youtube.com/watch?v=vLsUDAxh4rY"
+    },
+    {
+      "league": "NFL",
+      "title": "🏈 How the Browns are bringing SEXY back with Todd &quot;Fun&quot; Monken 🔥",
+      "videoId": "gt8677kdBR0",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-30T20:00:37+00:00",
+      "link": "https://www.youtube.com/watch?v=gt8677kdBR0"
+    },
+    {
+      "league": "NFL",
+      "title": "The THREE avenues for the Tennessee Titans in the Top 5 of the NFL Draft | Move the Sticks",
+      "videoId": "uqgxtRHZEfI",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-30T20:00:02+00:00",
+      "link": "https://www.youtube.com/watch?v=uqgxtRHZEfI"
+    },
+    {
+      "league": "NFL",
+      "title": "JJ Watt's takes on NFL award season, next Hall of Fame class &amp; the Chiefs 🏈 | The Pat McAfee Show",
+      "videoId": "sKsJPwOYHf8",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-30T19:50:45+00:00",
+      "link": "https://www.youtube.com/watch?v=sKsJPwOYHf8"
+    },
+    {
+      "league": "NHL",
+      "title": "Vincent Trocheck, Anders Lee blind rank Winter Classic Jerseys 😰",
+      "videoId": "BrX2rlPALXM",
+      "author": "NHL",
+      "pubDate": "2026-12-30T19:00:31+00:00",
+      "link": "https://www.youtube.com/watch?v=BrX2rlPALXM"
+    },
+    {
+      "league": "WNBA",
+      "title": "One thing about Angel and Latto, they’re going to have a TIME 😂",
+      "videoId": "3J3M0hwT7ac",
+      "author": "WNBA",
+      "pubDate": "2026-12-30T19:00:24+00:00",
+      "link": "https://www.youtube.com/watch?v=3J3M0hwT7ac"
+    },
+    {
+      "league": "NFL",
+      "title": "Kurt Warner explains how the Chiefs can make a run in the postseason 👀",
+      "videoId": "hln1EWSR0_U",
+      "author": "NFL on ESPN",
+      "pubDate": "2026-12-30T18:46:22+00:00",
+      "link": "https://www.youtube.com/watch?v=hln1EWSR0_U"
+    },
     {
       "league": "NFL",
       "title": "🚨 Is Derek Henry the PROBLEM for the Ravens' Offense? 🤔",
@@ -5987,6 +6029,54 @@
       "author": "NFL on ESPN",
       "pubDate": "2026-12-30T18:00:10+00:00",
       "link": "https://www.youtube.com/watch?v=YkhBxReYBXA"
+    },
+    {
+      "league": "NBA",
+      "title": "TOP 10 HANDLES OF 2026 🍿",
+      "videoId": "tFPtmBs9w0o",
+      "author": "NBA",
+      "pubDate": "2026-12-30T17:53:24+00:00",
+      "link": "https://www.youtube.com/watch?v=tFPtmBs9w0o"
+    },
+    {
+      "league": "NBA",
+      "title": "We’ve got a pretty good idea by Year 24 😂 Happy 42nd birthday to LeBron!",
+      "videoId": "L_01MQ8irs0",
+      "author": "NBA",
+      "pubDate": "2026-12-30T17:52:25+00:00",
+      "link": "https://www.youtube.com/watch?v=L_01MQ8irs0"
+    },
+    {
+      "league": "NBA",
+      "title": "42 years ago today, LeBron James was born...Happy birthday, LeBron 🎂",
+      "videoId": "chPXn0DtmLQ",
+      "author": "NBA",
+      "pubDate": "2026-12-30T17:52:10+00:00",
+      "link": "https://www.youtube.com/watch?v=chPXn0DtmLQ"
+    },
+    {
+      "league": "NBA",
+      "title": "What an unbelievable sequence defensively from Wemby 😳",
+      "videoId": "A2fDT6a0PY0",
+      "author": "NBA",
+      "pubDate": "2026-12-30T17:51:51+00:00",
+      "link": "https://www.youtube.com/watch?v=A2fDT6a0PY0"
+    },
+    {
+      "league": "NBA",
+      "title": "“It’s going to be a hell of a year.” 🗣️ LeBron James is ready for 42 🥳",
+      "videoId": "vX_dnkmb5vs",
+      "author": "NBA",
+      "pubDate": "2026-12-30T17:50:30+00:00",
+      "link": "https://www.youtube.com/watch?v=vX_dnkmb5vs"
+    },
+    {
+      "league": "NBA",
+      "title": "TOP 10 HANDLES OF 2026 🔥",
+      "videoId": "Z-83D3Imo1w",
+      "author": "NBA",
+      "pubDate": "2026-12-30T17:49:22+00:00",
+      "link": "https://www.youtube.com/watch?v=Z-83D3Imo1w"
     },
     {
       "league": "NFL",
@@ -6013,14 +6103,6 @@
       "link": "https://www.youtube.com/watch?v=1wz0Ai4lc1Y"
     },
     {
-      "league": "NFL",
-      "title": "What will the Dolphins do with the No. 1 pick? DJ’s THREE big options | Move the Sticks",
-      "videoId": "K8Q5lHluueU",
-      "author": "NFL on ESPN",
-      "pubDate": "2026-12-30T17:00:02+00:00",
-      "link": "https://www.youtube.com/watch?v=K8Q5lHluueU"
-    },
-    {
       "league": "NHL",
       "title": "Top NHL Saves of Week 13",
       "videoId": "LQVuP8oTV8w",
@@ -6037,52 +6119,12 @@
       "link": "https://www.youtube.com/watch?v=vkoQ27_1cTM"
     },
     {
-      "league": "NFL",
-      "title": "Jared Goff or Caleb Williams: Which QB would you rather have ahead of Lions 🆚 Bears?! 🧐 | First Take",
-      "videoId": "HJlYkyhYuzI",
-      "author": "NFL on ESPN",
-      "pubDate": "2026-12-30T16:39:34+00:00",
-      "link": "https://www.youtube.com/watch?v=HJlYkyhYuzI"
-    },
-    {
       "league": "NBA",
       "title": "LeBron blowing out his candles in 2009 with the Cavs 🎂",
       "videoId": "fTkeLa8PDEY",
       "author": "NBA",
       "pubDate": "2026-12-30T16:19:42+00:00",
       "link": "https://www.youtube.com/watch?v=fTkeLa8PDEY"
-    },
-    {
-      "league": "NBA",
-      "title": "Happy 42nd birthday to the NBA’s all-time leader in seasons, points, games and minutes 👑",
-      "videoId": "ewPDLMIGdqw",
-      "author": "NBA",
-      "pubDate": "2026-12-30T16:16:16+00:00",
-      "link": "https://www.youtube.com/watch?v=ewPDLMIGdqw"
-    },
-    {
-      "league": "NFL",
-      "title": "Will the Lions or Bears clinch the NFC North? 👀",
-      "videoId": "qP8cHxBQRBM",
-      "author": "NFL on ESPN",
-      "pubDate": "2026-12-30T16:13:56+00:00",
-      "link": "https://www.youtube.com/watch?v=qP8cHxBQRBM"
-    },
-    {
-      "league": "NFL",
-      "title": "Week 17 Fantasy Football Preview: MUST-START Players &amp; Championship Lineup Locks! | Fantasy Focus",
-      "videoId": "78sVCh_qe10",
-      "author": "NFL on ESPN",
-      "pubDate": "2026-12-30T16:09:42+00:00",
-      "link": "https://www.youtube.com/watch?v=78sVCh_qe10"
-    },
-    {
-      "league": "NFL",
-      "title": "Jordan Rodgers teases an Aaron Rodgers return if Giants clinch playoffs 👀 | First Take",
-      "videoId": "lmGtT1Ihyrw",
-      "author": "NFL on ESPN",
-      "pubDate": "2026-12-30T16:00:30+00:00",
-      "link": "https://www.youtube.com/watch?v=lmGtT1Ihyrw"
     },
     {
       "league": "NHL",
@@ -6101,14 +6143,6 @@
       "link": "https://www.youtube.com/watch?v=lyHs6p-ZsK4"
     },
     {
-      "league": "NBA",
-      "title": "NBA Vets Play Career Trivia 🤔 | Ft. James Harden, Paul George &amp; More",
-      "videoId": "q_NLi_yKpW4",
-      "author": "NBA",
-      "pubDate": "2026-12-30T15:00:22+00:00",
-      "link": "https://www.youtube.com/watch?v=q_NLi_yKpW4"
-    },
-    {
       "league": "SOCCER",
       "title": "Heated debate over Rio Ngumoha’s situation at Liverpool 😭",
       "videoId": "O8JWJCf44F8",
@@ -6123,38 +6157,6 @@
       "author": "NHL",
       "pubDate": "2026-12-30T14:00:27+00:00",
       "link": "https://www.youtube.com/watch?v=YkAcEWM9StI"
-    },
-    {
-      "league": "NBA",
-      "title": "Cooper Flagg's HISTORIC December! 🔥 | Youngest to Average 30+ PTS &amp; 10+ AST in a Calendar Month",
-      "videoId": "peQpo15qUUQ",
-      "author": "NBA",
-      "pubDate": "2026-12-30T13:04:55+00:00",
-      "link": "https://www.youtube.com/watch?v=peQpo15qUUQ"
-    },
-    {
-      "league": "NBA",
-      "title": "NBA's Nightly Recap | December 29, 2026",
-      "videoId": "3i0dgNqLFV4",
-      "author": "NBA",
-      "pubDate": "2026-12-30T07:34:52+00:00",
-      "link": "https://www.youtube.com/watch?v=3i0dgNqLFV4"
-    },
-    {
-      "league": "NBA",
-      "title": "EXTENDED: ROCKETS at LAKERS | FULL GAME HIGHLIGHTS | December 29, 2026",
-      "videoId": "zU4W0A4xFEs",
-      "author": "NBA",
-      "pubDate": "2026-12-30T07:27:33+00:00",
-      "link": "https://www.youtube.com/watch?v=zU4W0A4xFEs"
-    },
-    {
-      "league": "NBA",
-      "title": "EXTENDED: HEAT at MAVERICKS | FULL GAME HIGHLIGHTS | December 29, 2026",
-      "videoId": "SOWZJ7esEbk",
-      "author": "NBA",
-      "pubDate": "2026-12-30T06:50:28+00:00",
-      "link": "https://www.youtube.com/watch?v=SOWZJ7esEbk"
     },
     {
       "league": "NHL",
@@ -6179,14 +6181,6 @@
       "author": "NHL",
       "pubDate": "2026-12-30T05:46:14+00:00",
       "link": "https://www.youtube.com/watch?v=MsqUYEDbjo8"
-    },
-    {
-      "league": "NHL",
-      "title": "Flyers vs. Kraken | NHL Highlights | Dec 29, 2026",
-      "videoId": "bBBYQU-Ey_Y",
-      "author": "NHL",
-      "pubDate": "2026-12-30T05:31:37+00:00",
-      "link": "https://www.youtube.com/watch?v=bBBYQU-Ey_Y"
     },
     {
       "league": "SOCCER",
@@ -6291,14 +6285,6 @@
       "author": "WNBA",
       "pubDate": "2026-12-27T19:00:01+00:00",
       "link": "https://www.youtube.com/watch?v=83PycaHB7Nc"
-    },
-    {
-      "league": "WNBA",
-      "title": "The personalities were on full display at Team Spoon's portrait stop during ASW 😂",
-      "videoId": "Shh7n2G81uk",
-      "author": "WNBA",
-      "pubDate": "2026-12-27T16:54:48+00:00",
-      "link": "https://www.youtube.com/watch?v=Shh7n2G81uk"
     }
   ]
 }
